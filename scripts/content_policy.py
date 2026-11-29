@@ -108,6 +108,21 @@ def transform(path, text):
         if 'data-editorial-archive' not in text:
             note = ('<strong>历史存档，不是当前攻略。</strong> 本页保留旧版本资料；未记录的实测条件或截图版本不能作为当前角色强度、配方或装备数值的证据。' if zh else '<strong>Historical archive, not a current guide.</strong> Original patch/reference material is retained below. Missing test conditions or screenshot build dates mean it is not evidence for current rankings, recipes, or equipment values.')
             text = re.sub(r'(<main\b[^>]*>)', lambda m: m[1] + f'<section class="section" data-editorial-archive><div class="container"><p>{note}</p><p><a href="{prefix}beginner-guide/">{"当前已复核入口" if zh else "Reviewed current guides"}</a></p></div></section>', text, count=1, flags=re.I)
+    elif base in POLICY.get('news_archives', {}):
+        text = meta(text, 'robots', 'noindex,follow,max-image-preview:large')
+        if 'data-news-archive' not in text:
+            note = (
+                '<strong>已结束的历史公告归档。</strong>本页保留官方历史通知以供查证，相关维护、活动或卡池窗口已结束。如需查看当前版本内容，请前往'
+                f'<a href="{prefix}events-schedule/">当前活动日程</a>、'
+                f'<a href="{prefix}banners/current/">当前卡池追踪</a>或'
+                f'<a href="{prefix}bugs-errors/">最新版本已知问题</a>。'
+                if zh else
+                '<strong>Archived notice.</strong> This page is preserved for historical reference after its maintenance, event, or banner window closed. For live Version 2.4 details, see the '
+                f'<a href="{prefix}events-schedule/">current events schedule</a>, '
+                f'<a href="{prefix}banners/current/">active banner tracker</a>, or '
+                f'<a href="{prefix}bugs-errors/">current known issues</a>.'
+            )
+            text = re.sub(r'(<main\b[^>]*>)', lambda m: m[1] + f'<section class="section section-tight" data-news-archive><div class="container"><div class="archive-banner"><p>{note}</p></div></div></section>', text, count=1, flags=re.I)
     elif base in POLICY.get('reinstated', []):
         text = meta(text, 'robots', 'index,follow,max-image-preview:large')
     # Keep archived bodies intact; only public navigation/ad plumbing is shared.

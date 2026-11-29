@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## November 29, 2026 — AdSense content-value optimization and Version 2.4 alignment
+
+- Rebuilt 12 EN/ZH core hub and guide pairs (homepages, `/codes/`, `/banners/`, `/characters/`, `/daily-checklist/`, `/currency-guide/`, `/systems/`, `/beginner-guide/`, `/tier-list/`, `/events-schedule/`, `/current-banner-worth-it/`, and `/about/`) to remove stale Version 2.2 contradictions, surface the 4 confirmed Version 2.4 livestream codes (valid through December 8 at 14:59 UTC), and add local visual headers and comparison tables.
+- Added progressive-enhancement tools in `assets/js/site.js` (`?v=20261129`): an interactive Hero Pick Up Pull Budget Calculator, one-click code copy, UTC-to-local event countdowns, and interactive daily/weekly checklists while keeping all core content statically visible without JavaScript.
+- Added `news_archives` to `content-policy.json` to mark 85 ended short maintenance/hotfix/mini-event notice pairs (170 pages) as `noindex,follow` with archive navigation banners while preserving full access in `/news/`. Validated scale: 488 tracked HTML pages and 120 unique indexable sitemap URLs (0 errors, 0 policy drift).
+
 ## November 26, 2026 — Version 2.4 event and known-issues refresh
 
 - The official Netmarble API now reaches article `id 387`; new Version 2.4 records `id 384`, `385`, and `387` add the Wheit & Kern Event Boss, Ultimate Fishing Tournament, and November 25 server-stabilization data patch. Article `id 381` was materially updated at `2026-11-26T02:13:16Z` with an intermittent fishing `Set the Hook` issue and no published workaround; article `id 385` was updated at `2026-11-25T08:16:39Z` with tie-ranking details.

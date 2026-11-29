@@ -1,5 +1,11 @@
 # Project Memory
 
+## November 29, 2026 — AdSense content-value optimization and Version 2.4 alignment
+
+- Archived 85 ended short maintenance/patch/outage/mini-event news pairs (170 pages) via `content-policy.json` (`news_archives`), keeping them reachable in `/news/` with archive banners and `noindex,follow`, while focusing `sitemap.xml` on 120 high-value indexable URLs (52 core guides/hubs/trust pages + 68 substantive current/system/roadmap news pages).
+- Updated 12 EN/ZH core pairs to Version 2.4 consistency, restored the 4 official Version 2.4 livestream coupon codes (`melasculaishere`, `newraidcordin`, `keepfaith`, `gowtherrerun`, valid through December 8 at 14:59 UTC) on `/codes/` and `/zh/codes/`, and added progressive-enhancement tools (Pull Budget Calculator, local timezone countdowns, interactive checklists, one-click code copy) with asset version `?v=20261129`.
+- Advertising runtime remains disabled (`ads_enabled: false`). Validated at 488 tracked HTML pages, 120 unique sitemap URLs, 0 errors, and 0 policy drift.
+
 ## November 26, 2026 — Version 2.4 event and issue refresh
 
 - Official API records `id 384` and `385` introduced the Two as One! Wheit & Kern Event Boss and Ultimate Fishing Tournament on November 25. The event pages record only confirmed requirements, windows, reward categories, ranking/reset rules and the official no-rate boundary.
