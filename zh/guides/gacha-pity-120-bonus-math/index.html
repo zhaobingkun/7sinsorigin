@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>七大罪 Origin 80 抽保底与 120 抽奖励数学拆解：10 种起手预算矩阵</title>
+  <meta name="description" content="原创拆解《七大罪：Origin》Hero Pick Up 抽卡规则：80 抽 SSR 保底、50% UP/大保底继承与独立 120 抽奖励分段公式，附 10 种真实起手预算表与三大踩坑案例。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="七大罪 Origin 80 抽保底与 120 抽奖励数学拆解：10 种起手预算矩阵">
+  <meta property="og:description" content="严格基于官方 80/120 规则推导的最坏抽数上界矩阵与三大预算误算避坑指南。">
+  <meta property="og:url" content="https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="七大罪 Origin 80 抽保底与 120 抽奖励数学拆解">
+  <meta name="twitter:description" content="10 种起手状态预算矩阵、双轨保底公式与提前出金止损判断。">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"七大罪 Origin 80 抽保底与 120 抽奖励数学拆解：10 种起手预算矩阵","description":"严格依据官方 Hero Pick Up 公告规则推导 80 抽保底、必 UP 继承与 120 抽独立奖励的数学边界与 10 种场景表。","datePublished":"2026-12-01","dateModified":"2026-12-01","url":"https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/","mainEntityOfPage":"https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/","image":"https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg","inLanguage":"zh-CN","author":{"@type":"Person","name":"Bingkun Zhao"},"publisher":{"@type":"Organization","name":"7sinsorigin.com","logo":{"@type":"ImageObject","url":"https://7sinsorigin.com/assets/img/brand/logo-mark.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么零进度起手的最坏抽数是 120 抽而不是 160 抽？","acceptedAnswer":{"@type":"Answer","text":"因为 Hero Pick Up 同时运行两条保底轨：普通 SSR 保底（首次 80 抽歪出非 UP 后最多共 160 抽）以及每池独立的一次性 120 抽奖励。只要集中在同一个卡池抽，第 120 抽奖励会比普通两轮 80 抽早 40 抽兑现目标 UP。"}},{"@type":"Question","name":"什么情况下才会真正触发 160 抽的最坏上限？","acceptedAnswer":{"@type":"Answer","text":"当你已经领完该卡池唯一一次 120 抽奖励后，奖励路径消失。继续在同池追下一只时，就只剩普通 SSR 路径（必 UP 为 80 - p，非必 UP 为 160 - p）。"}},{"@type":"Question","name":"第 120 抽奖励进度会继承到下一期新卡池吗？","acceptedAnswer":{"@type":"Answer","text":"不会。官方公告明确说明普通 SSR 垫抽计数和下次必 UP 状态可跨 Hero Pick Up 继承，但 120 抽奖励条绑定单个卡池，关池即失效。"}},{"@type":"Question","name":"零进度起手在第 80 抽歪出常驻 SSR 后，还要准备多少抽？","acceptedAnswer":{"@type":"Answer","text":"此时普通 SSR 计数清零并开启必 UP（普通轨最多 80 抽），但同池 120 抽奖励条已经走完 80/120——因此只要在关池前于同一池再补最多 40 抽，即可触发奖励拿下当期 UP。"}},{"@type":"Question","name":"本文的计算是否假设了隐藏软保底或氪金单价？","acceptedAnswer":{"@type":"Answer","text":"没有。官方公告未公布软保底概率递增曲线或统一氪金换算价，本文全部数字均为基于已确认 80 抽、50%、继承与 120 抽规则的严格数学上界。"}},{"@type":"Question","name":"常驻英雄抽卡券（Regular Hero Draw Ticket）计入 80 抽保底或 120 抽奖励吗？","acceptedAnswer":{"@type":"Answer","text":"不计入。常驻券仅限常驻池使用，不会推进 Hero Pick Up 的任何计数。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/zh/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>菜单</button>
+      <nav class="nav-links"><a href="/zh/">首页</a><a href="/zh/banners/current/">当前卡池</a><a href="/zh/tier-list/">养成优先级</a><a href="/zh/beginner-guide/">攻略</a><a href="/zh/events-schedule/">活动</a><a href="/zh/news/">公告</a><a href="/guides/gacha-pity-120-bonus-math/" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/zh/">首页</a> / <a href="/zh/systems/">系统总览</a> / 80/120 保底数学拆解</p>
+        <h1>七大罪 Origin 80 抽保底与 120 抽奖励数学拆解：10 种起手矩阵</h1>
+        <p><strong>《七大罪：Origin》绝大多数抽卡预算翻车，都源于把“80 抽 SSR 保底”和“120 抽额外奖励”当成同一条进度条。</strong>它们是两条继承规则完全不同的独立轨道——算清它们的交界点，单期卡池就能少花 40 到 80 张 Hero Pick Up 券。</p>
+        <p class="small">作者：Bingkun Zhao · 最近核对：<time datetime="2026-12-01">2026 年 12 月 1 日</time> · 严格依据官方 Hero Pick Up 公告 <a href="https://7origin.netmarble.com/en/news/8/374" target="_blank" rel="noopener">374</a> 与 <a href="https://7origin.netmarble.com/en/news/8/375" target="_blank" rel="noopener">375</a> 推导。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <figure class="article-hero">
+          <img src="/assets/img/worldview/dragons-grave-home.jpg" alt="七大罪：Origin 80 抽保底与 120 抽奖励数学模型配图" width="800" height="514" loading="lazy" decoding="async">
+          <figcaption>每期 Hero Pick Up 同时存在两条安全兜底轨道，开抽前必须分别记录 SSR 垫抽 p、必 UP 状态 g 与奖励进度 b。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>双轨保底精确公式（与方法论边界）</h2>
+          <p>在套用任何预算表前，先从你准备抽取的 Hero Pick Up 界面抄下三个独立变量：</p>
+          <ul class="list-clean">
+            <li><code>p</code>（0 至 79）：<strong>自上次 SSR 后的 Hero Pick Up 累计抽数</strong>。出任何 SSR（包括歪出常驻）都会归零；跨 Hero Pick Up 卡池继承。</li>
+            <li><code>g</code>（是 / 否）：<strong>下次 SSR 必 UP 状态</strong>。仅当上一次 Hero Pick Up 出的 SSR 不是当期 UP 时变为“是”；跨 Hero Pick Up 继承。当 <code>g = 否</code> 时，出 SSR 后为当期 UP 的条件概率为 50%。</li>
+            <li><code>b</code>（0 至 119，及是否已领取）：<strong>当前所选单池的 120 抽奖励进度</strong>。每池限领一次，提前出 UP <strong>不重置</strong>进度条，但<strong>绝不继承</strong>到另一个卡池。</li>
+          </ul>
+          <p>只要在关池前持续抽同一个池子，你拿到<strong>下一只当期 UP 角色</strong>的最坏抽数公式为：</p>
+          <ul class="list-clean">
+            <li><strong>普通 SSR 轨最坏抽数：</strong>若 <code>g = 是</code>，为 <code>80 − p</code>；若 <code>g = 否</code>，为 <code>160 − p</code>。</li>
+            <li><strong>120 抽奖励轨剩余抽数：</strong>若本池奖励未领，为 <code>120 − b</code>；若已领，该轨道退出计算。</li>
+            <li><strong>稳妥预算上界：</strong>未领奖励时取 <code>min(普通 SSR 轨, 120 − b)</code>；已领奖励后取 <code>普通 SSR 轨</code>。</li>
+          </ul>
+          <p><strong>透明边界：</strong>官方公告未公布软保底递增曲线、期望平均抽数或统一氪金价格。下方所有数值均为 100% 可验算的规则上界，不掺杂主观运气猜测。如需自动代入自己的实时数据，直接使用<a href="/zh/current-banner-worth-it/#budget-calculator">交互式抽卡预算计算器</a>。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>10 种真实账号起手状态预算矩阵</h2>
+          <p>对照最接近你当前游戏界面的那一行，一眼看清究竟哪条轨道决定你的保底上限：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>账号起手状态（<code>p</code>, <code>g</code>, <code>b</code>）</th>
+                  <th>SSR 轨</th>
+                  <th>120 奖励轨</th>
+                  <th>最坏保底上限</th>
+                  <th>实际生效逻辑</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td><code>p=0</code>、无必 UP、<code>b=0</code>（未领）</td>
+                  <td>160</td>
+                  <td>120</td>
+                  <td><strong>120 抽</strong></td>
+                  <td>120 奖励比两轮 80 抽少 40 抽</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><code>p=20</code>、无必 UP、<code>b=0</code>（未领）</td>
+                  <td>140</td>
+                  <td>120</td>
+                  <td><strong>120 抽</strong></td>
+                  <td>120 奖励仍把最坏成本锁死在 120</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td><code>p=40</code>、无必 UP、<code>b=0</code>（未领）</td>
+                  <td>120</td>
+                  <td>120</td>
+                  <td><strong>120 抽</strong></td>
+                  <td>双轨精确打平</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td><code>p=60</code>、无必 UP、<code>b=0</code>（未领）</td>
+                  <td>100</td>
+                  <td>120</td>
+                  <td><strong>100 抽</strong></td>
+                  <td>继承垫抽让普通轨比 120 奖励便宜 20 抽</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td><code>p=0</code>、<strong>必 UP</strong>、<code>b=0</code>（未领）</td>
+                  <td>80</td>
+                  <td>120</td>
+                  <td><strong>80 抽</strong></td>
+                  <td>大保底接管，最坏 80 抽拿下</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td><code>p=55</code>、<strong>必 UP</strong>、<code>b=0</code>（未领）</td>
+                  <td>25</td>
+                  <td>120</td>
+                  <td><strong>25 抽</strong></td>
+                  <td>极低成本拿下首只，到手即停别追 120</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td><code>p=0</code>、<strong>必 UP</strong>、<code>b=80</code>（第 80 抽歪了）</td>
+                  <td>80</td>
+                  <td>40</td>
+                  <td><strong>40 抽</strong></td>
+                  <td>120 奖励只需补 40 抽，省下整整 40 抽</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td><code>p=20</code>、无必 UP、<code>b=95</code>（75 抽提前出过）</td>
+                  <td>140</td>
+                  <td>25</td>
+                  <td><strong>25 抽</strong></td>
+                  <td>仅当你确实想补重复角色时，奖励轨成本最低</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td><code>p=0</code>、无必 UP、<strong>已领 120 奖励</strong></td>
+                  <td>160</td>
+                  <td>不可用</td>
+                  <td><strong>160 抽</strong></td>
+                  <td>领过奖励后再抽才会真正面对 160 抽上限</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td><code>p=30</code>、<strong>必 UP</strong>、<strong>已领 120 奖励</strong></td>
+                  <td>50</td>
+                  <td>不可用</td>
+                  <td><strong>50 抽</strong></td>
+                  <td>纯按继承大保底计算</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">领奖后复核提示：官方公告未明确说明领取第 120 抽奖励是否影响普通 SSR 计数或必 UP 标记；领完奖励后请务必以游戏内界面实时显示的数值为准，切勿自行推算。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>最容易多花 40–80 抽的三大数学误区</h2>
+          <h3>误区一：双卡池同时开放时把抽卡券一分为二</h3>
+          <p>以 2.4 版本 Melascula 与 Gowther 同时开放为例：从零进度起手，手握 120 张券，如果两边各抽 60 发，你完全可能在累计第 80 抽歪出常驻 SSR，随后到 120 抽再无金光，最终变成 <code>p=40、必 UP</code>，但两池奖励进度各自停在 <strong>60/120</strong>——120 抽花光却连一只当期 UP 都没拿到。如果把这 120 抽全部集中在单池，数学上 100% 至少拿到一只目标 UP。</p>
+          <h3>误区二：第 80 抽歪出常驻后误以为还要再准备 80 抽</h3>
+          <p>不少玩家零进度起手在第 80 抽歪了，看到 SSR 计数归零就以为“还要再掏 80 抽才能大保底”。对照矩阵第 7 行：虽然普通轨归零，但你本池的 120 抽奖励进度已经到了 <strong>80/120</strong>！只要关池前在同池再补最多 <strong>40 抽</strong>就能靠奖励直接拿到目标，而不是 80 抽。</p>
+          <h3>误区三：提前出金后被“未重置的 120 抽条”诱惑继续追</h3>
+          <p>假设第 20 抽就提前拿到了当期 UP，界面显示奖励条为 <code>20/120</code> 且未清零，很多人会产生“既然没清零就顺手补满”的错觉。实际上剩下的 100 抽仍然是全新的沉没成本。拿到原定第一只后收手省下 100 抽，留到 12 月 9 日后的 2.5 新版本几乎总是更有弹性。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>三栏盘点法：避免高估自己能凑出的抽数</h2>
+          <p>公式再准确，如果把不能用的券算进了预算一样会中途断粮。开抽前按<a href="/zh/currency-guide/">2.4 货币分类账本</a>严格分三栏记账：</p>
+          <ol class="list-clean">
+            <li><strong>当前背包 Hero Pick Up Draw Ticket：</strong>只数已经到账的限定 UP 券。</li>
+            <li><strong>关池前确保可领的活动 UP 券：</strong>仅计入你在 12 月 9 日维护前确定能完成前置并领完的奖励（如 Conqueror’s Path 最终 5 张 UP 券）。</li>
+            <li><strong>Star Fragments 单独记一栏：</strong>先核对游戏内实时兑换比例并决定是否动用储备，再折算成抽数。常驻英雄券和皮肤券绝对不能混进限定池总数。</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>常见问题（FAQ）</h2>
+          <details><summary>为什么零进度起手的最坏抽数是 120 抽而不是 160 抽？</summary><p>因为 Hero Pick Up 同时运行两条保底轨：普通 SSR 保底（首次 80 抽歪出非 UP 后最多共 160 抽）以及每池独立的一次性 120 抽奖励。只要集中在同一个卡池抽，第 120 抽奖励会比普通两轮 80 抽早 40 抽兑现目标 UP。</p></details>
+          <details><summary>什么情况下才会真正触发 160 抽的最坏上限？</summary><p>当你已经领完该卡池唯一一次 120 抽奖励后，奖励路径消失。继续在同池追下一只时，就只剩普通 SSR 路径（必 UP 为 80 − p，非必 UP 为 160 − p）。</p></details>
+          <details><summary>第 120 抽奖励进度会继承到下一期新卡池吗？</summary><p>不会。官方公告明确说明普通 SSR 垫抽计数和下次必 UP 状态可跨 Hero Pick Up 继承，但 120 抽奖励条绑定单个卡池，关池即失效。</p></details>
+          <details><summary>零进度起手在第 80 抽歪出常驻 SSR 后，还要准备多少抽？</summary><p>此时普通 SSR 计数清零并开启必 UP（普通轨最多 80 抽），但同池 120 抽奖励条已经走完 80/120——因此只要在关池前于同一池再补最多 40 抽，即可触发奖励拿下当期 UP。</p></details>
+          <details><summary>本文的计算是否假设了隐藏软保底或氪金单价？</summary><p>没有。官方公告未公布软保底概率递增曲线或统一氪金换算价，本文全部数字均为基于已确认 80 抽、50%、继承与 120 抽规则的严格数学上界。</p></details>
+          <details><summary>常驻英雄抽卡券（Regular Hero Draw Ticket）计入 80 抽保底或 120 抽奖励吗？</summary><p>不计入。常驻券仅限常驻池使用，不会推进 Hero Pick Up 的任何计数。</p></details>
+          <p class="small">延伸工具与攻略：<a href="/zh/current-banner-worth-it/#budget-calculator">交互式抽卡计算器</a> · <a href="/zh/guides/melascula-vs-gowther-banner-guide/">Melascula vs Gowther 深度决策</a> · <a href="/zh/systems/gacha-pity/">保底机制说明</a> · <a href="/zh/pity-carry-over/">跨池继承指南</a>。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/zh/about/">关于</a> · <a href="/zh/editorial-policy/">编辑政策</a> · <a href="/zh/contact/">联系</a> · <a href="/zh/privacy/">隐私</a> · <a href="/zh/terms/">条款</a> · <button type="button" class="privacy-link-button" data-privacy-settings>隐私选择</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>独立粉丝攻略站，与 Netmarble Corp. 无隶属、赞助或授权关系，游戏名称与商标归各自权利人所有。</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261129"></script>
+</body>
+</html>

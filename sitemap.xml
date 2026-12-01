@@ -1,669 +1,1083 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://7sinsorigin.com/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/characters/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/characters/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/characters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/characters/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/tier-list/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tier-list/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tier-list/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/beginner-guide/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/beginner-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/beginner-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/beginner-guide/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/beginner-guide/best-team-comps/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/beginner-guide/best-team-comps/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/beginner-guide/best-team-comps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/beginner-guide/best-team-comps/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/05/developer-notes-13-version-1-5/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/05/developer-notes-13-version-1-5/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/05/developer-notes-13-version-1-5/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/05/developer-notes-13-version-1-5/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/about/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/about/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/editorial-policy/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/editorial-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/editorial-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/editorial-policy/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/codes/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/codes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/codes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/codes/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/events-schedule/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/events-schedule/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/events-schedule/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/events-schedule/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/version-2-4-update-details/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/version-2-4-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/version-2-4-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/version-2-4-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/melascula-details/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/melascula-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/melascula-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/melascula-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/version-2-4-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/server-merger-notice/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/server-merger-notice/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/server-merger-notice/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/server-merger-notice/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/daily-checklist/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/daily-checklist/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/daily-checklist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/daily-checklist/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/characters/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/characters/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/characters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/characters/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/tier-list/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tier-list/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tier-list/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tier-list/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/beginner-guide/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/beginner-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/beginner-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/beginner-guide/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/beginner-guide/best-team-comps/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/beginner-guide/best-team-comps/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/beginner-guide/best-team-comps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/beginner-guide/best-team-comps/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/about/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/about/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/editorial-policy/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/editorial-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/editorial-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/editorial-policy/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/codes/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/codes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/codes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/codes/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/events-schedule/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/events-schedule/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/events-schedule/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/events-schedule/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/daily-checklist/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/daily-checklist/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/daily-checklist/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/daily-checklist/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/version-2-4-update-details/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/version-2-4-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/version-2-4-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/version-2-4-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/melascula-details/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/melascula-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/melascula-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/melascula-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/version-2-4-known-issues/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/version-2-4-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/server-merger-notice/</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/server-merger-notice/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/server-merger-notice/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/server-merger-notice/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/banners/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/banners/current/</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/current/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/current/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/current/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/banners/upcoming/</loc>
     <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/upcoming/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/upcoming/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/upcoming/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/systems/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/systems/gacha-pity/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/gacha-pity/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/gacha-pity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/gacha-pity/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/systems/knighthood/</loc>
     <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/knighthood/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/knighthood/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/knighthood/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/banners/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/banners/current/</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/current/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/current/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/current/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/banners/upcoming/</loc>
     <lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/upcoming/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/upcoming/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/upcoming/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/systems/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/systems/gacha-pity/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/gacha-pity/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/gacha-pity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/gacha-pity/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/systems/knighthood/</loc>
     <lastmod>2026-10-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/knighthood/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/knighthood/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/knighthood/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/bugs-errors/</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/bugs-errors/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/bugs-errors/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/bugs-errors/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/bugs-errors/</loc>
     <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/bugs-errors/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/bugs-errors/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/bugs-errors/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/currency-guide/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/currency-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/currency-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/currency-guide/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/currency-guide/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/currency-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/currency-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/currency-guide/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/pity-carry-over/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/pity-carry-over/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/pity-carry-over/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/pity-carry-over/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/pity-carry-over/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/pity-carry-over/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/pity-carry-over/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/pity-carry-over/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/current-banner-worth-it/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/current-banner-worth-it/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/current-banner-worth-it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/current-banner-worth-it/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/current-banner-worth-it/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/current-banner-worth-it/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/current-banner-worth-it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/current-banner-worth-it/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/crash-on-launch-fix/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/crash-on-launch-fix/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/crash-on-launch-fix/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/crash-on-launch-fix/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/crash-on-launch-fix/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/crash-on-launch-fix/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/crash-on-launch-fix/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/crash-on-launch-fix/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/mobile-performance-settings/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/mobile-performance-settings/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/mobile-performance-settings/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/mobile-performance-settings/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/mobile-performance-settings/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/mobile-performance-settings/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/mobile-performance-settings/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/mobile-performance-settings/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/steam-controller-not-working/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/steam-controller-not-working/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/steam-controller-not-working/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/steam-controller-not-working/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/steam-controller-not-working/</loc>
     <lastmod>2026-10-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/steam-controller-not-working/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/steam-controller-not-working/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/steam-controller-not-working/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/05/developer-notes-13-version-1-5/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/05/developer-notes-13-version-1-5/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/05/developer-notes-13-version-1-5/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/05/developer-notes-13-version-1-5/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/systems/raid-rewards-and-weekly-prep/</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/raid-rewards-and-weekly-prep/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/raid-rewards-and-weekly-prep/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/raid-rewards-and-weekly-prep/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/systems/raid-rewards-and-weekly-prep/</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/raid-rewards-and-weekly-prep/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/raid-rewards-and-weekly-prep/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/raid-rewards-and-weekly-prep/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/06/version-1-6-update-details/</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/06/version-1-6-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/06/version-1-6-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/06/version-1-6-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/06/version-1-6-update-details/</loc>
     <lastmod>2026-07-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/06/version-1-6-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/06/version-1-6-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/06/version-1-6-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/07/developer-notes-16/</loc>
     <lastmod>2026-07-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/developer-notes-16/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/developer-notes-16/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/developer-notes-16/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/07/developer-notes-16/</loc>
     <lastmod>2026-07-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/developer-notes-16/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/developer-notes-16/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/developer-notes-16/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/07/version-1-7-update-details/</loc>
     <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/version-1-7-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/version-1-7-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/version-1-7-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/07/version-1-7-update-details/</loc>
     <lastmod>2026-07-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/version-1-7-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/version-1-7-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/version-1-7-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/07/gowther-pick-up-exclusive-skin/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/gowther-pick-up-exclusive-skin/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/gowther-pick-up-exclusive-skin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/gowther-pick-up-exclusive-skin/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/07/gowther-pick-up-exclusive-skin/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/gowther-pick-up-exclusive-skin/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/gowther-pick-up-exclusive-skin/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/gowther-pick-up-exclusive-skin/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/07/developer-notes-17-version-1-8-preview/</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/developer-notes-17-version-1-8-preview/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/developer-notes-17-version-1-8-preview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/developer-notes-17-version-1-8-preview/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/07/developer-notes-17-version-1-8-preview/</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/developer-notes-17-version-1-8-preview/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/developer-notes-17-version-1-8-preview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/developer-notes-17-version-1-8-preview/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/07/youtube-copyright-claims-content-creation/</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/youtube-copyright-claims-content-creation/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/youtube-copyright-claims-content-creation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/youtube-copyright-claims-content-creation/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/07/youtube-copyright-claims-content-creation/</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/07/youtube-copyright-claims-content-creation/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/07/youtube-copyright-claims-content-creation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/07/youtube-copyright-claims-content-creation/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/08/partner-creator-program-season-2/</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/08/partner-creator-program-season-2/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/08/partner-creator-program-season-2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/08/partner-creator-program-season-2/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/08/partner-creator-program-season-2/</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/08/partner-creator-program-season-2/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/08/partner-creator-program-season-2/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/08/partner-creator-program-season-2/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/08/developer-notes-18-version-2-0-roadmap/</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/08/developer-notes-18-version-2-0-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/08/developer-notes-18-version-2-0-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/08/developer-notes-18-version-2-0-roadmap/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/08/developer-notes-18-version-2-0-roadmap/</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/08/developer-notes-18-version-2-0-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/08/developer-notes-18-version-2-0-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/08/developer-notes-18-version-2-0-roadmap/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/08/version-2-0-update-details/</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/08/version-2-0-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/08/version-2-0-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/08/version-2-0-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/08/version-2-0-update-details/</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/08/version-2-0-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/08/version-2-0-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/08/version-2-0-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/09/developer-notes-19-discord-ama-season-3-answers/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-discord-ama-season-3-answers/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/developer-notes-19-discord-ama-season-3-answers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-discord-ama-season-3-answers/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/09/developer-notes-19-discord-ama-season-3-answers/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-discord-ama-season-3-answers/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/developer-notes-19-discord-ama-season-3-answers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-discord-ama-season-3-answers/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/09/version-2-1-update-details/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/version-2-1-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/version-2-1-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/version-2-1-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/09/version-2-1-update-details/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/version-2-1-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/version-2-1-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/version-2-1-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/09/khala-details/</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/khala-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/khala-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/khala-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/09/khala-details/</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/khala-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/khala-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/khala-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/09/developer-notes-19-5/</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-5/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/developer-notes-19-5/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-5/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/09/developer-notes-19-5/</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-5/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/developer-notes-19-5/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/developer-notes-19-5/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/09/developer-notes-20-version-2-2-roadmap/</loc>
     <lastmod>2026-09-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/developer-notes-20-version-2-2-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/developer-notes-20-version-2-2-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/developer-notes-20-version-2-2-roadmap/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/09/developer-notes-20-version-2-2-roadmap/</loc>
     <lastmod>2026-09-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/09/developer-notes-20-version-2-2-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/09/developer-notes-20-version-2-2-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/09/developer-notes-20-version-2-2-roadmap/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/developer-notes-21-version-2-3-roadmap/</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/developer-notes-21-version-2-3-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/developer-notes-21-version-2-3-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/developer-notes-21-version-2-3-roadmap/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/developer-notes-21-version-2-3-roadmap/</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/developer-notes-21-version-2-3-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/developer-notes-21-version-2-3-roadmap/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/developer-notes-21-version-2-3-roadmap/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/version-2-3-update-details/</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/version-2-3-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/version-2-3-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/version-2-3-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/version-2-3-update-details/</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/version-2-3-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/version-2-3-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/version-2-3-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/version-2-3-known-issues/</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/version-2-3-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/version-2-3-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/version-2-3-known-issues/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/version-2-3-known-issues/</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/version-2-3-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/version-2-3-known-issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/version-2-3-known-issues/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/world-level-5-content-guide/</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/world-level-5-content-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/world-level-5-content-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/world-level-5-content-guide/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/world-level-5-content-guide/</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/world-level-5-content-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/world-level-5-content-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/world-level-5-content-guide/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/estia-details/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/estia-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/estia-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/estia-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/estia-details/</loc>
     <lastmod>2026-10-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/estia-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/estia-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/estia-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/october-28-raid-knighthood-reset/</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/october-28-raid-knighthood-reset/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/october-28-raid-knighthood-reset/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/october-28-raid-knighthood-reset/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/october-28-raid-knighthood-reset/</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/october-28-raid-knighthood-reset/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/october-28-raid-knighthood-reset/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/october-28-raid-knighthood-reset/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/enchantment-bonus-locks/</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/enchantment-bonus-locks/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/enchantment-bonus-locks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/enchantment-bonus-locks/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/enchantment-bonus-locks/</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/enchantment-bonus-locks/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/enchantment-bonus-locks/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/enchantment-bonus-locks/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/leaderboard-regular-season-5-issues/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/leaderboard-regular-season-5-issues/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/leaderboard-regular-season-5-issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/leaderboard-regular-season-5-issues/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/leaderboard-regular-season-5-issues/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/leaderboard-regular-season-5-issues/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/leaderboard-regular-season-5-issues/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/leaderboard-regular-season-5-issues/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/raid-entry-currency-changes/</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/raid-entry-currency-changes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/raid-entry-currency-changes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/raid-entry-currency-changes/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/raid-entry-currency-changes/</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/raid-entry-currency-changes/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/raid-entry-currency-changes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/raid-entry-currency-changes/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/version-2-2-update-details/</loc>
     <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/version-2-2-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/version-2-2-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/version-2-2-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/version-2-2-update-details/</loc>
     <lastmod>2026-10-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/version-2-2-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/version-2-2-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/version-2-2-update-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/lancelot-details/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/lancelot-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/lancelot-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/lancelot-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/lancelot-details/</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/lancelot-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/lancelot-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/lancelot-details/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/lancelot-pick-up/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/lancelot-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/lancelot-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/lancelot-pick-up/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/lancelot-pick-up/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/lancelot-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/lancelot-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/lancelot-pick-up/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/10/elaine-pick-up/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/elaine-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/elaine-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/elaine-pick-up/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/10/elaine-pick-up/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/10/elaine-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/10/elaine-pick-up/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/10/elaine-pick-up/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/systems/leaderboards/</loc>
     <lastmod>2026-10-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/leaderboards/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/leaderboards/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/leaderboards/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/systems/leaderboards/</loc>
     <lastmod>2026-10-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/systems/leaderboards/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/systems/leaderboards/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/systems/leaderboards/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/ultimate-fishing-tournament/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/ultimate-fishing-tournament/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/ultimate-fishing-tournament/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/ultimate-fishing-tournament/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/ultimate-fishing-tournament/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/ultimate-fishing-tournament/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/ultimate-fishing-tournament/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/ultimate-fishing-tournament/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/two-as-one-wheit-kern/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/two-as-one-wheit-kern/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/two-as-one-wheit-kern/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/two-as-one-wheit-kern/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/two-as-one-wheit-kern/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/two-as-one-wheit-kern/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/11/two-as-one-wheit-kern/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/11/two-as-one-wheit-kern/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/guides/melascula-vs-gowther-banner-guide/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/melascula-vs-gowther-banner-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/melascula-vs-gowther-banner-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/melascula-vs-gowther-banner-guide/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/zh/guides/melascula-vs-gowther-banner-guide/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/melascula-vs-gowther-banner-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/melascula-vs-gowther-banner-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/melascula-vs-gowther-banner-guide/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/guides/14-day-roadmap-to-world-level-5/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/14-day-roadmap-to-world-level-5/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/14-day-roadmap-to-world-level-5/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/14-day-roadmap-to-world-level-5/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/zh/guides/14-day-roadmap-to-world-level-5/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/14-day-roadmap-to-world-level-5/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/14-day-roadmap-to-world-level-5/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/14-day-roadmap-to-world-level-5/" />
   </url>
 </urlset>

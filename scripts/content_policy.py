@@ -134,6 +134,13 @@ def transform(path, text):
         text = meta(text, 'google-adsense-account', POLICY['publisher'])
     if 'data-privacy-settings' not in text and '</footer>' in text:
         text = text.replace('</footer>', '<p class="container small"><button class="privacy-link-button" type="button" data-privacy-settings>' + ('隐私选择' if zh else 'Privacy choices') + '</button></p></footer>', 1)
+    if 'data-trademark-disclaimer' not in text and '</footer>' in text:
+        disclaimer = (
+            '独立粉丝攻略站，与 Netmarble Corp. 无隶属、赞助或授权关系，游戏名称与商标归各自权利人所有。'
+            if zh else
+            'Independent fan guide not affiliated with, endorsed by, or authorized by Netmarble Corp. All game titles and trademarks belong to their respective owners.'
+        )
+        text = text.replace('</footer>', f'<p class="container small" data-trademark-disclaimer>{disclaimer}</p></footer>', 1)
     labels = {'tier-list': ('养成优先级', 'Investment priorities'), 'beginner-guide/best-team-comps': ('配队规划', 'Team planning'), 'currency-guide': ('资源预算', 'Currency budget'), 'daily-checklist': ('日常与周常检查清单', 'Daily and weekly checklist'), 'current-banner-worth-it': ('抽卡预算与选择', 'Pull budget and decisions'), 'systems/raid-rewards-and-weekly-prep': ('Raid 奖励与准备', 'Raid rewards and preparation'), 'characters': ('官方角色资料入口', 'Official hero announcements'), '': ('首页', 'Home')}
     def links(match):
         href = html.unescape(match['href'])

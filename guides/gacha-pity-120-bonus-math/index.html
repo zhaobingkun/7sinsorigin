@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>7DS Origin Gacha Pity &amp; 120th Draw Bonus Math: 10-Scenario Budget Table</title>
+  <meta name="description" content="Original mathematical breakdown of Seven Deadly Sins Origin Hero Pick Up rules: 80-draw SSR pity, 50% featured guarantee carryover, and the separate 120th Draw Bonus across 10 account scenarios.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/guides/gacha-pity-120-bonus-math/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="7DS Origin Gacha Pity &amp; 120th Draw Bonus Math: 10-Scenario Budget Table">
+  <meta property="og:description" content="Exact worst-case Hero Pick Up math derived strictly from official 80-SSR and 120-bonus rules, with a 10-scenario matrix and common miscalculation traps.">
+  <meta property="og:url" content="https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="7DS Origin Gacha Pity &amp; 120th Draw Bonus Math">
+  <meta name="twitter:description" content="10-scenario Hero Pick Up draw matrix, piecewise formula, and early-pickup stopping math.">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261129">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"7DS Origin Gacha Pity and 120th Draw Bonus Math: 10-Scenario Budget Table","description":"Rule-derived mathematical breakdown of 80-draw SSR pity, featured guarantee carryover, and the independent 120th Draw Bonus in Seven Deadly Sins Origin.","datePublished":"2026-12-01","dateModified":"2026-12-01","url":"https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/","mainEntityOfPage":"https://7sinsorigin.com/guides/gacha-pity-120-bonus-math/","image":"https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg","inLanguage":"en","author":{"@type":"Person","name":"Bingkun Zhao"},"publisher":{"@type":"Organization","name":"7sinsorigin.com","logo":{"@type":"ImageObject","url":"https://7sinsorigin.com/assets/img/brand/logo-mark.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is the fresh-start worst case 120 draws instead of 160?","acceptedAnswer":{"@type":"Answer","text":"Because Hero Pick Up banners run two parallel guarantee mechanisms: ordinary SSR pity (up to 160 draws if your first SSR at 80 is off-featured) and a once-per-banner 120th Draw Bonus that awards the featured hero at 120 draws on that banner. Staying on one banner triggers the 120 bonus 40 draws sooner than the two-SSR worst case."}},{"@type":"Question","name":"When does the 160-draw ceiling actually apply?","acceptedAnswer":{"@type":"Answer","text":"Once you have already claimed that banner's one-time 120th Draw Bonus, the bonus route is removed. For any further copies on the same banner, only the ordinary SSR route (80 - p if guaranteed, or 160 - p if unguaranteed) applies."}},{"@type":"Question","name":"Does the 120th Draw Bonus carry over to the next banner?","acceptedAnswer":{"@type":"Answer","text":"No. Official notices confirm that while ordinary SSR pity count and featured-guarantee status carry over to subsequent Hero Pick Up banners, the 120th Draw Bonus progress is locked to its own banner and resets when that banner ends."}},{"@type":"Question","name":"What happens if I lose the 50/50 at draw 80 from a fresh start?","acceptedAnswer":{"@type":"Answer","text":"Your ordinary SSR pity resets to 0 and your featured-guarantee flag turns on (requiring up to 80 more draws on the SSR route), while your 120th Draw Bonus gauge stands at 80/120—meaning only 40 more draws on the same banner are needed to claim the featured hero via the bonus."}},{"@type":"Question","name":"Does this guide assume a hidden soft-pity curve or real-money ticket price?","acceptedAnswer":{"@type":"Answer","text":"No. Official notices do not publish a soft-pity ramp or universal conversion price. Every number in this guide is an exact upper bound derived strictly from the confirmed 80-draw SSR, 50% featured, carryover, and 120-draw bonus rules."}},{"@type":"Question","name":"Do Regular Hero Draw Tickets count toward Hero Pick Up pity or the 120 bonus?","acceptedAnswer":{"@type":"Answer","text":"No. Regular Hero Draw Tickets belong to a separate pool and never advance Hero Pick Up SSR pity, featured guarantee, or the 120th Draw Bonus."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>Menu</button>
+      <nav class="nav-links"><a href="/">Home</a><a href="/banners/current/">Banners</a><a href="/tier-list/">Investment priorities</a><a href="/beginner-guide/">Guides</a><a href="/events-schedule/">Events</a><a href="/news/">News</a><a href="/zh/guides/gacha-pity-120-bonus-math/" lang="zh">中文</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/">Home</a> / <a href="/systems/">Systems</a> / Gacha Pity &amp; 120 Bonus Math</p>
+        <h1>7DS Origin Gacha Pity &amp; 120th Draw Bonus Math: Complete 10-Scenario Table</h1>
+        <p><strong>Most gacha budgeting mistakes in Seven Deadly Sins: Origin come from treating the 80-draw SSR pity and the 120th Draw Bonus as one single counter.</strong> They are two separate tracks with different carryover rules—and understanding their exact mathematical boundary can save you 40 to 80 Hero Pick Up tickets per banner.</p>
+        <p class="small">By Bingkun Zhao · Last verified: <time datetime="2026-12-01">December 1, 2026</time> · Derived strictly from official Netmarble Hero Pick Up rules (Notices <a href="https://7origin.netmarble.com/en/news/8/374" target="_blank" rel="noopener">374</a> &amp; <a href="https://7origin.netmarble.com/en/news/8/375" target="_blank" rel="noopener">375</a>).</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <figure class="article-hero">
+          <img src="/assets/img/worldview/dragons-grave-home.jpg" alt="Dragon's Grave backdrop for the Seven Deadly Sins Origin gacha pity math guide" width="800" height="514" loading="lazy" decoding="async">
+          <figcaption>Two independent safety nets run simultaneously on every Hero Pick Up banner: track SSR pity (p), featured guarantee (g), and bonus progress (b) separately.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>The exact two-track formula (and what it does not assume)</h2>
+          <p>Before reading any budget table, define the three exact state variables printed on your selected Hero Pick Up screen:</p>
+          <ul class="list-clean">
+            <li><code>p</code> (0 to 79): <strong>Draws since your last SSR</strong> on Hero Pick Up banners. Resets to 0 whenever any SSR appears, whether featured or off-featured. Carries over between Hero Pick Up banners.</li>
+            <li><code>g</code> (Yes or No): <strong>Featured-guarantee state</strong>. Turns to <em>Yes</em> only after you obtain a non-featured SSR on a Hero Pick Up banner. Carries over between Hero Pick Up banners. When <code>g = No</code>, the next SSR has a confirmed 50% conditional probability of being the featured hero.</li>
+            <li><code>b</code> (0 to 119, plus Claimed Yes/No): <strong>Selected banner’s 120th Draw Bonus gauge</strong>. Awarded once per banner at draw 120, does <em>not</em> reset if you pull the featured hero early, and does <strong>not</strong> carry over to any other banner.</li>
+          </ul>
+          <p>For your <strong>next single copy</strong> of the selected featured hero while staying on that banner before it closes:</p>
+          <ul class="list-clean">
+            <li><strong>Ordinary SSR route worst case:</strong> <code>SSR_route = (80 − p)</code> if <code>g = Yes</code>; otherwise <code>SSR_route = (160 − p)</code>.</li>
+            <li><strong>Bonus route remaining cost:</strong> <code>Bonus_route = (120 − b)</code> if the 120th Draw Bonus is still unclaimed; otherwise this route is unavailable.</li>
+            <li><strong>Conservative draw ceiling:</strong> <code>Budget = min(SSR_route, Bonus_route)</code> when the bonus is unclaimed, or <code>Budget = SSR_route</code> after the bonus has been claimed.</li>
+          </ul>
+          <p><strong>Methodology transparency:</strong> Official notices do not publish a hidden soft-pity curve, expected average draw cost, or universal cash-to-ticket conversion price. Every figure below is a strict, verifiable mathematical upper bound—not a guess at average luck. To compute your own custom numbers automatically, use our <a href="/current-banner-worth-it/#budget-calculator">Interactive Pull Budget Calculator</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>10-scenario Hero Pick Up worst-case budget matrix</h2>
+          <p>Find the row closest to your current in-game counters to see which safety net actually governs your worst-case draw spend:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Starting state (<code>p</code>, <code>g</code>, <code>b</code>)</th>
+                  <th>SSR route</th>
+                  <th>120-bonus route</th>
+                  <th>Worst-case ceiling</th>
+                  <th>Which route governs?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td><code>p=0</code>, No guarantee, <code>b=0</code> (unclaimed)</td>
+                  <td>160</td>
+                  <td>120</td>
+                  <td><strong>120 draws</strong></td>
+                  <td>120-bonus saves 40 draws vs. two-SSR worst case</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><code>p=20</code>, No guarantee, <code>b=0</code> (unclaimed)</td>
+                  <td>140</td>
+                  <td>120</td>
+                  <td><strong>120 draws</strong></td>
+                  <td>120-bonus still caps worst case at 120</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td><code>p=40</code>, No guarantee, <code>b=0</code> (unclaimed)</td>
+                  <td>120</td>
+                  <td>120</td>
+                  <td><strong>120 draws</strong></td>
+                  <td>Exact tie between two-SSR route and 120-bonus</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td><code>p=60</code>, No guarantee, <code>b=0</code> (unclaimed)</td>
+                  <td>100</td>
+                  <td>120</td>
+                  <td><strong>100 draws</strong></td>
+                  <td>Carried pity makes the SSR route 20 draws cheaper</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td><code>p=0</code>, <strong>Guaranteed</strong>, <code>b=0</code> (unclaimed)</td>
+                  <td>80</td>
+                  <td>120</td>
+                  <td><strong>80 draws</strong></td>
+                  <td>Carried featured guarantee caps worst case at 80</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td><code>p=55</code>, <strong>Guaranteed</strong>, <code>b=0</code> (unclaimed)</td>
+                  <td>25</td>
+                  <td>120</td>
+                  <td><strong>25 draws</strong></td>
+                  <td>Fastest guaranteed copy; ignore 120 bonus afterward</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td><code>p=0</code>, <strong>Guaranteed</strong>, <code>b=80</code> (lost 50/50 at 80)</td>
+                  <td>80</td>
+                  <td>40</td>
+                  <td><strong>40 draws</strong></td>
+                  <td>120-bonus finishes the job in half the draws of a second SSR</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td><code>p=20</code>, No guarantee, <code>b=95</code> (pulled early at 75)</td>
+                  <td>140</td>
+                  <td>25</td>
+                  <td><strong>25 draws</strong></td>
+                  <td>Bonus route dominates if you intentionally want a duplicate</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td><code>p=0</code>, No guarantee, <strong>Bonus claimed</strong></td>
+                  <td>160</td>
+                  <td>Unavailable</td>
+                  <td><strong>160 draws</strong></td>
+                  <td>True 160-draw ceiling applies only after the bonus is spent</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td><code>p=30</code>, <strong>Guaranteed</strong>, <strong>Bonus claimed</strong></td>
+                  <td>50</td>
+                  <td>Unavailable</td>
+                  <td><strong>50 draws</strong></td>
+                  <td>Ordinary carried guarantee governs cleanly</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">Important check after claiming the 120th Draw Bonus: official notices do not state whether receiving the bonus alters your ordinary SSR pity count or featured-guarantee flag. Always re-read your live banner counters immediately after claiming the 120 bonus rather than assuming how the UI updates.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>Three classic math traps that cost players 40–80 tickets</h2>
+          <h3>Trap 1: Splitting draws across two active Hero Pick Up banners</h3>
+          <p>Suppose Melascula and Gowther are both open in Version 2.4, and you start with <code>p=0, g=No, b=0</code> and 120 tickets. Spending 60 draws on Melascula and 60 draws on Gowther produces an overall SSR pity progression of 120 draws, which can land a single off-featured SSR at draw 80 and leave you at <code>p=40, g=Yes</code>—with <strong>60/120</strong> bonus progress on Melascula and <strong>60/120</strong> on Gowther. You spent 120 tickets and walked away with <strong>zero</strong> featured heroes. Spending all 120 on a single banner mathematically guaranteed at least one featured hero through the 120th Draw Bonus.</p>
+          <h3>Trap 2: Forgetting that losing a 50/50 at draw 80 leaves only 40 draws to bonus</h3>
+          <p>Many players panic after losing their first 50/50 on draw 80 from a fresh banner and assume they need “another 80 draws” to finish. Look at Row 7 in the matrix above: your SSR pity reset to 0, but your banner bonus sits at <strong>80/120</strong>. You need at most <strong>40 additional draws</strong> on that same banner before closing maintenance to claim the featured hero—not 80.</p>
+          <h3>Trap 3: Chasing the 120th Draw Bonus because you got lucky early</h3>
+          <p>Imagine pulling your target featured hero on draw 20 (<code>b=20</code>). Because early pickups do not reset the bonus gauge, the UI still shows <code>20/120</code>—only 100 draws away from a duplicate! That psychological framing tricks players into spending 100 tickets they never budgeted. Treat an early pickup as a completed goal: 100 saved tickets are almost always more flexible than an unplanned duplicate, especially right before a December 9 Version 2.5 changeover.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>How to audit your usable draw pool honestly</h2>
+          <p>Even perfect pity math fails if you inflate your starting ticket count. Before committing to a banner, separate your inventory into three strict buckets (also covered in our <a href="/currency-guide/">Version 2.4 Currency Ledger</a>):</p>
+          <ol class="list-clean">
+            <li><strong>Immediately usable Hero Pick Up Draw Tickets:</strong> Count only tickets already sitting in your bag that explicitly say <em>Hero Pick Up Draw Ticket</em>.</li>
+            <li><strong>Guaranteed pre-maintenance event tickets:</strong> Add only tickets whose unlock condition and deadline you can realistically finish before the banner closes—for example, Conqueror’s Path Raid missions before the December 9 maintenance.</li>
+            <li><strong>Star Fragments (only after checking live conversion):</strong> Keep Star Fragments on a separate line until you inspect the exact in-game exchange rate and decide whether you want to convert them. Never include Regular Hero Draw Tickets or Exclusive Skin tickets in a Hero Pick Up budget.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>Frequently asked questions</h2>
+          <details><summary>Why is the fresh-start worst case 120 draws instead of 160?</summary><p>Because Hero Pick Up banners run two parallel guarantee mechanisms: ordinary SSR pity (up to 160 draws if your first SSR at 80 is off-featured) and a once-per-banner 120th Draw Bonus that awards the featured hero at 120 draws on that banner. Staying on one banner triggers the 120 bonus 40 draws sooner than the two-SSR worst case.</p></details>
+          <details><summary>When does the 160-draw ceiling actually apply?</summary><p>Once you have already claimed that banner's one-time 120th Draw Bonus, the bonus route is removed. For any further copies on the same banner, only the ordinary SSR route (80 − p if guaranteed, or 160 − p if unguaranteed) applies.</p></details>
+          <details><summary>Does the 120th Draw Bonus carry over to the next banner?</summary><p>No. Official notices confirm that while ordinary SSR pity count and featured-guarantee status carry over to subsequent Hero Pick Up banners, the 120th Draw Bonus progress is locked to its own banner and resets when that banner ends.</p></details>
+          <details><summary>What happens if I lose the 50/50 at draw 80 from a fresh start?</summary><p>Your ordinary SSR pity resets to 0 and your featured-guarantee flag turns on (requiring up to 80 more draws on the SSR route), while your 120th Draw Bonus gauge stands at 80/120—meaning only 40 more draws on the same banner are needed to claim the featured hero via the bonus.</p></details>
+          <details><summary>Does this guide assume a hidden soft-pity curve or real-money ticket price?</summary><p>No. Official notices do not publish a soft-pity ramp or universal conversion price. Every number in this guide is an exact upper bound derived strictly from the confirmed 80-draw SSR, 50% featured, carryover, and 120-draw bonus rules.</p></details>
+          <details><summary>Do Regular Hero Draw Tickets count toward Hero Pick Up pity or the 120 bonus?</summary><p>No. Regular Hero Draw Tickets belong to a separate pool and never advance Hero Pick Up SSR pity, featured guarantee, or the 120th Draw Bonus.</p></details>
+          <p class="small">Next checks: <a href="/current-banner-worth-it/#budget-calculator">Interactive Pull Calculator</a> · <a href="/guides/melascula-vs-gowther-banner-guide/">Melascula vs Gowther Guide</a> · <a href="/systems/gacha-pity/">Gacha Pity Rules</a> · <a href="/pity-carry-over/">Pity Carryover Guide</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <button type="button" class="privacy-link-button" data-privacy-settings>Privacy choices</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>Independent fan guide not affiliated with, endorsed by, or authorized by Netmarble Corp. All game titles and trademarks belong to their respective owners.</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261129"></script>
+</body>
+</html>

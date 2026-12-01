@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 1, 2026 — AdSense compliance additions and 3 bilingual deep guides
+
+- Stage A (additive only, zero existing TDH changes): appended regional privacy rights (EEA/UK/Switzerland/US states) to EN/ZH `/privacy/`, maintainer attribution and contact email to EN/ZH `/about/`, site-wide Netmarble trademark non-affiliation footer disclaimers via `scripts/content_policy.py`, and `xhtml:link` hreflang alternates to all `sitemap.xml` URLs.
+- Stage B (additive original depth): published three 1,450–1,950-word bilingual evergreen guides — `/guides/melascula-vs-gowther-banner-guide/`, `/guides/gacha-pity-120-bonus-math/`, and `/guides/14-day-roadmap-to-world-level-5/` (plus `/zh/` mirrors) — with additive internal links from `/banners/` and `/beginner-guide/`.
+- Validated scale: 494 tracked HTML pages and 126 unique indexable sitemap URLs (0 errors, 0 policy drift).
+
 ## November 29, 2026 — AdSense content-value optimization and Version 2.4 alignment
 
 - Rebuilt 12 EN/ZH core hub and guide pairs (homepages, `/codes/`, `/banners/`, `/characters/`, `/daily-checklist/`, `/currency-guide/`, `/systems/`, `/beginner-guide/`, `/tier-list/`, `/events-schedule/`, `/current-banner-worth-it/`, and `/about/`) to remove stale Version 2.2 contradictions, surface the 4 confirmed Version 2.4 livestream codes (valid through December 8 at 14:59 UTC), and add local visual headers and comparison tables.

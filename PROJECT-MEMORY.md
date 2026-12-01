@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 1, 2026 — AdSense Stage A compliance & Stage B original guides
+
+- Preserved all existing page Titles, Descriptions, H1s, and body copy; appended regional privacy rights to EN/ZH `/privacy/`, maintainer attribution (`Bingkun Zhao`) to EN/ZH `/about/`, site-wide Netmarble non-affiliation footer disclaimers, and `xhtml:link` alternates across `sitemap.xml`.
+- Added 3 bilingual deep guides (6 pages, 1,458–1,945 EN words): `/guides/melascula-vs-gowther-banner-guide/`, `/guides/gacha-pity-120-bonus-math/`, and `/guides/14-day-roadmap-to-world-level-5/` with `/zh/` mirrors and additive hub links.
+- Current validated scale: 494 tracked HTML pages, 126 unique sitemap URLs, 0 errors, and 0 policy drift.
+
 ## November 29, 2026 — AdSense content-value optimization and Version 2.4 alignment
 
 - Archived 85 ended short maintenance/patch/outage/mini-event news pairs (170 pages) via `content-policy.json` (`news_archives`), keeping them reachable in `/news/` with archive banners and `noindex,follow`, while focusing `sitemap.xml` on 120 high-value indexable URLs (52 core guides/hubs/trust pages + 68 substantive current/system/roadmap news pages).
