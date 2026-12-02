@@ -1,5 +1,11 @@
 # Project Experience
 
+## December 2, 2026 — Version 2.4 fishing patch refresh
+
+- Official Netmarble list/detail API reaches article `id 391`. Article `id 388` (`modDate` `2026-11-30T02:32:28Z`) resolves `Set the Hook`, improves Cordin Legendary Fish spawn timing, removes other players’ fishing visuals/sounds and fixes fishing-spot crashes. Article 390 (`modDate` `2026-12-01T09:19:06.624Z`) fixes the Rozena Wave `Catch a Real Big Fish!` progression issue; article 391 (`modDate` `2026-12-01T11:19:54.994Z`) fixes intermittent Cordin Legendary Fish disappearance.
+- Updated the existing bilingual Version 2.4 Known Issues and bugs/errors routes, homepage/news discovery, and sitemap lastmods. The current official issues are PS5/controller dial selection, Steam error 30021225-0, party movement and falling beneath the ground; do not add a thin patch page or infer broader fishing mechanics.
+- Current route boundary remains Melascula/Gowther through the December 9 maintenance UTC. Validation and live publish results belong to the automation run record after release checks.
+
 ## December 1, 2026 — AdSense precheck Stage A (compliance) & Stage B (original deep guides)
 
 - Addressed the December 1 AdSense precheck report (`seo.web.cafe`, 0 Fail / ready to submit) under a strict additive-only rule: zero existing page Titles, Descriptions, H1s, or existing body paragraphs were altered.

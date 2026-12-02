@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 2, 2026 — Version 2.4 fishing issue fixes
+
+- The official Netmarble API now reaches article `id 391`; article `id 388` (November 27) and new articles `id 390` and `391` document the fishing fixes. They resolve `Set the Hook`, the Rozena Wave-owned `Catch a Real Big Fish!` progression block, intermittent Cordin Legendary Fish appearance, fishing-spot crashes and related event issues. The current official list is PS5/controller dial selection, Steam error 30021225-0, party movement and falling beneath the ground.
+- Updated the bilingual Version 2.4 Known Issues pages, bugs/errors hubs, homepage/latest-notice routes, news indexes and sitemap lastmods. The short patch notices were merged into the existing troubleshooting coverage rather than published as thin duplicate pages; no banner, rate, pity or speculative gameplay claim was added.
+- Release validation target is 494 tracked HTML pages and 126 unique indexable sitemap URLs; current banners remain Melascula and Gowther through the December 9 maintenance UTC.
+
 ## December 1, 2026 — AdSense compliance additions and 3 bilingual deep guides
 
 - Stage A (additive only, zero existing TDH changes): appended regional privacy rights (EEA/UK/Switzerland/US states) to EN/ZH `/privacy/`, maintainer attribution and contact email to EN/ZH `/about/`, site-wide Netmarble trademark non-affiliation footer disclaimers via `scripts/content_policy.py`, and `xhtml:link` hreflang alternates to all `sitemap.xml` URLs.
