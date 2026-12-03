@@ -52,7 +52,6 @@
     "systems/progression-and-upgrades": "Incomplete instructions: no verified steps, locations, recipes, costs, or test record for the promised task. Withdrawn until substantive evidence is available.",
     "unlink-account": "Incomplete instructions: no verified steps, locations, recipes, costs, or test record for the promised task. Withdrawn until substantive evidence is available.",
     "update-failed": "Incomplete instructions: no verified steps, locations, recipes, costs, or test record for the promised task. Withdrawn until substantive evidence is available.",
-    "what-to-buy-in-shop": "Incomplete instructions: no verified steps, locations, recipes, costs, or test record for the promised task. Withdrawn until substantive evidence is available.",
     "top-10-beginner-mistakes-after-launch": "Incomplete instructions: no verified steps, locations, recipes, costs, or test record for the promised task. Withdrawn until substantive evidence is available.",
     "characters/clotho": "Profile mixed story/reference material with untested role, value, or current-banner claims. Use official hero announcements until this profile is reverified.",
     "characters/daisy": "Profile mixed story/reference material with untested role, value, or current-banner claims. Use official hero announcements until this profile is reverified.",
@@ -99,7 +98,8 @@
   },
   "notes": "Manual editorial decisions, not word-count thresholds or Google verdicts. Every route applies to EN and ZH. News remains a dated official-source archive. Reinstatement requires substantive evidence and explicit review.",
   "reinstated": [
-    "systems/leaderboards"
+    "systems/leaderboards",
+    "what-to-buy-in-shop"
   ],
   "news_archives": {
     "news/2026/02/global-launch-briefing": "Ended limited-time event, early launch bulletin, or short summary notice; preserved in /news/ archive with noindex.",

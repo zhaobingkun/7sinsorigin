@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 3, 2026 — Ashu's Supply Cart II official notice
+
+- The official Netmarble API now reaches article `id 392`, published December 2 and updated at `2026-12-03T01:27:16Z`. It confirms that Ashu's Supply Cart ends after the December 9 maintenance and Ashu's Supply Cart II replaces it with new daily and instant rewards, while active benefit time carries over and updated instant rewards are not retroactive.
+- Reinstated the evidence-backed bilingual `/what-to-buy-in-shop/` route, added the official reward comparison and explicit price/Version 2.5 uncertainty boundary, and linked it from both homepages and news indexes. Added both URLs to `sitemap.xml`.
+- Release validation target is 494 tracked HTML pages and 128 unique indexable sitemap URLs; current banners remain Melascula and Gowther through the December 9 maintenance UTC.
+
 ## December 2, 2026 — Version 2.4 fishing issue fixes
 
 - The official Netmarble API now reaches article `id 391`; article `id 388` (November 27) and new articles `id 390` and `391` document the fishing fixes. They resolve `Set the Hook`, the Rozena Wave-owned `Catch a Real Big Fish!` progression block, intermittent Cordin Legendary Fish appearance, fishing-spot crashes and related event issues. The current official list is PS5/controller dial selection, Steam error 30021225-0, party movement and falling beneath the ground.

@@ -100,6 +100,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/events-schedule/" />
   </url>
   <url>
+    <loc>https://7sinsorigin.com/what-to-buy-in-shop/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/what-to-buy-in-shop/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/what-to-buy-in-shop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/what-to-buy-in-shop/" />
+  </url>
+  <url>
     <loc>https://7sinsorigin.com/news/2026/11/version-2-4-update-details/</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -233,6 +242,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/events-schedule/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/events-schedule/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/events-schedule/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/zh/what-to-buy-in-shop/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/what-to-buy-in-shop/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/what-to-buy-in-shop/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/what-to-buy-in-shop/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/daily-checklist/</loc>

@@ -1,5 +1,11 @@
 # Project Experience
 
+## December 3, 2026 — Ashu's Supply Cart II official notice
+
+- Official Netmarble article `id 392` is a real new product-change notice, published December 2 and updated at `2026-12-03T01:27:16Z`. It confirms Ashu's Supply Cart will be replaced after the December 9 maintenance by Ashu's Supply Cart II, with Brilliant/Radiant Potion of Enchantment replacing Charm potions in the listed rewards, Star Fragment ×1,200 and Loyalty ×125 unchanged, active benefit time carried over, and updated instant rewards not granted retroactively.
+- Reinstated the bilingual `what-to-buy-in-shop` route after explicit editorial review because the official table provides substantive evidence. Keep prices, purchase limits, full Version 2.5 shop contents and value rankings unconfirmed until later official details.
+- Updated homepage and news-index discovery plus both sitemap alternates. Current banner routing remains Melascula/Gowther through the December 9 maintenance UTC; no banner successor or unsupported gameplay conclusion was inferred.
+
 ## December 2, 2026 — Version 2.4 fishing patch refresh
 
 - Official Netmarble list/detail API reaches article `id 391`. Article `id 388` (`modDate` `2026-11-30T02:32:28Z`) resolves `Set the Hook`, improves Cordin Legendary Fish spawn timing, removes other players’ fishing visuals/sounds and fixes fishing-spot crashes. Article 390 (`modDate` `2026-12-01T09:19:06.624Z`) fixes the Rozena Wave `Catch a Real Big Fish!` progression issue; article 391 (`modDate` `2026-12-01T11:19:54.994Z`) fixes intermittent Cordin Legendary Fish disappearance.

@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 3, 2026 — Ashu's Supply Cart II official notice
+
+- Official article `id 392` was published December 2 and materially updated at exact API time `2026-12-03T01:27:16Z`. It confirms the December 9 maintenance replacement of Ashu's Supply Cart with Ashu's Supply Cart II, the Charm-to-Enchantment reward changes, unchanged Star Fragment and Loyalty instant rewards, active-benefit carryover, non-retroactive instant rewards, and the up-to-seven-Pet capture range for Potions of Enchantment.
+- Reinstated the bilingual `what-to-buy-in-shop` route under explicit editorial review because this notice supplies substantive, source-linked product evidence. Keep the page focused on confirmed changes; do not invent price, purchase limits, a complete Version 2.5 shop list or a universal value ranking.
+- Refreshed both homepages, news indexes and sitemap. Current Melascula/Gowther routing remains unchanged through the December 9 maintenance UTC. Validated scale target is 494 tracked HTML pages and 128 unique sitemap URLs.
+
 ## December 2, 2026 — Version 2.4 fishing issue fixes
 
 - Official API article `id 388` (November 27) resolved the fishing `Set the Hook` issue, improved Cordin Legendary Fish spawn timing, removed other players’ fishing visuals/sounds and fixed fishing-spot crashes. Articles `id 390` and `391` (December 1) then fixed the Rozena Wave `Catch a Real Big Fish!` progression block and intermittent Cordin Legendary Fish appearance. The current official list is PS5/controller dial selection, Steam error 30021225-0, party movement and falling beneath the ground.
