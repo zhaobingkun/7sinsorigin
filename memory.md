@@ -1,5 +1,11 @@
 # Project Experience
 
+## December 4, 2026 — Year-End Developer Commentary
+
+- Official Netmarble API article `id 389` is a real new notice, published and modified at `2026-12-03T07:00:05Z`. It confirms a 3,000 Star Fragment year-end gift delivered by in-game mailbox and claimable until March 24, 2027 at 07:00 UTC, plus an official developer commentary video.
+- Added bilingual year-end commentary pages, homepage/news-index discovery and both sitemap alternates. Preserve the evidence boundary: the written notice does not confirm a full Version 2.5 schedule, banner, rates, pity changes or characters, so do not derive those from the video title.
+- Direct shell DNS initially failed for the official API; an approved direct network retry succeeded. Current Melascula/Gowther routing remains through the December 9 maintenance UTC.
+
 ## December 3, 2026 — Ashu's Supply Cart II official notice
 
 - Official Netmarble article `id 392` is a real new product-change notice, published December 2 and updated at `2026-12-03T01:27:16Z`. It confirms Ashu's Supply Cart will be replaced after the December 9 maintenance by Ashu's Supply Cart II, with Brilliant/Radiant Potion of Enchantment replacing Charm potions in the listed rewards, Star Fragment ×1,200 and Loyalty ×125 unchanged, active benefit time carried over, and updated instant rewards not granted retroactively.

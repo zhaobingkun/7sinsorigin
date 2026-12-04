@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 4, 2026 — Year-End Developer Commentary
+
+- Official Netmarble article `id 389` was published December 3 at `2026-12-03T07:00:05Z`. It confirms a 3,000 Star Fragment gift delivered through the in-game mailbox and claimable until `2027-03-24T07:00:00Z`, and links the official year-end developer commentary video.
+- Added bilingual `/news/2026/12/year-end-developer-commentary/` coverage, refreshed both homepages and news indexes, and added both URLs to `sitemap.xml`. The page explicitly separates the linked video from confirmed written V2.5 facts; no banner, rate, pity, character or maintenance claim was inferred.
+- Release validation target is 496 tracked HTML pages and 130 unique indexable sitemap URLs; current Melascula/Gowther routing remains through the December 9 maintenance UTC.
+
 ## December 3, 2026 — Ashu's Supply Cart II official notice
 
 - The official Netmarble API now reaches article `id 392`, published December 2 and updated at `2026-12-03T01:27:16Z`. It confirms that Ashu's Supply Cart ends after the December 9 maintenance and Ashu's Supply Cart II replaces it with new daily and instant rewards, while active benefit time carries over and updated instant rewards are not retroactive.

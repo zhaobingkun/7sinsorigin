@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 4, 2026 — Year-End Developer Commentary
+
+- Official API article `id 389` was published at exact timestamp `2026-12-03T07:00:05Z`. It confirms 3,000 Star Fragments delivered through the in-game mailbox, claimable until `2027-03-24T07:00:00Z`, and links the official year-end developer commentary video.
+- Added bilingual `/news/2026/12/year-end-developer-commentary/` pages plus homepage/news-index discovery and sitemap alternates. Keep the written-fact boundary explicit: the notice does not publish a complete V2.5 schedule, banner lineup, rates, pity changes or character details.
+- Current Melascula/Gowther routing remains unchanged through the December 9 maintenance UTC. Validated scale target is 496 tracked HTML pages and 130 unique sitemap URLs.
+
 ## December 3, 2026 — Ashu's Supply Cart II official notice
 
 - Official article `id 392` was published December 2 and materially updated at exact API time `2026-12-03T01:27:16Z`. It confirms the December 9 maintenance replacement of Ashu's Supply Cart with Ashu's Supply Cart II, the Charm-to-Enchantment reward changes, unchanged Star Fragment and Loyalty instant rewards, active-benefit carryover, non-retroactive instant rewards, and the up-to-seven-Pet capture range for Potions of Enchantment.
