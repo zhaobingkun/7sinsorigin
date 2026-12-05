@@ -1,5 +1,11 @@
 # Project Experience
 
+## December 5, 2026 — Version 2.4 Known Issues refresh
+
+- Official Netmarble article `id 381` was materially updated at `2026-12-04T04:08:00Z`. It adds a Ban Greatsword Normal Skill `Breaking Smash` animation slowdown in certain consecutive uses while in the Berserker state, with no published workaround, and marks the PS5 Shop/Hawk Pass menu access issue resolved.
+- Updated the existing bilingual Version 2.4 Known Issues and bugs/errors routes, homepages, news indexes and sitemap lastmods. Keep current Melascula/Gowther routing through the December 9 maintenance UTC; do not infer a successor banner, rates, pity changes or gameplay-strength conclusion.
+- API list/detail verification succeeded through the official Netmarble sources; this was a material modification, not a new article page. Local validation and live production verification are still required before reporting release success.
+
 ## December 4, 2026 — Year-End Developer Commentary
 
 - Official Netmarble API article `id 389` is a real new notice, published and modified at `2026-12-03T07:00:05Z`. It confirms a 3,000 Star Fragment year-end gift delivered by in-game mailbox and claimable until March 24, 2027 at 07:00 UTC, plus an official developer commentary video.

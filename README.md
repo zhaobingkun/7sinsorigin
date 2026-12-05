@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 5, 2026 — Version 2.4 Known Issues refresh
+
+- Official Netmarble article `id 381` was materially updated at exact API time `2026-12-04T04:08:00Z`. It adds a Ban Greatsword Normal Skill `Breaking Smash` animation-slowdown issue when used consecutively in the Berserker state and marks the PlayStation 5 Shop/Hawk Pass menu access issue resolved.
+- Updated the existing bilingual Version 2.4 Known Issues pages, EN/ZH bugs-errors hubs, homepages, news indexes, sitemap lastmods, and project records. No separate thin patch page, workaround, banner successor, rate, pity or speculative gameplay claim was added.
+- Current Melascula/Gowther routing remains through the December 9 maintenance UTC. Release validation target is 496 tracked HTML pages and 130 unique indexable sitemap URLs.
+
 ## December 4, 2026 — Year-End Developer Commentary
 
 - Official Netmarble article `id 389` was published December 3 at `2026-12-03T07:00:05Z`. It confirms a 3,000 Star Fragment gift delivered through the in-game mailbox and claimable until `2027-03-24T07:00:00Z`, and links the official year-end developer commentary video.
