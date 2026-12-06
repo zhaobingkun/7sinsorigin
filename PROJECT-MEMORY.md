@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 6, 2026 — Homepage and news freshness alignment
+
+- The official Netmarble list still ends at article `id 389`; no new official article or material change beyond the December 4 `id 381` Known Issues update was found. The current Melascula/Gowther boundary remains the December 9 maintenance UTC.
+- Reordered the redesigned EN/ZH homepage latest-notice summaries and news indexes so the December 4 Version 2.4 Known Issues update appears before the December 3 notices. Kept the older December 1 fishing-fix summary explicitly historical and did not expand the V2.5 commentary video into unconfirmed schedule, banner, rate or character claims.
+- Updated only the four homepage/news sitemap `lastmod` values to December 6. Page scale remains 496 tracked HTML pages and 130 unique indexable sitemap URLs.
+
 ## December 5, 2026 — Version 2.4 Known Issues refresh
 
 - Official Netmarble article `id 381` changed at exact API time `2026-12-04T04:08:00Z`. The update adds a Ban Greatsword Normal Skill `Breaking Smash` animation-speed issue when used consecutively in the Berserker state; no workaround is published. It marks the PlayStation 5 Shop and Hawk Pass menu access issue resolved.

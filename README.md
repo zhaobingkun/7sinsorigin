@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 6, 2026 — Homepage and news freshness alignment
+
+- The official Netmarble list still ends at article `id 389`; no new official article or material change beyond the December 4 `id 381` Known Issues update was found. Current Melascula/Gowther routing remains through the December 9 maintenance UTC.
+- Reordered the redesigned bilingual homepage latest-notice summaries and news indexes so the December 4 Version 2.4 Known Issues update is the first current item. The older December 1 fishing-fix entry remains clearly historical, and the V2.5 commentary video is not treated as a written schedule.
+- Updated the EN/ZH homepage and news-index sitemap `lastmod` values to December 6. Page scale remains 496 tracked HTML pages and 130 unique indexable sitemap URLs.
+
 ## December 5, 2026 — Version 2.4 Known Issues refresh
 
 - Official Netmarble article `id 381` was materially updated at exact API time `2026-12-04T04:08:00Z`. It adds a Ban Greatsword Normal Skill `Breaking Smash` animation-slowdown issue when used consecutively in the Berserker state and marks the PlayStation 5 Shop/Hawk Pass menu access issue resolved.

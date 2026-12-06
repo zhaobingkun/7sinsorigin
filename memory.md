@@ -1,5 +1,11 @@
 # Project Experience
 
+## December 6, 2026 — Homepage and news freshness alignment
+
+- Official list verification still ends at article `id 389`; no new official article or material modification was found after the December 4 `id 381` Known Issues update.
+- The redesigned EN/ZH homepage and news index had a chronological inconsistency: the December 4 Known Issues update appeared below older November entries. Reordered the current cards and summaries, while keeping the December 1 fishing-fix line historical and preserving the explicit V2.5 uncertainty boundary.
+- Updated only the four affected homepage/news sitemap `lastmod` values. No new page, banner successor, rate, pity, character, or gameplay-strength claim was added.
+
 ## December 5, 2026 — Version 2.4 Known Issues refresh
 
 - Official Netmarble article `id 381` was materially updated at `2026-12-04T04:08:00Z`. It adds a Ban Greatsword Normal Skill `Breaking Smash` animation slowdown in certain consecutive uses while in the Berserker state, with no published workaround, and marks the PS5 Shop/Hawk Pass menu access issue resolved.
