@@ -2,12 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://7sinsorigin.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/news/2026/12/version-2-5-maintenance-schedule/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/12/version-2-5-maintenance-schedule/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/12/version-2-5-maintenance-schedule/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/12/version-2-5-maintenance-schedule/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/zh/news/2026/12/version-2-5-maintenance-schedule/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/12/version-2-5-maintenance-schedule/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/12/version-2-5-maintenance-schedule/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/12/version-2-5-maintenance-schedule/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/12/year-end-developer-commentary/</loc>
@@ -65,7 +83,7 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/" />
@@ -110,7 +128,7 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/events-schedule/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/events-schedule/" />
@@ -146,7 +164,7 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/" />
@@ -218,7 +236,7 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/" />
@@ -254,7 +272,7 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/events-schedule/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/events-schedule/" />
@@ -299,7 +317,7 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/news/2026/11/version-2-4-known-issues/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/11/version-2-4-known-issues/" />
@@ -324,14 +342,14 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/banners/current/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/current/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/current/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/current/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/banners/upcoming/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/upcoming/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/upcoming/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/upcoming/" />
@@ -365,14 +383,14 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/banners/current/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/current/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/current/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/current/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/banners/upcoming/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/banners/upcoming/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/banners/upcoming/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/banners/upcoming/" />
@@ -399,14 +417,14 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/bugs-errors/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/bugs-errors/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/bugs-errors/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/bugs-errors/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/bugs-errors/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/bugs-errors/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/bugs-errors/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/bugs-errors/" />
@@ -441,14 +459,14 @@
   </url>
   <url>
     <loc>https://7sinsorigin.com/current-banner-worth-it/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/current-banner-worth-it/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/current-banner-worth-it/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/current-banner-worth-it/" />
   </url>
   <url>
     <loc>https://7sinsorigin.com/zh/current-banner-worth-it/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/current-banner-worth-it/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/current-banner-worth-it/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/current-banner-worth-it/" />

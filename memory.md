@@ -1,5 +1,12 @@
 # Project Experience
 
+## December 8, 2026 — Version 2.5 maintenance schedule and issue refresh
+
+- The required official API retry succeeded outside the sandbox. New article `id 393` is published at `2026-12-08T01:00:04Z`; it confirms December 9 maintenance 01:00–10:00 UTC, 300 Star Fragment compensation through December 23 14:59 UTC, Seranox, Escanor and Merlin Pick Up names, Pet Fusion, winter events, Hawk Pass Season VII and the America West/East merger.
+- Added bilingual maintenance-schedule pages and refreshed home/news indexes, event calendar, current/upcoming banner routes, pull-decision pages, known-issues pages, bugs/errors hubs and sitemap. Do not infer exact successor order, rates, pity, 120-draw bonuses, tier ranking or strength from the schedule alone.
+- Article `id 381` has exact `modDate` `2026-12-07T09:52:08Z`; the delayed Knighthood Boss Battle suspension after the weekly reset is resolved. Existing issue coverage was updated instead of adding a thin patch page.
+- Shell DNS failed inside the sandbox but the approved external `curl -L` retry reached the official list/detail APIs. Live production verification remains a separate post-push check. Expected scale is 498 tracked HTML pages and 132 unique sitemap URLs.
+
 ## December 6, 2026 — Homepage and news freshness alignment
 
 - Official list verification still ends at article `id 389`; no new official article or material modification was found after the December 4 `id 381` Known Issues update.

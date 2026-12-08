@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 8, 2026 — Version 2.5 maintenance schedule and issue refresh
+
+- Official Netmarble API added article `id 393` at exact timestamp `2026-12-08T01:00:04Z`. It confirms December 9 maintenance from 01:00–10:00 UTC, 300 Star Fragment compensation claimable through December 23 at 14:59 UTC, Seranox as a new hero, Escanor and Merlin Pick Up content, Pet Fusion, winter events, Hawk Pass Season VII and the America West/East merger.
+- Added bilingual `/news/2026/12/version-2-5-maintenance-schedule/` pages, refreshed homepages, news indexes, event schedule, current/upcoming banner routes, pull decision pages, issue pages, bugs/errors hubs, and sitemap. Exact Version 2.5 banner order, windows, rates, pity rules and strength conclusions remain unconfirmed.
+- Official article `id 381` was updated at `2026-12-07T09:52:08Z`; the delayed Knighthood Boss Battle suspension after the weekly reset is now resolved. Updated the existing bilingual known-issues coverage rather than creating a thin patch page. Validation target is 498 tracked HTML pages and 132 unique indexable sitemap URLs.
+
 ## December 6, 2026 — Homepage and news freshness alignment
 
 - The official Netmarble list still ends at article `id 389`; no new official article or material change beyond the December 4 `id 381` Known Issues update was found. Current Melascula/Gowther routing remains through the December 9 maintenance UTC.

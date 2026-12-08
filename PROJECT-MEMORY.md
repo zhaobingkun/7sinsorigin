@@ -1,5 +1,12 @@
 # Project Memory
 
+## December 8, 2026 — Version 2.5 maintenance schedule and issue refresh
+
+- Official Netmarble article `id 393` was published at exact API time `2026-12-08T01:00:04Z`. It confirms the December 9 Version 2.5 maintenance from 01:00–10:00 UTC, 300 Star Fragment compensation claimable through December 23 at 14:59 UTC, Seranox, Escanor Pick Up, Merlin Pick Up, Pet Fusion, winter events, Hawk Pass Season VII and the America West/East merger.
+- Added bilingual maintenance-schedule pages and refreshed homepage/news/event/banner/decision/issue discovery plus sitemap. The notice names content but does not confirm banner order, exact windows, rates, pity rules or character strength; keep those details unannounced until formal hero notices and in-game Rate Info.
+- Article `id 381` was updated at exact API time `2026-12-07T09:52:08Z`; the delayed Knighthood Boss Battle suspension after the December 7 weekly reset is resolved. Merged this into the existing bilingual Version 2.4 Known Issues and bugs/errors pages.
+- Current Melascula/Gowther routing ends at the December 9 maintenance UTC. Validation target after the edit is 498 tracked HTML pages and 132 unique indexable sitemap URLs; ignored `dist/` mirrors are not source pages.
+
 ## December 6, 2026 — Homepage and news freshness alignment
 
 - The official Netmarble list still ends at article `id 389`; no new official article or material change beyond the December 4 `id 381` Known Issues update was found. The current Melascula/Gowther boundary remains the December 9 maintenance UTC.
