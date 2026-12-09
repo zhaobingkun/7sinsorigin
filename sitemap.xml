@@ -19,6 +19,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/12/version-2-5-maintenance-schedule/" />
   </url>
   <url>
+    <loc>https://7sinsorigin.com/news/2026/12/version-2-5-update-details/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/12/version-2-5-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/12/version-2-5-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/12/version-2-5-update-details/" />
+  </url>
+  <url>
+    <loc>https://7sinsorigin.com/zh/news/2026/12/version-2-5-update-details/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7sinsorigin.com/news/2026/12/version-2-5-update-details/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/news/2026/12/version-2-5-update-details/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/news/2026/12/version-2-5-update-details/" />
+  </url>
+  <url>
     <loc>https://7sinsorigin.com/zh/news/2026/12/version-2-5-maintenance-schedule/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>

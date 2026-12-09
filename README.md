@@ -1,5 +1,12 @@
 # 7sinsorigin.com
 
+## December 9, 2026 — Version 2.5 update details and expiry cleanup
+
+- Official Netmarble article `id 405`, `Version 2.5 Update Details`, was published on December 8 and confirms SSR Seranox, the Week 1 Seranox/Escanor/Merlin Pick Up entries, winter events, Pet Fusion, Ranking Boss Warden Orgot, Timespace Season 2 Sectors 11–12, Hawk Pass VII, Pet Expedition additions, system changes and fixes. The shell API hostname was not resolvable this run; the indexed official Netmarble article was used as the source fallback.
+- Added bilingual `/news/2026/12/version-2-5-update-details/` pages and refreshed homepage, news indexes, events schedule, upcoming-banner routes, code-status pages and sitemap. Current Melascula/Gowther routing remains through the maintenance completion boundary because the run occurred at 02:34 UTC during the scheduled 01:00–10:00 UTC maintenance window.
+- Four Version 2.4 livestream codes expired at the official December 8 14:59 UTC cutoff and are now labeled as an archive. Do not infer live rates, pity treatment, 120-draw bonuses or character strength from the update-details list; use in-game Rate Info and formal event notices.
+- Validated scale: 500 tracked HTML pages and 134 unique indexable sitemap URLs (raw `find` count is 964 because ignored deployment mirrors are present).
+
 ## December 8, 2026 — Version 2.5 maintenance schedule and issue refresh
 
 - Official Netmarble API added article `id 393` at exact timestamp `2026-12-08T01:00:04Z`. It confirms December 9 maintenance from 01:00–10:00 UTC, 300 Star Fragment compensation claimable through December 23 at 14:59 UTC, Seranox as a new hero, Escanor and Merlin Pick Up content, Pet Fusion, winter events, Hawk Pass Season VII and the America West/East merger.

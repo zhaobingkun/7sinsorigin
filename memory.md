@@ -1,5 +1,12 @@
 # Project Experience
 
+## December 9, 2026 — Version 2.5 update details and expiry cleanup
+
+- Official indexed Netmarble article `id 405` confirms the detailed Version 2.5 content list: Seranox, three Week 1 Pick Up entries, winter events, Pet Fusion, Warden Orgot, Timespace Season 2 Sectors 11–12, Hawk Pass VII, Pet Expedition additions and fixes. The required shell API hostname failed DNS resolution, so the official indexed article was used as fallback evidence; retry the API next run.
+- Added bilingual update-details pages and refreshed homepage, news indexes, events schedule, upcoming-banner routes, code-status pages and sitemap. The run happened at 02:34 UTC during the 01:00–10:00 UTC maintenance window, so Melascula/Gowther remained the current route until post-maintenance verification.
+- Marked all four Version 2.4 livestream codes expired after the December 8 14:59 UTC cutoff. Preserve the evidence boundary: article 405 does not provide live rates, pity treatment, 120-draw bonuses or strength ranking.
+- Local release check passed 500 HTML pages, 134 unique sitemap URLs, 0 errors and 0 policy drift; raw `find` count is 964 due to ignored deployment mirrors.
+
 ## December 8, 2026 — Version 2.5 maintenance schedule and issue refresh
 
 - The required official API retry succeeded outside the sandbox. New article `id 393` is published at `2026-12-08T01:00:04Z`; it confirms December 9 maintenance 01:00–10:00 UTC, 300 Star Fragment compensation through December 23 14:59 UTC, Seranox, Escanor and Merlin Pick Up names, Pet Fusion, winter events, Hawk Pass Season VII and the America West/East merger.
