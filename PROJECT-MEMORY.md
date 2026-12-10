@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 10, 2026 — Deep Tools Hub & Searchable Official Databases
+
+- Launched 4 new bilingual tool & database pairs (8 pages): `/tools/` hub, `/tools/banner-history-database/` (17 confirmed v1.1–v2.5 Pick Ups + observed rerun intervals), `/tools/hero-weapon-database/` (filterable weapon/Adventure Skill index + shared weapon overlap matrix), and `/tools/pet-fusion-planner/` (Article 405 +2 base-grade fusion cap & 7-Pet Potion of Bewitchment planner).
+- Added `[data-filter-table]` and `[data-pet-fusion-planner]` to `assets/js/site.js`, surfaced `Tools / 工具箱` in site-wide navigation via `scripts/content_policy.py`, and updated `sitemap.xml` with zero TDH edits on existing indexable pages.
+- Current validated scale: 514 tracked HTML pages, 96 unique indexable sitemap URLs (75.0% non-news core/guides/tools/databases), 0 errors, and 0 policy drift.
+
 ## December 10, 2026 — Structural slimming & interactive player toolbox upgrade
 
 - Consolidated all 41 withdrawn draft pairs plus `what-to-buy-in-shop` into `merged` permanent 308 redirects (120 EN/ZH redirects in `vercel.json`), rebuilt EN/ZH `/news/` without duplicate image walls, archived 25 thin/ended news pairs (<465 words) to `news_archives`, and updated homepages to Version 2.5 with zero existing indexable TDH changes.

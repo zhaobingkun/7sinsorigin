@@ -323,10 +323,10 @@
         bonusOut.textContent = bonusRoute === null ? '已领取（不计入）' : (bonusRoute + ' 抽');
         if (diff >= 0) {
           gapOut.textContent = '足够保底，预计至少剩余 ' + diff + ' 抽';
-          adviceOut.textContent = '当前抽卡券足以在 12 月 9 日关池前稳妥拿下下一只 UP 角色。拿到目标后请按计划停止。';
+          adviceOut.textContent = '当前抽卡券足以在当前卡池关闭前稳妥拿下下一只 UP 角色（请先以游戏内 Rate Info 核对保底与 120 抽奖励规则）。';
         } else {
           gapOut.textContent = '还差 ' + Math.abs(diff) + ' 抽';
-          adviceOut.textContent = '当前抽卡券不足以稳妥保底下一只 UP；除非你能从 2.4 活动或兑换补齐缺口，否则建议先存券。';
+          adviceOut.textContent = '当前抽卡券不足以稳妥保底下一只 UP；除非你能从当期活动或兑换补齐缺口，否则建议先存券等待目标池。';
         }
       } else {
         budgetOut.textContent = worstCase + ' additional draws needed';
@@ -334,10 +334,10 @@
         bonusOut.textContent = bonusRoute === null ? 'Already claimed' : (bonusRoute + ' draws');
         if (diff >= 0) {
           gapOut.textContent = 'Covered (' + diff + ' tickets left at worst case)';
-          adviceOut.textContent = 'Your available Hero Pick Up tickets cover the conservative worst-case route before December 9. Stop once your copy target is met.';
+          adviceOut.textContent = 'Your available Hero Pick Up tickets cover the conservative worst-case route on a standard 80/120 banner. Confirm live Rate Info in-game and stop once your copy target is met.';
         } else {
           gapOut.textContent = Math.abs(diff) + ' draws short';
-          adviceOut.textContent = 'Your current tickets cannot guarantee the next featured copy before December 9. Treat pulling as a capped attempt or save for Version 2.5.';
+          adviceOut.textContent = 'Your current tickets cannot guarantee the next featured copy under the 80/120 model. Treat pulling as a capped attempt or save for a future banner.';
         }
       }
     }
@@ -652,5 +652,187 @@
       el.addEventListener('change', updateLC);
     });
     updateLC();
+  });
+
+  // 9. Interactive Structured Database Search & Filter ([data-filter-table])
+  document.querySelectorAll('[data-filter-table]').forEach(function (box) {
+    var searchEl = box.querySelector('[data-ft-search]');
+    var selects = Array.prototype.slice.call(box.querySelectorAll('select[data-ft-filter]'));
+    var chips = Array.prototype.slice.call(box.querySelectorAll('[data-ft-chip]'));
+    var rows = Array.prototype.slice.call(box.querySelectorAll('tbody tr'));
+    var countEl = box.querySelector('[data-ft-count]');
+    var emptyEl = box.querySelector('[data-ft-empty]');
+    var resetBtn = box.querySelector('[data-ft-reset]');
+    if (!rows.length) return;
+
+    function applyFilter() {
+      var q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+      var activeChip = '';
+      var activeChipKey = '';
+      chips.forEach(function (c) {
+        if (c.classList.contains('is-active')) {
+          activeChip = (c.getAttribute('data-ft-value') || '').toLowerCase();
+          activeChipKey = c.getAttribute('data-ft-chip') || '';
+        }
+      });
+
+      var shown = 0;
+      rows.forEach(function (tr) {
+        var visible = true;
+        if (q) {
+          var hay = (tr.textContent + ' ' + (tr.getAttribute('data-keywords') || '')).toLowerCase();
+          if (hay.indexOf(q) === -1) visible = false;
+        }
+        if (visible) {
+          selects.forEach(function (sel) {
+            var val = (sel.value || '').toLowerCase();
+            if (!val || val === 'all') return;
+            var key = sel.getAttribute('data-ft-filter');
+            var raw = (tr.getAttribute('data-' + key) || '').toLowerCase();
+            var tokens = raw.split('|');
+            if (tokens.indexOf(val) === -1 && raw.indexOf(val) === -1) {
+              visible = false;
+            }
+          });
+        }
+        if (visible && activeChip && activeChip !== 'all' && activeChipKey) {
+          var chipRaw = (tr.getAttribute('data-' + activeChipKey) || '').toLowerCase();
+          var chipTokens = chipRaw.split('|');
+          if (chipTokens.indexOf(activeChip) === -1) visible = false;
+        }
+        tr.hidden = !visible;
+        if (visible) shown += 1;
+      });
+
+      if (countEl) {
+        countEl.textContent = isChinese
+          ? ('当前显示 ' + shown + ' / ' + rows.length + ' 条已核对记录')
+          : ('Showing ' + shown + ' of ' + rows.length + ' verified entries');
+      }
+      if (emptyEl) {
+        emptyEl.hidden = shown > 0;
+      }
+    }
+
+    if (searchEl) searchEl.addEventListener('input', applyFilter);
+    selects.forEach(function (sel) { sel.addEventListener('change', applyFilter); });
+    chips.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var group = btn.getAttribute('data-ft-chip');
+        chips.forEach(function (other) {
+          if (other.getAttribute('data-ft-chip') === group) {
+            other.classList.remove('is-active');
+            other.setAttribute('aria-pressed', 'false');
+          }
+        });
+        btn.classList.add('is-active');
+        btn.setAttribute('aria-pressed', 'true');
+        applyFilter();
+      });
+    });
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        if (searchEl) searchEl.value = '';
+        selects.forEach(function (sel) { sel.value = 'all'; });
+        chips.forEach(function (c) {
+          var isAll = (c.getAttribute('data-ft-value') || '') === 'all';
+          c.classList.toggle('is-active', isAll);
+          c.setAttribute('aria-pressed', isAll ? 'true' : 'false');
+        });
+        applyFilter();
+      });
+    }
+    applyFilter();
+  });
+
+  // 10. Version 2.5 Pet Fusion & Capture Planner ([data-pet-fusion-planner])
+  document.querySelectorAll('[data-pet-fusion-planner]').forEach(function (box) {
+    var baseEl = box.querySelector('[data-pf-base]');
+    var stepEl = box.querySelector('[data-pf-step]');
+    var repeatEl = box.querySelector('[data-pf-repeat]');
+    var potionsEl = box.querySelector('[data-pf-potions]');
+    var failsEl = box.querySelector('[data-pf-fails]');
+
+    var headOut = box.querySelector('[data-pf-headline]');
+    var capOut = box.querySelector('[data-pf-cap]');
+    var remOut = box.querySelector('[data-pf-rem]');
+    var captureOut = box.querySelector('[data-pf-capture]');
+    var crystalOut = box.querySelector('[data-pf-crystal]');
+    var adviceOut = box.querySelector('[data-pf-advice]');
+    if (!baseEl || !stepEl || !repeatEl || !potionsEl || !failsEl) return;
+
+    var laddersEn = {
+      N: ['N (Base)', 'C (+1 grade)', 'R (+2 ceiling)'],
+      C: ['C (Base)', 'R (+1 grade)', 'SR (+2 ceiling)'],
+      R: ['R (Base)', 'SR (+1 grade)', '+2 grade above R (check in-game label)'],
+      SR: ['SR (Base)', '+1 grade above SR', '+2 grade above SR (ceiling)']
+    };
+    var laddersZh = {
+      N: ['N（初始品阶）', 'C（+1 阶）', 'R（+2 阶上限）'],
+      C: ['C（初始品阶）', 'R（+1 阶）', 'SR（+2 阶上限）'],
+      R: ['R（初始品阶）', 'SR（+1 阶）', '高于 R 两阶（上限，以游戏内品阶名为准）'],
+      SR: ['SR（初始品阶）', '高于 SR 一阶', '高于 SR 两阶（上限）']
+    };
+
+    function updatePF() {
+      var base = baseEl.value || 'R';
+      var step = Math.max(0, Math.min(2, parseInt(stepEl.value, 10) || 0));
+      var repeatable = repeatEl.value === 'yes';
+      var potions = Math.max(0, Math.min(99, parseInt(potionsEl.value, 10) || 0));
+      var fails = Math.max(0, Math.min(50, parseInt(failsEl.value, 10) || 0));
+      var ladder = (isChinese ? laddersZh : laddersEn)[base] || (isChinese ? laddersZh.R : laddersEn.R);
+      var rem = repeatable ? Math.max(0, 2 - step) : 0;
+      var maxPets = potions * 7;
+
+      if (isChinese) {
+        if (!repeatable) {
+          headOut.textContent = '不可融合（非可重复获取宠物）';
+          capOut.textContent = '官方规则限制：仅可重复获取的 N/C/R/SR 宠物支持融合';
+          remOut.textContent = '0 阶（受限于获取方式）';
+          adviceOut.textContent = '405 号公告明确说明无法重复获取的宠物不能参与融合，请勿为其囤积药水或规划升阶。';
+        } else if (rem === 0) {
+          headOut.textContent = '已达最高融合上限（+2 阶）';
+          capOut.textContent = ladder[0] + ' → ' + ladder[2];
+          remOut.textContent = '剩余 0 阶（已封顶）';
+          adviceOut.textContent = '该宠物已达到相对初始品阶 +2 阶的官方上限，多余同名宠物可留作其他融合任务或停止继续捕捉。';
+        } else {
+          headOut.textContent = '还可继续融合 ' + rem + ' 阶（当前：' + ladder[step] + '）';
+          capOut.textContent = ladder[0] + ' → ' + ladder[1] + ' → ' + ladder[2];
+          remOut.textContent = '还差 ' + rem + ' 次成功升阶到顶';
+          adviceOut.textContent = '融合需要同品阶重复宠物；失败会消耗全部材料且不退还，同时给予 Engagement Crystalloid 并累计连续失败保底（官方未公开具体保底次数，请以游戏内提示为准）。融合任务为累计计数，无需逐条顺序解锁。';
+        }
+        captureOut.textContent = potions + ' 瓶魅惑药水最多覆盖 ' + maxPets + ' 只宠物（单瓶上限 7 只，保持原捕捉率）';
+        crystalOut.textContent = fails > 0
+          ? ('已记录 ' + fails + ' 次连续失败（每次失败均产出 Engagement Crystalloid；SR 及以上成功捕捉也会产出）')
+          : '0 次失败记录（SR 及以上成功捕捉或融合失败均可获取 Engagement Crystalloid）';
+      } else {
+        if (!repeatable) {
+          headOut.textContent = 'Not eligible for Pet Fusion';
+          capOut.textContent = 'Official rule: only repeatable N, C, R, and SR Pets can fuse';
+          remOut.textContent = '0 upgrades allowed';
+          adviceOut.textContent = 'Article 405 excludes Pets that cannot be obtained repeatedly from Pet Fusion. Do not reserve potions or fusion materials for non-repeatable Pets.';
+        } else if (rem === 0) {
+          headOut.textContent = 'Fusion cap reached (+2 above base)';
+          capOut.textContent = ladder[0] + ' → ' + ladder[2];
+          remOut.textContent = '0 remaining grade steps';
+          adviceOut.textContent = 'This Pet has reached the official +2 grade fusion ceiling above its base grade. Redirect extra Potion of Bewitchment uses to other repeatable Pets.';
+        } else {
+          headOut.textContent = rem + ' fusion tier' + (rem > 1 ? 's' : '') + ' remaining (' + ladder[step] + ')';
+          capOut.textContent = ladder[0] + ' → ' + ladder[1] + ' → ' + ladder[2];
+          remOut.textContent = rem + ' successful upgrade' + (rem > 1 ? 's' : '') + ' left to ceiling';
+          adviceOut.textContent = 'Combine duplicate Pets of the same grade. Failed fusions consume materials without returning them, grant Engagement Crystalloid, and advance the consecutive-failure guarantee (exact threshold unpublished in Article 405). Pet Fusion Missions track cumulatively.';
+        }
+        captureOut.textContent = potions + ' Potion' + (potions === 1 ? '' : 's') + ' of Bewitchment → up to ' + maxPets + ' Pets covered (7 max per use, same base capture rate as Potion of Charm)';
+        crystalOut.textContent = fails > 0
+          ? (fails + ' consecutive failure' + (fails === 1 ? '' : 's') + ' logged (each failure yields Engagement Crystalloid; SR+ captures also yield it)')
+          : '0 failures logged (Engagement Crystalloid comes from SR+ captures and failed fusions)';
+      }
+    }
+
+    [baseEl, stepEl, repeatEl, potionsEl, failsEl].forEach(function (el) {
+      el.addEventListener('input', updatePF);
+      el.addEventListener('change', updatePF);
+    });
+    updatePF();
   });
 })();

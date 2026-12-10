@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>《七大罪：起源》历代卡池与复刻间隔数据库（1.1 – 2.5 版本）</title>
+  <meta name="description" content="可搜索筛选的《七大罪：起源》历代英雄 UP 卡池数据库，完整收录 1.1 黛西至 2.5 首周 Seranox、艾斯卡诺与玛琳的官方开放窗口与已确认复刻间隔。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/zh/tools/banner-history-database/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tools/banner-history-database/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tools/banner-history-database/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tools/banner-history-database/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="《七大罪：起源》历代卡池与复刻间隔数据库（1.1 – 2.5）">
+  <meta property="og:description" content="按版本、卡池类型与角色名筛选 2026 年 4 月至 12 月全部已确认官方英雄 UP 池与实测复刻间隔。">
+  <meta property="og:url" content="https://7sinsorigin.com/zh/tools/banner-history-database/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/book-of-stars.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="《七大罪：起源》历代卡池与复刻间隔数据库">
+  <meta name="twitter:description" content="1.1 至 2.5 版本全量官方卡池档案与已确认复刻间隔对照表。">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/book-of-stars.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261210">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"《七大罪：起源》历代卡池与复刻间隔数据库（1.1 至 2.5 版本）","description":"按时间顺序整理的《七大罪：起源》官方已确认英雄 UP 池、复刻池与自选池结构化数据集。","url":"https://7sinsorigin.com/zh/tools/banner-history-database/","inLanguage":"zh-CN","dateModified":"2026-12-10","creator":{"@type":"Person","name":"Bingkun Zhao"},"temporalCoverage":"2026-04/2026-12"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"《七大罪：起源》限定角色大约多久复刻一次？","acceptedAnswer":{"@type":"Answer","text":"以目前已发生的官方记录来看，首次返场间隔大致在 2.7 至 5.5 个月之间：伊丽莎白约 2.7 个月进入 2.1 自选池；玛琳约 3.5 个月进入 2.1 自选池、约 6 个月出现在 2.5 首周；高瑟约 4.1 个月在 2.4 复刻；克洛托约 5.5 个月在 2.3 复刻。"}},{"@type":"Question","name":"英雄 UP 池的 80 抽保底与 120 抽奖励是否跨版本继承？","acceptedAnswer":{"@type":"Answer","text":"在 1.6 至 2.4 版本的标准英雄 UP 公告中，80 抽 SSR 保底计数与大保底状态可在标准英雄 UP 池间继承，但单池限一次的 120 抽额外奖励绝不跨池继承。新版本卡池上线后仍请先核对游戏内 Rate Info。"}},{"@type":"Question","name":"为什么伊莱恩卡池在不同资料里有两个英文名字？","acceptedAnswer":{"@type":"Answer","text":"官方 328 号公告标题保留了旧名 Whisper of the Autumn Gale，但在 10 月 8 日 04:58 UTC 修正公告正文与卡池图为 Whispers of the Wind，两者指向同一个 2.2 版本伊莱恩卡池。"}},{"@type":"Question","name":"本数据库是否会预测 3.0 未官宣卡池？","acceptedAnswer":{"@type":"Answer","text":"不会。本库仅记录 Netmarble 官方已公告的卡池与历史真实间隔，不收录爆料或未经证实的排期预测。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/zh/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com 标志"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>菜单</button>
+      <nav class="nav-links"><a href="/zh/">首页</a><a href="/zh/tools/">工具箱</a><a href="/zh/banners/current/">当前卡池</a><a href="/zh/tier-list/">养成优先级</a><a href="/zh/beginner-guide/">攻略</a><a href="/zh/events-schedule/">活动</a><a href="/zh/news/">公告</a><a href="/tools/banner-history-database/" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/zh/">首页</a> / <a href="/zh/tools/">工具箱</a> / 历代卡池数据库</p>
+        <h1>《七大罪：起源》历代卡池与复刻间隔数据库</h1>
+        <p><strong>一站检索 1.1 版本（2026 年 4 月）至 2.5 首周（2026 年 12 月）全部已确认英雄 UP 池。</strong>支持按角色名、卡池类型与版本区间实时筛选，并附上已发生的官方复刻周期统计，方便你理性规划存券节奏。</p>
+        <p class="small">整理维护：Bingkun Zhao · 核对日期：<time datetime="2026-12-10">2026 年 12 月 10 日</time>（全部依据 Netmarble 官方更新与卡池公告）。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <article class="card" data-filter-table>
+          <h2>历代官方英雄 UP 池总表（共 17 条已核对记录）</h2>
+          <p class="small">可输入中英文角色名、卡池名或月份搜索，或用下方标签筛选首发、复刻与自选池。无 JavaScript 时完整数据表仍可直接查看。</p>
+
+          <div class="filter-bar">
+            <div class="filter-controls">
+              <label class="filter-field">
+                <span>搜索角色名、卡池名称或月份</span>
+                <input type="search" placeholder="例如：玛琳、高瑟、Seranox、10月..." data-ft-search>
+              </label>
+              <label class="filter-field">
+                <span>版本阶段</span>
+                <select data-ft-filter="era">
+                  <option value="all">全部版本（v1.1 – v2.5）</option>
+                  <option value="v25">2.5 版本（当前进行中）</option>
+                  <option value="v20-24">2.0 – 2.4 版本</option>
+                  <option value="v11-18">1.1 – 1.8 版本</option>
+                </select>
+              </label>
+              <label class="filter-field">
+                <span>开放状态</span>
+                <select data-ft-filter="status">
+                  <option value="all">全部状态</option>
+                  <option value="active">当前开放（2.5）</option>
+                  <option value="ended">已结束（历史）</option>
+                </select>
+              </label>
+              <button type="button" class="btn-inline" data-ft-reset>重置筛选</button>
+            </div>
+            <div class="filter-chips" role="group" aria-label="按卡池类型筛选">
+              <button type="button" class="filter-chip is-active" data-ft-chip="btype" data-ft-value="all" aria-pressed="true">全部类型</button>
+              <button type="button" class="filter-chip" data-ft-chip="btype" data-ft-value="debut" aria-pressed="false">新角色首发</button>
+              <button type="button" class="filter-chip" data-ft-chip="btype" data-ft-value="rerun" aria-pressed="false">常规复刻 / 首周</button>
+              <button type="button" class="filter-chip" data-ft-chip="btype" data-ft-value="selective" aria-pressed="false">自选返场池</button>
+            </div>
+            <div class="filter-meta">
+              <span data-ft-count>当前显示 17 / 17 条已核对记录</span>
+              <span>抽卡预算核算：<a href="/zh/current-banner-worth-it/#budget-calculator">英雄 UP 池抽卡计算器</a></span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>版本</th>
+                  <th>UP 角色</th>
+                  <th>官方卡池名称</th>
+                  <th>类型</th>
+                  <th>开放时间（UTC）</th>
+                  <th>状态与公告出处</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-era="v25" data-status="active" data-btype="debut" data-keywords="seranox butterfly of dreams 2.5 12月 梦之蝶">
+                  <td><strong>v2.5</strong></td>
+                  <td><strong>Seranox（SSR）</strong></td>
+                  <td>Butterfly of Dreams</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 12 月 9 日维护后 → 3.0 维护前</td>
+                  <td><strong>进行中（首周）</strong> · <a href="/zh/news/2026/12/version-2-5-update-details/">2.5 更新详情</a></td>
+                </tr>
+                <tr data-era="v25" data-status="active" data-btype="rerun" data-keywords="escanor 艾斯卡诺 dawn of the glorious sun 2.5 12月">
+                  <td><strong>v2.5</strong></td>
+                  <td><strong>艾斯卡诺 Escanor（SSR）</strong></td>
+                  <td>Dawn of the Glorious Sun</td>
+                  <td>首周条目</td>
+                  <td>12 月 9 日维护后首周（以游戏内 Rate Info 为准）</td>
+                  <td><strong>进行中（首周）</strong> · <a href="/zh/banners/current/">当前卡池追踪</a></td>
+                </tr>
+                <tr data-era="v25" data-status="active" data-btype="rerun" data-keywords="merlin 玛琳 insatiable hunger for knowledge 2.5 12月 复刻">
+                  <td><strong>v2.5</strong></td>
+                  <td><strong>玛琳 Merlin（SSR）</strong></td>
+                  <td>An Insatiable Hunger for Knowledge</td>
+                  <td>常规复刻</td>
+                  <td>12 月 9 日维护后首周（以游戏内 Rate Info 为准）</td>
+                  <td><strong>进行中（首周）</strong> · <a href="/zh/banners/current/">当前卡池追踪</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="melascula 梅拉斯邱拉 2.4 11月 12月">
+                  <td>v2.4</td>
+                  <td><strong>梅拉斯邱拉 Melascula（SSR）</strong></td>
+                  <td>Melascula Hero Pick Up</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 11 月 19 日维护后 → 12 月 9 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/11/melascula-details/">角色官方详情</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="rerun" data-keywords="gowther 高瑟 doll yearning for a heart 2.4 11月 复刻">
+                  <td>v2.4</td>
+                  <td><strong>高瑟 Gowther（SSR）</strong></td>
+                  <td>A Doll Yearning for a Heart</td>
+                  <td>常规复刻</td>
+                  <td>2026 年 11 月 19 日维护后 → 12 月 9 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/11/version-2-4-update-details/">2.4 更新详情</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="estia 艾斯蒂亚 power to neutralize pollution 2.3 10月 11月">
+                  <td>v2.3</td>
+                  <td><strong>Estia（SSR）</strong></td>
+                  <td>The Power to Neutralize Pollution</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 10 月 28 日维护后 → 11 月 18 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/10/estia-details/">Estia 详情</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="rerun" data-keywords="clotho 克洛托 enigmatic helper 2.3 10月 11月 复刻">
+                  <td>v2.3</td>
+                  <td><strong>克洛托 Clotho（SSR）</strong></td>
+                  <td>Enigmatic Helper</td>
+                  <td>常规复刻</td>
+                  <td>2026 年 10 月 28 日维护后 → 11 月 18 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/10/version-2-3-update-details/">2.3 更新详情</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="lancelot 兰斯洛特 heart-piercing eyes 2.2 10月">
+                  <td>v2.2</td>
+                  <td><strong>兰斯洛特 Lancelot（SSR）</strong></td>
+                  <td>Heart-Piercing Eyes</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 10 月 8 日维护后 → 10 月 28 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/10/lancelot-pick-up/">兰斯洛特卡池</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="elaine 伊莱恩 whispers of the wind autumn gale 2.2 10月">
+                  <td>v2.2</td>
+                  <td><strong>伊莱恩 Elaine（SSR）</strong></td>
+                  <td>Whispers of the Wind（由旧名 Whisper of the Autumn Gale 修正）</td>
+                  <td>主题 UP</td>
+                  <td>2026 年 10 月 8 日维护后 → 10 月 28 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/10/elaine-pick-up/">伊莱恩卡池</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="khala 卡拉 ravens thief of honor 2.1 9月 10月">
+                  <td>v2.1</td>
+                  <td><strong>Khala（SSR）</strong></td>
+                  <td>Ravens's Thief of Honor</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 9 月 17 日维护后 → 10 月 8 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/09/khala-pick-up-exclusive-skin/">Khala 卡池</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="selective" data-keywords="stargazer invitation merlin elizabeth daisy 玛琳 伊丽莎白 黛西 自选 2.1 9月">
+                  <td>v2.1</td>
+                  <td><strong>玛琳 / 伊丽莎白 / 黛西</strong></td>
+                  <td>自选 UP：Stargazer Invitation（三选一指定目标）</td>
+                  <td>自选返场池</td>
+                  <td>2026 年 9 月 17 日维护后 → 10 月 8 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/09/selective-pick-up-stargazer-invitation/">自选池公告</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="ban 班 righteous outlaw 2.0 8月 9月">
+                  <td>v2.0</td>
+                  <td><strong>班 Ban（SSR）</strong></td>
+                  <td>The Righteous Outlaw</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 8 月 26 日维护后 → 9 月 17 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/08/ban-pick-up-exclusive-skin/">班卡池公告</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="derieri 戴利爱丽 explosive combo star 1.8 8月">
+                  <td>v1.8</td>
+                  <td><strong>戴利爱丽 Derieri（SSR）</strong></td>
+                  <td>Explosive 「Combo Star」</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 8 月 5 日维护后 → 8 月 26 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/08/derieri-pick-up-exclusive-skin/">戴利爱丽公告</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="gowther 高瑟 doll yearning for a heart 1.7 7月 8月">
+                  <td>v1.7</td>
+                  <td><strong>高瑟 Gowther（SSR）</strong></td>
+                  <td>A Doll Yearning for a Heart</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 7 月 15 日维护后 → 8 月 5 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/07/gowther-pick-up-exclusive-skin/">高瑟卡池公告</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="elizabeth 伊丽莎白 radiant summer memories 1.6 6月 7月">
+                  <td>v1.6</td>
+                  <td><strong>伊丽莎白 Elizabeth（SSR）</strong></td>
+                  <td>Radiant Summer Memories</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 6 月 25 日维护后 → 7 月 15 日维护</td>
+                  <td>已结束 · <a href="/zh/news/2026/06/version-1-6-update-details/">1.6 更新详情</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="merlin 玛琳 beyond the sandstorm 1.5 6月">
+                  <td>v1.5</td>
+                  <td><strong>玛琳 Merlin（SSR）</strong></td>
+                  <td>Beyond the Sandstorm 主题首发池</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 6 月 4 日版本周期</td>
+                  <td>已结束 · <a href="/zh/news/2026/06/version-1-5-update-details/">1.5 更新详情</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="clotho 克洛托 daisy 黛西 1.3 1.1 5月 4月">
+                  <td>v1.1 / v1.3</td>
+                  <td><strong>黛西 Daisy（1.1）与克洛托 Clotho（1.3 Part 1）</strong></td>
+                  <td>早期公测阶段主题 UP 周期</td>
+                  <td>新角色首发</td>
+                  <td>2026 年 4 月 7–8 日（黛西）/ 5 月 13 日（克洛托）</td>
+                  <td>已结束 · <a href="/zh/news/2026/04/daisy-1-1-ssr-rate-up/">黛西</a> · <a href="/zh/news/2026/05/version-1-3-part-1-update-details/">克洛托</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small" data-ft-empty hidden>没有匹配当前条件的卡池记录，点击“重置筛选”查看全部 17 条官方档案。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:960px;">
+        <article class="card">
+          <h2>已观测官方复刻间隔统计（仅计入真实公告）</h2>
+          <p>下表不预测未来排期，仅精确统计截至 2026 年 12 月 10 日每位已返场角色从首发到返场的真实等待周期：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>角色</th>
+                  <th>首发版本与日期</th>
+                  <th>已确认返场</th>
+                  <th>真实等待间隔</th>
+                  <th>返场形式</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>玛琳 Merlin</strong></td>
+                  <td>v1.5（2026 年 6 月 4 日）</td>
+                  <td>v2.1（9 月 17 日）与 v2.5 首周（12 月 9 日）</td>
+                  <td>距自选池 <strong>约 3.5 个月</strong> / 距 2.5 首周 <strong>约 6 个月</strong></td>
+                  <td>先自选返场，后常规首周登场</td>
+                </tr>
+                <tr>
+                  <td><strong>伊丽莎白 Elizabeth</strong></td>
+                  <td>v1.6（2026 年 6 月 25 日）</td>
+                  <td>v2.1（2026 年 9 月 17 日）</td>
+                  <td><strong>约 2.7 个月</strong>（84 天）</td>
+                  <td>自选返场池（Stargazer Invitation）</td>
+                </tr>
+                <tr>
+                  <td><strong>高瑟 Gowther</strong></td>
+                  <td>v1.7（2026 年 7 月 15 日）</td>
+                  <td>v2.4（2026 年 11 月 19 日）</td>
+                  <td><strong>约 4.1 个月</strong>（127 天）</td>
+                  <td>常规单 UP 复刻（与梅拉斯邱拉同期）</td>
+                </tr>
+                <tr>
+                  <td><strong>黛西 Daisy</strong></td>
+                  <td>v1.1（2026 年 4 月）</td>
+                  <td>v2.1（2026 年 9 月 17 日）</td>
+                  <td><strong>约 5.3 个月</strong></td>
+                  <td>自选返场池（Stargazer Invitation）</td>
+                </tr>
+                <tr>
+                  <td><strong>克洛托 Clotho</strong></td>
+                  <td>v1.3 Part 1（2026 年 5 月 13 日）</td>
+                  <td>v2.3（2026 年 10 月 28 日）</td>
+                  <td><strong>约 5.5 个月</strong>（168 天）</td>
+                  <td>常规单 UP 复刻（与 Estia 同期）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>从历史节奏中可以确认的存券规律</h3>
+          <ul class="list-clean">
+            <li><strong>约 21 天一期的版本周期：</strong>自 1.6 版本起，标准英雄 UP 池持续时间基本稳定在 20 至 21 天（维护后开启、下次版本维护关闭）。</li>
+            <li><strong>双池并开与自选池成为常态：</strong>从 2.1 开始，新角色首发普遍搭配自选返场池（2.1）或老角色常规复刻（2.3 克洛托、2.4 高瑟、2.5 首周玛琳），零氪与微氪玩家更需要提前锁死单一目标。</li>
+            <li><strong>不要把历史间隔当成保证日期：</strong>戴利爱丽（1.8）、班（2.0）、Khala（2.1）、兰斯洛特（2.2）、Estia（2.3）截至 12 月 10 日尚未官宣复刻，请始终以官方新公告为准。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>常见问题</h2>
+          <details open>
+            <summary><strong>《七大罪：起源》限定角色大约多久复刻一次？</strong></summary>
+            <p>已确认历史记录中，首次返场间隔分布在 2.7 至 5.5 个月之间：伊丽莎白约 2.7 个月进自选池、玛琳约 3.5 个月进自选池并在第 6 个月再次登场、高瑟约 4.1 个月常规复刻、克洛托约 5.5 个月常规复刻。</p>
+          </details>
+          <details>
+            <summary><strong>80 抽保底与 120 抽奖励会跨版本保留吗？</strong></summary>
+            <p>1.6 至 2.4 版本标准 UP 公告说明：80 抽 SSR 计数与大保底状态会在标准英雄 UP 池间继承，而单池限一次的 120 抽额外奖励不会跨池继承。2.5 首周及后续卡池仍请先核对游戏内 Rate Info。</p>
+          </details>
+          <details>
+            <summary><strong>为什么伊莱恩的卡池有两种英文译名？</strong></summary>
+            <p>官方 328 号公告于 10 月 8 日 04:58 UTC 将正文与卡池图中的名称从 <em>Whisper of the Autumn Gale</em> 修正为 <em>Whispers of the Wind</em>，标题保留旧称，两者均为同一个 2.2 卡池。</p>
+          </details>
+          <details>
+            <summary><strong>相关工具与攻略</strong></summary>
+            <p><a href="/zh/tools/hero-weapon-database/">英雄与武器机制资料库</a> · <a href="/zh/banners/current/">2.5 当前卡池追踪</a> · <a href="/zh/guides/gacha-pity-120-bonus-math/">80/120 保底抽卡数学指南</a> · <a href="/zh/tools/">全部工具箱</a></p>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/zh/about/">关于本站</a> · <a href="/zh/editorial-policy/">编辑政策</a> · <a href="/zh/contact/">联系我们</a> · <a href="/zh/privacy/">隐私政策</a> · <a href="/zh/terms/">使用条款</a> · <button type="button" class="privacy-link-button" data-privacy-settings>隐私选择</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com — 独立非官方玩家攻略站。</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>独立粉丝攻略站，与 Netmarble Corp. 无隶属、赞助或授权关系，游戏名称与商标归各自权利人所有。</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261210"></script>
+</body>
+</html>

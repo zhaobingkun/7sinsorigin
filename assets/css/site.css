@@ -1597,3 +1597,111 @@ p {
     grid-template-columns: 1fr;
   }
 }
+
+.filter-bar {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.9rem 0 1rem;
+  padding: 0.95rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(124, 184, 150, 0.55);
+  background: rgba(242, 252, 245, 0.82);
+}
+
+.filter-controls {
+  display: grid;
+  grid-template-columns: minmax(180px, 1.3fr) repeat(2, minmax(140px, 0.85fr)) auto;
+  gap: 0.65rem;
+  align-items: end;
+}
+
+.filter-field {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #173c29;
+}
+
+.filter-field input,
+.filter-field select {
+  width: 100%;
+  padding: 0.5rem 0.68rem;
+  border: 1px solid rgba(124, 184, 150, 0.85);
+  border-radius: 9px;
+  background: #ffffff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 500;
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+}
+
+.filter-chip {
+  padding: 0.34rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 184, 150, 0.85);
+  background: #ffffff;
+  color: #173c29;
+  font: inherit;
+  font-size: 0.83rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.filter-chip:hover {
+  background: #e4f6e7;
+}
+
+.filter-chip.is-active {
+  background: var(--primary-2);
+  color: #ffffff;
+  border-color: var(--primary-2);
+}
+
+.filter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  color: #2c4a38;
+  font-weight: 600;
+}
+
+.tool-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.tool-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.badge-tag {
+  display: inline-block;
+  padding: 0.18rem 0.58rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: #143d22;
+  background: #dff5e4;
+  border: 1px solid #b8e3c3;
+}
+
+@media (max-width: 780px) {
+  .filter-controls,
+  .tool-hub-grid {
+    grid-template-columns: 1fr;
+  }
+}

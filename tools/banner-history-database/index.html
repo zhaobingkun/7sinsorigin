@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>7DS Origin Banner History &amp; Rerun Tracker Database (v1.1 – v2.5)</title>
+  <meta name="description" content="Searchable chronological database of every confirmed Seven Deadly Sins: Origin Hero Pick Up banner from Version 1.1 Daisy through Version 2.5 Seranox, Escanor, and Merlin, with verified rerun gaps.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/tools/banner-history-database/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tools/banner-history-database/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tools/banner-history-database/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tools/banner-history-database/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="7DS Origin Banner History &amp; Rerun Tracker Database (v1.1 – v2.5)">
+  <meta property="og:description" content="Filter every confirmed Hero Pick Up debut, rerun, and selective banner from April 2026 to December 2026.">
+  <meta property="og:url" content="https://7sinsorigin.com/tools/banner-history-database/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/book-of-stars.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="7DS Origin Banner History &amp; Rerun Tracker Database">
+  <meta name="twitter:description" content="Searchable archive of every official 7DS Origin Hero Pick Up banner and observed rerun intervals.">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/book-of-stars.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261210">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Seven Deadly Sins: Origin Banner History and Rerun Database (Version 1.1 to Version 2.5)","description":"Structured chronological dataset of confirmed Hero Pick Up debuts, reruns, and selective banners in Seven Deadly Sins: Origin from April 2026 through December 2026.","url":"https://7sinsorigin.com/tools/banner-history-database/","inLanguage":"en","dateModified":"2026-12-10","creator":{"@type":"Person","name":"Bingkun Zhao"},"temporalCoverage":"2026-04/2026-12"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does a Seven Deadly Sins: Origin hero typically take to rerun?","acceptedAnswer":{"@type":"Answer","text":"Observed official rerun gaps range from roughly 3.5 to 6 months depending on banner format: Merlin debuted in Version 1.5 (June 4), returned in Version 2.1's Selective Stargazer Invitation (September 17, ~3.5 months), and appeared in Version 2.5 Week 1 (December 9, ~6 months from debut). Gowther returned after ~4 months (July 15 to November 19), and Clotho returned after ~5.5 months (May 13 to October 28)."}},{"@type":"Question","name":"Do Hero Pick Up pity counts carry over across different versions?","acceptedAnswer":{"@type":"Answer","text":"In standard Hero Pick Up notices documented from Version 1.6 through Version 2.4, the 80-draw SSR counter and guaranteed featured-hero state carry over between standard Hero Pick Up banners, whereas the one-time 120th Draw Bonus never carries over. Always check each live banner's in-game Rate Info before drawing, especially on Version 2.5 entries."}},{"@type":"Question","name":"Why does Elaine have two different banner titles in older discussions?","acceptedAnswer":{"@type":"Answer","text":"Official notice 328 originally used Whisper of the Autumn Gale in its article title, then corrected the event body and banner image on October 8 at 04:58 UTC to Whispers of the Wind. Both titles refer to the same Version 2.2 Elaine Pick Up."}},{"@type":"Question","name":"Does this database predict unannounced Version 3.0 banners?","acceptedAnswer":{"@type":"Answer","text":"No. This database tracks only officially announced banners and observed historical rerun gaps. It does not publish leaks or unconfirmed future schedules."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>Menu</button>
+      <nav class="nav-links"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/banners/current/">Banners</a><a href="/tier-list/">Investment priorities</a><a href="/beginner-guide/">Guides</a><a href="/events-schedule/">Events</a><a href="/news/">News</a><a href="/zh/tools/banner-history-database/" lang="zh">中文</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Banner History Database</p>
+        <h1>7DS Origin Banner History &amp; Rerun Tracker Database</h1>
+        <p><strong>Every confirmed Hero Pick Up from Version 1.1 (April 2026) through Version 2.5 Week 1 (December 2026) in one searchable table.</strong> Use the filters below to inspect debut dates, rerun gaps, Selective Pick Up appearances, and official notice records before setting your pull budget.</p>
+        <p class="small">Compiled by Bingkun Zhao · Verified <time datetime="2026-12-10">December 10, 2026</time> against archived and active Netmarble update notices.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <article class="card" data-filter-table>
+          <h2>Chronological Hero Pick Up Archive (17 Confirmed Entries)</h2>
+          <p class="small">Search by hero name, banner title, or date, or filter by banner type and version era. All entries remain visible in static HTML without JavaScript.</p>
+
+          <div class="filter-bar">
+            <div class="filter-controls">
+              <label class="filter-field">
+                <span>Search hero, banner title, or month</span>
+                <input type="search" placeholder="e.g. Merlin, Gowther, Stargazer, October..." data-ft-search>
+              </label>
+              <label class="filter-field">
+                <span>Version era</span>
+                <select data-ft-filter="era">
+                  <option value="all">All versions (v1.1 – v2.5)</option>
+                  <option value="v25">Version 2.5 (Active)</option>
+                  <option value="v20-24">Versions 2.0 – 2.4</option>
+                  <option value="v11-18">Versions 1.1 – 1.8</option>
+                </select>
+              </label>
+              <label class="filter-field">
+                <span>Status</span>
+                <select data-ft-filter="status">
+                  <option value="all">All statuses</option>
+                  <option value="active">Active (Version 2.5)</option>
+                  <option value="ended">Ended (Historical)</option>
+                </select>
+              </label>
+              <button type="button" class="btn-inline" data-ft-reset>Reset filters</button>
+            </div>
+            <div class="filter-chips" role="group" aria-label="Filter by banner type">
+              <button type="button" class="filter-chip is-active" data-ft-chip="btype" data-ft-value="all" aria-pressed="true">All types</button>
+              <button type="button" class="filter-chip" data-ft-chip="btype" data-ft-value="debut" aria-pressed="false">New Hero Debut</button>
+              <button type="button" class="filter-chip" data-ft-chip="btype" data-ft-value="rerun" aria-pressed="false">Standard Rerun</button>
+              <button type="button" class="filter-chip" data-ft-chip="btype" data-ft-value="selective" aria-pressed="false">Selective Pick Up</button>
+            </div>
+            <div class="filter-meta">
+              <span data-ft-count>Showing 17 of 17 verified entries</span>
+              <span>Live pull planning: <a href="/current-banner-worth-it/#budget-calculator">Pull Budget Calculator</a></span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Version</th>
+                  <th>Featured Hero</th>
+                  <th>Official Banner Title</th>
+                  <th>Type</th>
+                  <th>Window (UTC)</th>
+                  <th>Status &amp; Reference</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-era="v25" data-status="active" data-btype="debut" data-keywords="seranox butterfly of dreams 2.5 december">
+                  <td><strong>v2.5</strong></td>
+                  <td><strong>Seranox (SSR)</strong></td>
+                  <td>Butterfly of Dreams</td>
+                  <td>New Hero Debut</td>
+                  <td>After Dec 9, 2026 maint → before v3.0 maint</td>
+                  <td><strong>Active (Week 1)</strong> · <a href="/news/2026/12/version-2-5-update-details/">v2.5 details</a></td>
+                </tr>
+                <tr data-era="v25" data-status="active" data-btype="rerun" data-keywords="escanor dawn of the glorious sun 2.5 december">
+                  <td><strong>v2.5</strong></td>
+                  <td><strong>Escanor (SSR)</strong></td>
+                  <td>Dawn of the Glorious Sun</td>
+                  <td>Week 1 Entry</td>
+                  <td>Week 1 after Dec 9, 2026 maint (check live Rate Info)</td>
+                  <td><strong>Active (Week 1)</strong> · <a href="/banners/current/">Current tracker</a></td>
+                </tr>
+                <tr data-era="v25" data-status="active" data-btype="rerun" data-keywords="merlin insatiable hunger for knowledge 2.5 december rerun">
+                  <td><strong>v2.5</strong></td>
+                  <td><strong>Merlin (SSR)</strong></td>
+                  <td>An Insatiable Hunger for Knowledge</td>
+                  <td>Standard Rerun</td>
+                  <td>Week 1 after Dec 9, 2026 maint (check live Rate Info)</td>
+                  <td><strong>Active (Week 1)</strong> · <a href="/banners/current/">Current tracker</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="melascula 2.4 november december">
+                  <td>v2.4</td>
+                  <td><strong>Melascula (SSR)</strong></td>
+                  <td>Melascula Hero Pick Up</td>
+                  <td>New Hero Debut</td>
+                  <td>Nov 19, 2026 maint → Dec 9, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/11/melascula-details/">Melascula details</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="rerun" data-keywords="gowther doll yearning for a heart 2.4 november rerun">
+                  <td>v2.4</td>
+                  <td><strong>Gowther (SSR)</strong></td>
+                  <td>A Doll Yearning for a Heart</td>
+                  <td>Standard Rerun</td>
+                  <td>Nov 19, 2026 maint → Dec 9, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/11/version-2-4-update-details/">v2.4 details</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="estia power to neutralize pollution 2.3 october november">
+                  <td>v2.3</td>
+                  <td><strong>Estia (SSR)</strong></td>
+                  <td>The Power to Neutralize Pollution</td>
+                  <td>New Hero Debut</td>
+                  <td>Oct 28, 2026 maint → Nov 18, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/10/estia-details/">Estia details</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="rerun" data-keywords="clotho enigmatic helper 2.3 october november rerun">
+                  <td>v2.3</td>
+                  <td><strong>Clotho (SSR)</strong></td>
+                  <td>Enigmatic Helper</td>
+                  <td>Standard Rerun</td>
+                  <td>Oct 28, 2026 maint → Nov 18, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/10/version-2-3-update-details/">v2.3 details</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="lancelot heart-piercing eyes 2.2 october">
+                  <td>v2.2</td>
+                  <td><strong>Lancelot (SSR)</strong></td>
+                  <td>Heart-Piercing Eyes</td>
+                  <td>New Hero Debut</td>
+                  <td>Oct 8, 2026 maint → Oct 28, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/10/lancelot-pick-up/">Lancelot notice</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="elaine whispers of the wind autumn gale 2.2 october">
+                  <td>v2.2</td>
+                  <td><strong>Elaine (SSR)</strong></td>
+                  <td>Whispers of the Wind (corrected from Whisper of the Autumn Gale)</td>
+                  <td>Featured Pick Up</td>
+                  <td>Oct 8, 2026 maint → Oct 28, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/10/elaine-pick-up/">Elaine notice</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="khala ravens thief of honor 2.1 september october">
+                  <td>v2.1</td>
+                  <td><strong>Khala (SSR)</strong></td>
+                  <td>Ravens's Thief of Honor</td>
+                  <td>New Hero Debut</td>
+                  <td>Sep 17, 2026 maint → Oct 8, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/09/khala-pick-up-exclusive-skin/">Khala notice</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="selective" data-keywords="stargazer invitation merlin elizabeth daisy selective 2.1 september">
+                  <td>v2.1</td>
+                  <td><strong>Merlin / Elizabeth / Daisy</strong></td>
+                  <td>Selective Pick Up: Stargazer Invitation (choose 1 active target)</td>
+                  <td>Selective Pick Up</td>
+                  <td>Sep 17, 2026 maint → Oct 8, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/09/selective-pick-up-stargazer-invitation/">Selective notice</a></td>
+                </tr>
+                <tr data-era="v20-24" data-status="ended" data-btype="debut" data-keywords="ban righteous outlaw 2.0 august september">
+                  <td>v2.0</td>
+                  <td><strong>Ban (SSR)</strong></td>
+                  <td>The Righteous Outlaw</td>
+                  <td>New Hero Debut</td>
+                  <td>Aug 26, 2026 maint → Sep 17, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/08/ban-pick-up-exclusive-skin/">Ban notice</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="derieri explosive combo star 1.8 august">
+                  <td>v1.8</td>
+                  <td><strong>Derieri (SSR)</strong></td>
+                  <td>Explosive 「Combo Star」</td>
+                  <td>New Hero Debut</td>
+                  <td>After Aug 5, 2026 maint → Aug 26, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/08/derieri-pick-up-exclusive-skin/">Derieri notice</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="gowther doll yearning for a heart 1.7 july august">
+                  <td>v1.7</td>
+                  <td><strong>Gowther (SSR)</strong></td>
+                  <td>A Doll Yearning for a Heart</td>
+                  <td>New Hero Debut</td>
+                  <td>Jul 15, 2026 maint → Aug 5, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/07/gowther-pick-up-exclusive-skin/">Gowther notice</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="elizabeth radiant summer memories 1.6 june july">
+                  <td>v1.6</td>
+                  <td><strong>Elizabeth (SSR)</strong></td>
+                  <td>Radiant Summer Memories</td>
+                  <td>New Hero Debut</td>
+                  <td>Jun 25, 2026 maint → Jul 15, 2026 maint</td>
+                  <td>Ended · <a href="/news/2026/06/version-1-6-update-details/">v1.6 details</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="merlin beyond the sandstorm 1.5 june">
+                  <td>v1.5</td>
+                  <td><strong>Merlin (SSR)</strong></td>
+                  <td>Beyond the Sandstorm Headline Pick Up</td>
+                  <td>New Hero Debut</td>
+                  <td>Jun 4, 2026 update cycle</td>
+                  <td>Ended · <a href="/news/2026/06/version-1-5-update-details/">v1.5 details</a></td>
+                </tr>
+                <tr data-era="v11-18" data-status="ended" data-btype="debut" data-keywords="clotho daisy 1.3 1.1 may april">
+                  <td>v1.1 / v1.3</td>
+                  <td><strong>Daisy (v1.1) &amp; Clotho (v1.3 Part 1)</strong></td>
+                  <td>Early Launch-Era Rate-Up Cycles</td>
+                  <td>New Hero Debut</td>
+                  <td>Apr 7–8, 2026 (Daisy) / May 13, 2026 (Clotho)</td>
+                  <td>Ended · <a href="/news/2026/04/daisy-1-1-ssr-rate-up/">Daisy</a> · <a href="/news/2026/05/version-1-3-part-1-update-details/">Clotho</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small" data-ft-empty hidden>No banner entries match your current filter. Click "Reset filters" to view all 17 confirmed records.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:960px;">
+        <article class="card">
+          <h2>Observed Rerun Intervals (Verified History Only)</h2>
+          <p>Instead of speculating on unannounced schedules, this table measures the exact elapsed time between each hero’s confirmed debut and confirmed return:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Hero</th>
+                  <th>Debut Window</th>
+                  <th>Confirmed Return</th>
+                  <th>Observed Wait Gap</th>
+                  <th>Return Format</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Merlin</strong></td>
+                  <td>v1.5 (Jun 4, 2026)</td>
+                  <td>v2.1 (Sep 17) &amp; v2.5 Week 1 (Dec 9)</td>
+                  <td><strong>~3.5 months</strong> to Selective / <strong>~6 months</strong> to named Week 1</td>
+                  <td>Selective Pick Up, then named Week 1 entry</td>
+                </tr>
+                <tr>
+                  <td><strong>Elizabeth</strong></td>
+                  <td>v1.6 (Jun 25, 2026)</td>
+                  <td>v2.1 (Sep 17, 2026)</td>
+                  <td><strong>~2.7 months</strong> (84 days)</td>
+                  <td>Selective Pick Up (Stargazer Invitation)</td>
+                </tr>
+                <tr>
+                  <td><strong>Gowther</strong></td>
+                  <td>v1.7 (Jul 15, 2026)</td>
+                  <td>v2.4 (Nov 19, 2026)</td>
+                  <td><strong>~4.1 months</strong> (127 days)</td>
+                  <td>Standard single-hero rerun alongside Melascula</td>
+                </tr>
+                <tr>
+                  <td><strong>Daisy</strong></td>
+                  <td>v1.1 (Apr 2026)</td>
+                  <td>v2.1 (Sep 17, 2026)</td>
+                  <td><strong>~5.3 months</strong></td>
+                  <td>Selective Pick Up (Stargazer Invitation)</td>
+                </tr>
+                <tr>
+                  <td><strong>Clotho</strong></td>
+                  <td>v1.3 Part 1 (May 13, 2026)</td>
+                  <td>v2.3 (Oct 28, 2026)</td>
+                  <td><strong>~5.5 months</strong> (168 days)</td>
+                  <td>Standard single-hero rerun alongside Estia</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>What this cadence tells ticket savers</h3>
+          <ul class="list-clean">
+            <li><strong>Three-week standard patch cadence:</strong> From Version 1.6 onward, most Hero Pick Up windows run roughly 20–21 days from maintenance to maintenance (e.g., Jul 15–Aug 5, Aug 5–Aug 26, Aug 26–Sep 17, Sep 17–Oct 8, Oct 8–Oct 28, Oct 28–Nov 18, Nov 19–Dec 9).</li>
+            <li><strong>Reruns consistently arrive in dual-banner or Selective formats:</strong> Starting in Version 2.1, Netmarble has paired new SSR debuts with either a Selective Pick Up (v2.1) or a returning hero rerun (v2.3 Clotho, v2.4 Gowther, v2.5 Week 1 Merlin).</li>
+            <li><strong>No guaranteed schedule:</strong> Heroes such as Derieri (v1.8), Ban (v2.0), Khala (v2.1), Lancelot (v2.2), and Estia (v2.3) have not yet received an announced rerun as of December 10, 2026. Treat past intervals as historical context, not a promised date.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>Frequently Asked Questions</h2>
+          <details open>
+            <summary><strong>How long does a Seven Deadly Sins: Origin hero typically take to rerun?</strong></summary>
+            <p>Observed official gaps range from roughly 2.7 to 5.5 months for first returns: Elizabeth returned after ~2.7 months in v2.1 Selective Pick Up, Merlin after ~3.5 months (Selective) and ~6 months (v2.5 Week 1), Gowther after ~4.1 months (v2.4), and Clotho after ~5.5 months (v2.3).</p>
+          </details>
+          <details>
+            <summary><strong>Do Hero Pick Up pity counts carry over across versions?</strong></summary>
+            <p>Standard Hero Pick Up notices from v1.6 through v2.4 state that the 80-draw SSR counter and guaranteed featured-hero status carry over across standard Hero Pick Up banners, while the one-time 120th Draw Bonus does not carry over. Always inspect the live in-game Rate Info panel before pulling on a new version.</p>
+          </details>
+          <details>
+            <summary><strong>Why does Elaine have two banner titles in older guides?</strong></summary>
+            <p>Netmarble corrected official notice 328 on October 8 at 04:58 UTC from <em>Whisper of the Autumn Gale</em> to <em>Whispers of the Wind</em> in the article body and banner graphic. Both refer to the same Version 2.2 Elaine banner.</p>
+          </details>
+          <details>
+            <summary><strong>Related tools &amp; guides</strong></summary>
+            <p><a href="/tools/hero-weapon-database/">Hero &amp; Weapon Kit Database</a> · <a href="/banners/current/">Current Banners (Version 2.5)</a> · <a href="/guides/gacha-pity-120-bonus-math/">Gacha Pity &amp; 120-Draw Bonus Math</a> · <a href="/tools/">All 7DS Origin Tools</a></p>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <button type="button" class="privacy-link-button" data-privacy-settings>Privacy choices</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com — Independent, unofficial fan site.</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>Independent fan guide not affiliated with, endorsed by, or authorized by Netmarble Corp. All game titles and trademarks belong to their respective owners.</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261210"></script>
+</body>
+</html>

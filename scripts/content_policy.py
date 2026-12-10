@@ -60,7 +60,7 @@ def update_identity(text, title, description):
 
 def nav(zh, route):
     prefix = '/zh/' if zh else '/'
-    pairs = [('', '首页', 'Home'), ('banners/current/', '当前卡池', 'Banners'), ('tier-list/', '养成决策', 'Investment'), ('beginner-guide/', '攻略', 'Guides'), ('events-schedule/', '活动', 'Events'), ('news/', '公告', 'News')]
+    pairs = [('', '首页', 'Home'), ('tools/', '工具箱', 'Tools'), ('banners/current/', '当前卡池', 'Banners'), ('tier-list/', '养成决策', 'Investment'), ('beginner-guide/', '攻略', 'Guides'), ('events-schedule/', '活动', 'Events'), ('news/', '公告', 'News')]
     links = ''.join(f'<a href="{prefix}{slug}">{cn if zh else en}</a>' for slug, cn, en in pairs)
     other = route[3:] if zh else '/zh' + route
     links += f'<a href="{other}" lang="{"en" if zh else "zh"}">{"English" if zh else "中文"}</a>'

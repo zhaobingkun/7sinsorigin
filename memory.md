@@ -1,5 +1,17 @@
 # Project Experience
 
+## December 10, 2026 — Deep Tools Hub & Searchable Official Databases Expansion
+
+- Expanded the site further toward an interactive utility + structured database destination to strengthen unique reader value without touching any existing indexable page's Title / Description / H1 (`0` TDH changes verified against `HEAD`).
+- Added 4 new bilingual tool & database page pairs (8 HTML pages) built strictly from archived and active official Netmarble notices:
+  - `/tools/` & `/zh/tools/` — central Interactive Tools & Official Databases hub indexing all 8 calculators, timers, checklists, and searchable tables.
+  - `/tools/banner-history-database/` & `/zh/tools/banner-history-database/` — live-filterable archive of all 17 confirmed Hero Pick Up entries from Version 1.1 Daisy through Version 2.5 Week 1 (Seranox, Escanor, Merlin), plus an observed official rerun interval table (Elizabeth ~2.7m, Merlin ~3.5m Selective / ~6m Week 1, Gowther ~4.1m, Daisy ~5.3m, Clotho ~5.5m).
+  - `/tools/hero-weapon-database/` & `/zh/tools/hero-weapon-database/` — live-filterable SSR roster by weapon type (Rapier, Grimoire, Nunchaku, Gauntlets, Staff, Wand, Dual Swords, Longsword, Greatsword, Lance, Sword & Shield), Adventure Skills, and a Confirmed Shared Weapon Overlap Matrix (Rapier/Grimoire/Nunchaku/Gauntlets each overlapping 3 confirmed SSRs).
+  - `/tools/pet-fusion-planner/` & `/zh/tools/pet-fusion-planner/` — Version 2.5 Pet Fusion & Capture Planner strictly following Article 405 (+2 base-grade fusion ceiling for repeatable N/C/R/SR Pets, 7-Pet Potion of Bewitchment range at unchanged Potion of Charm capture rate, Engagement Crystalloid loop, and cumulative Pet Fusion Mission checklist; unpublished failure guarantee count explicitly disclosed).
+- Extended `assets/js/site.js` (`[data-filter-table]` multi-facet live table search/chip/select filtering, `[data-pet-fusion-planner]`, and evergreen Pull Budget Calculator wording) and `assets/css/site.css` (`.filter-bar`, `.filter-chips`, `.tool-hub-grid`).
+- Surfaced `Tools / 工具箱` site-wide in `scripts/content_policy.py` `nav()`, added additive cross-links from `/`, `/zh/`, `/banners/current/`, `/zh/banners/current/`, `/characters/`, and `/zh/characters/`, and added all 8 new URLs with `xhtml:link` alternates to `sitemap.xml`.
+- Validated scale: **514 tracked HTML pages**, **96 unique indexable sitemap URLs** (`75.0%` non-news core/guides/tools/databases; `288` `xhtml:link` alternates; `0` TDH changes on existing indexable pages; `0` policy drift; `0` errors; `node --check assets/js/site.js` and `xmllint --noout sitemap.xml` clean).
+
 ## December 10, 2026 — AdSense structural slimming & interactive player toolbox upgrade
 
 - Diagnosed persistent AdSense "low-value content" rejections beyond surface checks: 73.2% of 500 reachable pages were `noindex` (including 82 withdrawn 50-word draft shells returning HTTP 200), `/news/` displayed a 125-card wall reusing two worldview images 176x/147x, and 19 indexed news pairs remained under 400 words.

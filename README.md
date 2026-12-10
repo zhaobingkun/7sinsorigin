@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 10, 2026 — Deep Tools Hub & Searchable Official Databases
+
+- Added 4 bilingual tool & structured database pairs (8 pages) with live client-side filtering/planning and complete static HTML fallback: `/tools/`, `/tools/banner-history-database/`, `/tools/hero-weapon-database/`, and `/tools/pet-fusion-planner/` (plus `/zh/` mirrors).
+- Surfaced `Tools / 工具箱` in the shared top navigation via `scripts/content_policy.py` and linked the new databases from homepages, `/banners/current/`, and `/characters/` with zero TDH changes on any existing indexable page.
+- Validated scale: 514 tracked HTML pages and 96 unique indexable sitemap URLs (75.0% non-news core/guides/tools/databases; 0 errors, 0 policy drift).
+
 ## December 10, 2026 — Structural slimming, 308 redirect consolidation & 3 interactive tools
 
 - Migrated all remaining withdrawn draft shells and the short shop-change notice into permanent 308 redirects (`vercel.json`: 120 EN/ZH redirects; `withdrawn`: 0), rebuilt EN/ZH `/news/` without duplicate thumbnail walls, archived 25 thin/ended news pairs out of `sitemap.xml`, and aligned homepage copy to live Version 2.5 without altering any existing indexable page TDH.
