@@ -1,5 +1,12 @@
 # Project Experience
 
+## December 10, 2026 — Version 2.5 post-maintenance status refresh
+
+- Official indexed Netmarble sources show the Version 2.5 details were materially updated December 9 at 05:33 UTC and article 383 server-merger details were updated at 09:51 UTC.
+- Updated existing bilingual Version 2.5 details, server-merger, current/upcoming banner, events, homepage and pull-planning routes. Current routing now reflects the announced Week 1 Seranox/Escanor/Merlin entries after maintenance; Melascula/Gowther are historical.
+- Added the official revision facts: unpublished Pet Fusion consecutive-failure guarantee, cumulative Pet Fusion missions, seven-day mailbox rewards for past To Grow points, Escanor/Merlin and combat changes, and the delayed Knighthood leaderboard reset scope.
+- Exact 2.5 rates, pity, banner order and 120-draw treatment remain unconfirmed; use in-game Rate Info. Shell API DNS failed again, so indexed official localized pages were the fallback. Record live HTTP verification separately after push.
+
 ## December 9, 2026 — Version 2.5 update details and expiry cleanup
 
 - Official indexed Netmarble article `id 405` confirms the detailed Version 2.5 content list: Seranox, three Week 1 Pick Up entries, winter events, Pet Fusion, Warden Orgot, Timespace Season 2 Sectors 11–12, Hawk Pass VII, Pet Expedition additions and fixes. The required shell API hostname failed DNS resolution, so the official indexed article was used as fallback evidence; retry the API next run.

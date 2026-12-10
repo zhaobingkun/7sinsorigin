@@ -1,5 +1,12 @@
 # 7sinsorigin.com
 
+## December 10, 2026 — Version 2.5 post-maintenance status refresh
+
+- Official indexed Netmarble sources show the Version 2.5 details were materially updated December 9 at 05:33 UTC: Pet Fusion failure guarantees and mission progression, To Grow mailbox rewards, Escanor/Merlin changes, additional fixes and the delayed Knighthood leaderboard reset are now covered in the existing bilingual update pages.
+- Article `id 383` was updated December 9 at 09:51 UTC; the server-merger page now records the merged America West/East state and the reset scope for leaderboard records and participation counts.
+- Switched current banner, homepage, events, upcoming-banner and pull-planning routes from the ended Melascula/Gowther Version 2.4 window to the officially listed Version 2.5 Week 1 Seranox/Escanor/Merlin entries. Exact live rates, guarantees, order and 120-draw treatment remain unconfirmed without event notices and in-game Rate Info.
+- Local validation target after this refresh: run `sh scripts/release_check.sh`, XML/diff checks, bilingual SEO/JSON-LD/internal-link checks and live deployment verification before treating production as updated.
+
 ## December 9, 2026 — Version 2.5 update details and expiry cleanup
 
 - Official Netmarble article `id 405`, `Version 2.5 Update Details`, was published on December 8 and confirms SSR Seranox, the Week 1 Seranox/Escanor/Merlin Pick Up entries, winter events, Pet Fusion, Ranking Boss Warden Orgot, Timespace Season 2 Sectors 11–12, Hawk Pass VII, Pet Expedition additions, system changes and fixes. The shell API hostname was not resolvable this run; the indexed official Netmarble article was used as the source fallback.

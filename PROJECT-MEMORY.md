@@ -1,5 +1,12 @@
 # Project Memory
 
+## December 10, 2026 — Version 2.5 post-maintenance status refresh
+
+- Official indexed Netmarble evidence confirms a material December 9 05:33 UTC revision to the Version 2.5 details: Pet Fusion gains an unpublished consecutive-failure guarantee and cumulative mission progress; past `To Grow` rewards can be mailed for seven days; Escanor/Merlin, combat and platform changes were added; and the delayed Knighthood Boss Battle reset scope is explicit.
+- Article `id 383` was updated at December 9 09:51 UTC. The bilingual server-merger page now describes the merged America West/East state, reset leaderboard records and participation counts, and preserved claimed-reward counts.
+- Current routes now use the post-maintenance Version 2.5 Week 1 Seranox/Escanor/Merlin entries. Melascula/Gowther, their calculator assumptions and Version 2.4 deadlines remain historical; do not apply their pity, featured guarantee or 120-draw bonus to 2.5 without live Rate Info.
+- Shell DNS still cannot resolve `7origin.netmarble.com` in this environment; official indexed localized Netmarble pages were used as fallback evidence. Recheck the API and live deployment on the next run.
+
 ## December 9, 2026 — Version 2.5 update details and expiry cleanup
 
 - Official Netmarble article `id 405`, `Version 2.5 Update Details`, confirms SSR Seranox, Week 1 Seranox/Escanor/Merlin Pick Up entries, winter events, Pet Fusion, Ranking Boss Warden Orgot, Timespace Season 2 Sectors 11–12, Hawk Pass VII, Pet Expedition additions and multiple fixes. The required shell API hostname was not resolvable, so the indexed official article was used for this run’s evidence.
