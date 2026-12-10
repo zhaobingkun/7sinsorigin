@@ -348,4 +348,309 @@
     });
     updateCalc();
   });
+
+  // 5. World Level 5 Massive Corruption Frenzy Scheduler (9 weekly 3h UTC windows)
+  document.querySelectorAll('[data-wl5-scheduler]').forEach(function (box) {
+    var rows = box.querySelectorAll('[data-wl5-rows] tr[data-utc-day]');
+    var statusEl = box.querySelector('[data-wl5-status]');
+    var nextLabelEl = box.querySelector('[data-wl5-next-label]');
+    var cdEl = box.querySelector('[data-wl5-countdown]');
+    var detailEl = box.querySelector('[data-wl5-next-detail]');
+    if (!rows.length) return;
+
+    var slotFmt = new Intl.DateTimeFormat(isChinese ? 'zh-CN' : 'en-US', {
+      weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+    });
+    var endFmt = new Intl.DateTimeFormat(isChinese ? 'zh-CN' : 'en-US', {
+      hour: '2-digit', minute: '2-digit', hour12: false
+    });
+
+    function buildSlots(now) {
+      var nowUtcDay = now.getUTCDay();
+      var startOfWeekUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - nowUtcDay, 0, 0, 0);
+      var results = [];
+      rows.forEach(function (tr) {
+        var d = parseInt(tr.getAttribute('data-utc-day'), 10);
+        var h = parseInt(tr.getAttribute('data-utc-hour'), 10);
+        var startMs = startOfWeekUtc + d * 86400000 + h * 3600000;
+        var endMs = startMs + 3 * 3600000;
+        if (endMs <= now.getTime()) {
+          startMs += 7 * 86400000;
+          endMs += 7 * 86400000;
+        }
+        results.push({ tr: tr, startMs: startMs, endMs: endMs });
+      });
+      return results;
+    }
+
+    function fmtDuration(ms) {
+      var mins = Math.max(0, Math.floor(ms / 60000));
+      var d = Math.floor(mins / 1440);
+      var h = Math.floor((mins % 1440) / 60);
+      var m = mins % 60;
+      if (isChinese) {
+        return (d > 0 ? d + ' 天 ' : '') + h + ' 小时 ' + m + ' 分钟';
+      }
+      return (d > 0 ? d + 'd ' : '') + h + 'h ' + m + 'm';
+    }
+
+    function refreshWL5() {
+      var now = new Date();
+      var nowMs = now.getTime();
+      var slots = buildSlots(now);
+      var activeSlot = null;
+      var nextSlot = null;
+
+      slots.forEach(function (s) {
+        var localCell = s.tr.querySelector('[data-local-slot]');
+        var stateCell = s.tr.querySelector('[data-slot-state]');
+        if (localCell) {
+          localCell.textContent = slotFmt.format(new Date(s.startMs)) + ' – ' + endFmt.format(new Date(s.endMs));
+        }
+        if (nowMs >= s.startMs && nowMs < s.endMs) {
+          activeSlot = s;
+          if (stateCell) stateCell.textContent = isChinese ? '进行中' : 'LIVE NOW';
+        } else {
+          if (stateCell) stateCell.textContent = isChinese ? '待开放' : 'Upcoming';
+          if (!nextSlot || s.startMs < nextSlot.startMs) nextSlot = s;
+        }
+      });
+
+      if (activeSlot) {
+        if (statusEl) statusEl.textContent = isChinese ? '当前开放中' : 'LIVE NOW';
+        if (nextLabelEl) nextLabelEl.textContent = isChinese ? '当前大规模腐化狂潮正在进行' : 'Massive Corruption Frenzy is LIVE';
+        if (cdEl) cdEl.textContent = (isChinese ? '本场剩余 ' : 'Ends in ') + fmtDuration(activeSlot.endMs - nowMs);
+        if (detailEl) detailEl.textContent = (isChinese ? '本场本地时间：' : 'Active local window: ') + slotFmt.format(new Date(activeSlot.startMs)) + ' – ' + endFmt.format(new Date(activeSlot.endMs));
+      } else if (nextSlot) {
+        var stCell = nextSlot.tr.querySelector('[data-slot-state]');
+        if (stCell) stCell.textContent = isChinese ? '下一场' : 'Next up';
+        if (statusEl) statusEl.textContent = isChinese ? '等待下一场' : 'Next window scheduled';
+        if (nextLabelEl) nextLabelEl.textContent = isChinese ? '距离下一场大规模腐化狂潮' : 'Next Massive Corruption Frenzy window';
+        if (cdEl) cdEl.textContent = (isChinese ? '还有 ' : 'Opens in ') + fmtDuration(nextSlot.startMs - nowMs);
+        if (detailEl) detailEl.textContent = (isChinese ? '下一场本地时间：' : 'Next local window: ') + slotFmt.format(new Date(nextSlot.startMs)) + ' – ' + endFmt.format(new Date(nextSlot.endMs));
+      }
+    }
+
+    refreshWL5();
+    window.setInterval(refreshWL5, 60000);
+  });
+
+  // 6. Star Map 62-tier & Personal Frenzy Cube Key Tracker
+  document.querySelectorAll('[data-starmap-tracker]').forEach(function (box) {
+    var tierEl = box.querySelector('[data-sm-tier]');
+    var clEl = box.querySelector('[data-sm-clusters]');
+    var keyEl = box.querySelector('[data-sm-keys]');
+    var bossEl = box.querySelector('[data-sm-bosses]');
+    var headOut = box.querySelector('[data-sm-headline]');
+    var remOut = box.querySelector('[data-sm-rem-tiers]');
+    var apaOut = box.querySelector('[data-sm-apastrons]');
+    var cubeOut = box.querySelector('[data-sm-cubes]');
+    var capOut = box.querySelector('[data-sm-cap]');
+    var advOut = box.querySelector('[data-sm-advice]');
+    if (!tierEl || !clEl || !keyEl || !bossEl) return;
+
+    var storeKey = '7so_wl5_starmap_v1';
+    try {
+      var saved = JSON.parse(readStorage(storeKey) || 'null');
+      if (saved) {
+        if (typeof saved.tier === 'number') tierEl.value = saved.tier;
+        if (typeof saved.clusters === 'number') clEl.value = saved.clusters;
+        if (typeof saved.keys === 'number') keyEl.value = saved.keys;
+        if (typeof saved.bosses === 'number') bossEl.value = saved.bosses;
+      }
+    } catch (e) {}
+
+    function clamp(v, lo, hi) {
+      var n = parseInt(v, 10);
+      return isNaN(n) ? lo : Math.max(lo, Math.min(hi, n));
+    }
+
+    function updateSM() {
+      var tier = clamp(tierEl.value, 0, 62);
+      var clusters = clamp(clEl.value, 0, 8);
+      var keys = clamp(keyEl.value, 0, 99999);
+      var bosses = clamp(bossEl.value, 0, 3);
+      saveStorage(storeKey, JSON.stringify({ tier: tier, clusters: clusters, keys: keys, bosses: bosses }));
+
+      var pct = ((tier / 62) * 100).toFixed(1);
+      var remTiers = 62 - tier;
+      var apa = clusters * 5;
+      var cubes = Math.floor(keys / 30);
+      var remKeys = keys % 30;
+      var openBossSlots = 3 - bosses;
+
+      if (isChinese) {
+        headOut.textContent = '当前第 ' + tier + ' / 62 级（完成 ' + pct + '%）';
+        remOut.textContent = remTiers + ' 级';
+        apaOut.textContent = apa + ' / 40 槽';
+        cubeOut.textContent = cubes + ' 个（余 ' + remKeys + ' 把钥匙）';
+        capOut.textContent = openBossSlots === 0 ? '已满 3/3（离线充能停滞）' : ('空余 ' + openBossSlots + ' 个（每 8 小时离线充能）');
+        if (bosses === 3) {
+          advOut.textContent = '个人腐化 Boss 已满 3/3！尽快清理至少 1 只（先净化周围 Abyss Flowers），否则每 8 小时的离线充能将暂停。';
+        } else if (cubes < bosses) {
+          advOut.textContent = '当前 Cube Keys 仅够开 ' + cubes + ' 个个人箱子（每个 30 把），不足以开完当前 ' + bosses + ' 只 Boss；可优先打免费开箱的周末 Massive 腐化狂潮。';
+        } else {
+          advOut.textContent = '钥匙储备充足，足以开启全部当前个人腐化 Boss 箱子；点满 3 条 Star Seeds 路径后别忘了用首次获得角色拿到的 Hero Points 升阶。';
+        }
+      } else {
+        headOut.textContent = 'Tier ' + tier + ' / 62 (' + pct + '% complete)';
+        remOut.textContent = remTiers + ' tiers';
+        apaOut.textContent = apa + ' / 40 slots';
+        cubeOut.textContent = cubes + ' cubes (' + remKeys + ' keys left)';
+        capOut.textContent = openBossSlots === 0 ? 'Full 3/3 (offline gauge stalled)' : (openBossSlots + ' boss slot' + (openBossSlots > 1 ? 's' : '') + ' open (~8h offline fill)');
+        if (bosses === 3) {
+          advOut.textContent = 'Your personal boss queue is full at 3/3! Clear at least one boss soon (purify Abyss Flowers first) so your 8-hour offline gauge resumes filling.';
+        } else if (cubes < bosses) {
+          advOut.textContent = 'Your current Cube Keys cover ' + cubes + ' of your ' + bosses + ' active personal bosses (30 keys each). Prioritize weekend Massive Frenzy runs, which cost no extra currency to open.';
+        } else {
+          advOut.textContent = 'Your Cube Keys cover all active personal bosses. Fill all three 15-Seed Star Paths on your current tier before spending Hero Points to advance.';
+        }
+      }
+    }
+
+    [tierEl, clEl, keyEl, bossEl].forEach(function (el) {
+      el.addEventListener('input', updateSM);
+      el.addEventListener('change', updateSM);
+    });
+    updateSM();
+  });
+
+  // 7. Raid Weekly Reward & Key Planner
+  document.querySelectorAll('[data-raid-planner]').forEach(function (box) {
+    var claimedEl = box.querySelector('[data-rp-claimed]');
+    var mysticEl = box.querySelector('[data-rp-mystic]');
+    var chaosEl = box.querySelector('[data-rp-chaos]');
+    var tierEl = box.querySelector('[data-rp-tier]');
+    var headOut = box.querySelector('[data-rp-headline]');
+    var remOut = box.querySelector('[data-rp-rem-weekly]');
+    var totOut = box.querySelector('[data-rp-total-keys]');
+    var mysOut = box.querySelector('[data-rp-mystic-status]');
+    var extOut = box.querySelector('[data-rp-extra]');
+    var advOut = box.querySelector('[data-rp-advice]');
+    if (!claimedEl || !mysticEl || !chaosEl || !tierEl) return;
+
+    function updateRP() {
+      var claimed = Math.max(0, Math.min(2, parseInt(claimedEl.value, 10) || 0));
+      var mystic = Math.max(0, parseInt(mysticEl.value, 10) || 0);
+      var chaos = Math.max(0, parseInt(chaosEl.value, 10) || 0);
+      var high = tierEl.value === 'high';
+      var rem = 2 - claimed;
+      var total = mystic + chaos;
+      var extra = Math.max(0, total - rem);
+
+      if (isChinese) {
+        headOut.textContent = rem > 0 ? ('本周还剩 ' + rem + ' 次共享周奖励可领') : '本周 2/2 周奖励已全部领满';
+        remOut.textContent = rem + ' / 2 次（本周双次合计最高 1,000 星碎）';
+        totOut.textContent = total + ' 把（' + mystic + ' Mystic + ' + chaos + ' Chaos）';
+        mysOut.textContent = mystic >= 3 ? ('已达上限（' + mystic + '/3），建议尽快消耗') : ('未满上限（' + mystic + '/3）');
+        extOut.textContent = extra + ' 把钥匙（仅获 Boss Clear 掉落）';
+        if (rem === 0) {
+          advOut.textContent = '本周 2 次周奖励已拿满。可放心把多余钥匙投入 Cordin Underground Waterway 等副本刷装备掉落，注意别让 Mystic Key 卡在 3/3 满额。';
+        } else if (high && chaos >= rem) {
+          advOut.textContent = '建议优先消耗 ' + rem + ' 把 Chaos Key 打最高稳通难度（如 Cordin Hell/Abyss），把剩余 ' + rem + ' 次共享周奖励全部吃满，再用 Mystic Key 防溢出。';
+        } else if (high && chaos > 0) {
+          advOut.textContent = '先用完手头 ' + chaos + ' 把 Chaos Key 拿高阶周奖励，剩余 ' + (rem - chaos) + ' 次周奖励可等补 Chaos Key 或用 Mystic Key 补齐。';
+        } else {
+          advOut.textContent = '当前可用 Mystic Key 完成本周剩余 ' + rem + ' 次共享周奖励；推进主线至 Act 17 Episode 75 后可解锁 Cordin Raid 获取更高阶套装。';
+        }
+      } else {
+        headOut.textContent = rem > 0 ? (rem + ' Weekly Reward' + (rem > 1 ? 's' : '') + ' still available') : 'Weekly 2/2 cap completed';
+        remOut.textContent = rem + ' / 2 (up to 1,000 Star Fragments across 2 claims)';
+        totOut.textContent = total + ' keys (' + mystic + ' Mystic + ' + chaos + ' Chaos)';
+        mysOut.textContent = mystic >= 3 ? ('At cap (' + mystic + '/3) — spend 1 soon') : ('Below cap (' + mystic + '/3)');
+        extOut.textContent = extra + ' keys (Boss Clear drops only)';
+        if (rem === 0) {
+          advOut.textContent = 'Your 2 shared Weekly Rewards are complete for the week. Spend remaining keys freely on Cordin Underground Waterway or target gear drops without letting Mystic Keys sit capped at 3/3.';
+        } else if (high && chaos >= rem) {
+          advOut.textContent = 'Use ' + rem + ' Chaos Key' + (rem > 1 ? 's' : '') + ' on your highest reliable Nightmare/Hell/Cordin clear first so every remaining Weekly Reward goes to top-tier runs, then spend Mystic Keys to avoid capping at 3.';
+        } else if (high && chaos > 0) {
+          advOut.textContent = 'Spend your ' + chaos + ' Chaos Key first on a top-tier clear, then either wait for another Chaos Key or finish the last ' + (rem - chaos) + ' weekly claim with Mystic Keys.';
+        } else {
+          advOut.textContent = 'Finish your remaining ' + rem + ' shared Weekly Reward claim' + (rem > 1 ? 's' : '') + ' with Mystic Keys before reset, and push Act 17 Episode 75 to unlock Cordin Raid sets.';
+        }
+      }
+    }
+
+    [claimedEl, mysticEl, chaosEl, tierEl].forEach(function (el) {
+      el.addEventListener('input', updateRP);
+      el.addEventListener('change', updateRP);
+    });
+    updateRP();
+  });
+
+  // 8. Equipment Bonus Lock Combinatorial Odds Calculator
+  document.querySelectorAll('[data-lock-calc]').forEach(function (box) {
+    var modeEl = box.querySelector('[data-lc-mode]');
+    var slotsEl = box.querySelector('[data-lc-slots]');
+    var lockedEl = box.querySelector('[data-lc-locked]');
+    var poolEl = box.querySelector('[data-lc-pool]');
+    var targEl = box.querySelector('[data-lc-targets]');
+    var hitOut = box.querySelector('[data-lc-hit]');
+    var openOut = box.querySelector('[data-lc-open]');
+    var expOut = box.querySelector('[data-lc-expected]');
+    var perfOut = box.querySelector('[data-lc-perfect]');
+    var cmpOut = box.querySelector('[data-lc-compare]');
+    var advOut = box.querySelector('[data-lc-advice]');
+    if (!modeEl || !slotsEl || !lockedEl || !poolEl || !targEl) return;
+
+    function comb(n, k) {
+      if (k < 0 || k > n) return 0;
+      if (k === 0 || k === n) return 1;
+      k = Math.min(k, n - k);
+      var res = 1;
+      for (var i = 1; i <= k; i++) res = (res * (n - k + i)) / i;
+      return res;
+    }
+
+    function updateLC() {
+      var slots = Math.max(2, Math.min(5, parseInt(slotsEl.value, 10) || 3));
+      var maxLock = modeEl.value === 'engraved' ? Math.min(2, slots - 1) : (slots - 1);
+      lockedEl.max = String(maxLock);
+      var locked = Math.max(0, Math.min(maxLock, parseInt(lockedEl.value, 10) || 0));
+      if (parseInt(lockedEl.value, 10) > maxLock) lockedEl.value = String(maxLock);
+
+      var openSlots = slots - locked;
+      var poolTotal = Math.max(slots + 1, Math.min(40, parseInt(poolEl.value, 10) || 12));
+      var availPool = Math.max(openSlots, poolTotal - locked);
+      var targets = Math.max(1, Math.min(availPool, parseInt(targEl.value, 10) || 3));
+
+      var pMissAll = comb(availPool - targets, openSlots) / comb(availPool, openSlots);
+      var pHitOne = Math.max(0, Math.min(1, 1 - pMissAll));
+      var expOne = pHitOne > 0 ? (1 / pHitOne) : 0;
+
+      var pPerfect = targets >= openSlots ? (comb(targets, openSlots) / comb(availPool, openSlots)) : 0;
+      var expPerf = pPerfect > 0 ? (1 / pPerfect) : 0;
+
+      var totalTargets = Math.min(poolTotal, targets + locked);
+      var pScratchAll = totalTargets >= slots ? (comb(totalTargets, slots) / comb(poolTotal, slots)) : 0;
+      var expScratch = pScratchAll > 0 ? (1 / pScratchAll) : 0;
+      var speedup = (expPerf > 0 && expScratch > 0) ? (expScratch / expPerf) : 1;
+
+      if (isChinese) {
+        hitOut.textContent = '单次至少再中 1 条目标概率 ' + (pHitOne * 100).toFixed(1) + '%';
+        openOut.textContent = openSlots + ' 个未锁槽位（当前上限可锁 ' + maxLock + ' 条）';
+        expOut.textContent = pHitOne > 0 ? ('约 ' + expOne.toFixed(1) + ' 次重洗') : '—';
+        perfOut.textContent = pPerfect > 0 ? ((pPerfect * 100).toFixed(1) + '%（约 ' + expPerf.toFixed(1) + ' 次）') : '目标词条数少于未锁槽数';
+        cmpOut.textContent = locked > 0 && pPerfect > 0 ? ('比从零全不锁洗毕业节省约 ' + speedup.toFixed(1) + ' 倍次数') : '锁住第 1 条好词条后即可显著降低洗练消耗';
+        advOut.textContent = locked > 0
+          ? ('已锁定 ' + locked + ' 条有效词条（零额外锁定费用），剩余 ' + openSlots + ' 个槽位每次有 ' + (pHitOne * 100).toFixed(1) + '% 概率再出一条心仪词条。')
+          : ('当前未锁任何词条，每次重洗全部 ' + slots + ' 个槽位；一旦洗出 1 条理想词条应立刻勾选锁定保护。');
+      } else {
+        hitOut.textContent = (pHitOne * 100).toFixed(1) + '% chance for +1 target per reroll';
+        openOut.textContent = openSlots + ' open slot' + (openSlots > 1 ? 's' : '') + ' (max ' + maxLock + ' locked)';
+        expOut.textContent = pHitOne > 0 ? ('~' + expOne.toFixed(1) + ' rerolls') : '—';
+        perfOut.textContent = pPerfect > 0 ? ((pPerfect * 100).toFixed(1) + '% (~' + expPerf.toFixed(1) + ' rerolls)') : 'Fewer targets than open slots';
+        cmpOut.textContent = locked > 0 && pPerfect > 0 ? ('~' + speedup.toFixed(1) + 'x fewer rerolls than rolling all ' + slots + ' unlocked') : 'Locking your first keeper immediately multiplies completion odds';
+        advOut.textContent = locked > 0
+          ? ('With ' + locked + ' keeper' + (locked > 1 ? 's' : '') + ' locked at zero extra lock cost, each reroll gives a ' + (pHitOne * 100).toFixed(1) + '% uniform-pool chance to land another target line across ' + openSlots + ' open slot' + (openSlots > 1 ? 's' : '') + '.')
+          : ('Rolling all ' + slots + ' slots unlocked gives a ' + (pHitOne * 100).toFixed(1) + '% chance to land your first target line—lock it immediately once it hits.');
+      }
+    }
+
+    [modeEl, slotsEl, lockedEl, poolEl, targEl].forEach(function (el) {
+      el.addEventListener('input', updateLC);
+      el.addEventListener('change', updateLC);
+    });
+    updateLC();
+  });
 })();

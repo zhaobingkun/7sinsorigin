@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>World Level 5 腐化狂潮本地时区排班器与 62 级 Star Map 追踪 | 7sinsorigin.com</title>
+  <meta name="description" content="自动将《七大罪：Origin》每周 9 场 Massive Corruption Frenzy（UTC）换算为你的本地时间并实时倒计时，附 62 级 Star Map 与 Cube Keys 本地进度追踪器。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/zh/tools/world-level-5-frenzy-schedule/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tools/world-level-5-frenzy-schedule/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tools/world-level-5-frenzy-schedule/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tools/world-level-5-frenzy-schedule/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="World Level 5 腐化狂潮本地时区排班器与 62 级 Star Map 追踪">
+  <meta property="og:description" content="每周五至周一 9 场 Massive Corruption Frenzy 本地时间换算与倒计时，加上 62 级星图进度追踪。">
+  <meta property="og:url" content="https://7sinsorigin.com/zh/tools/world-level-5-frenzy-schedule/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/book-of-stars-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="World Level 5 腐化狂潮时区排班器与星图追踪">
+  <meta name="twitter:description" content="9 场腐化狂潮自动换算本地时间与倒计时，本地保存 62 级 Star Map 进度。">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/book-of-stars-home.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261210">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"七大罪 Origin World Level 5 腐化狂潮时区排班器与星图追踪","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://7sinsorigin.com/zh/tools/world-level-5-frenzy-schedule/","description":"自动换算每周 9 场 Massive Corruption Frenzy 本地时间并倒计时，同时追踪 62 级 Star Map 与 Cube Keys。","inLanguage":"zh-CN","author":{"@type":"Person","name":"Bingkun Zhao"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"每周 9 场 Massive Corruption Frenzy 的官方 UTC 开放时间是什么？","acceptedAnswer":{"@type":"Answer","text":"根据 Netmarble 官方 366 号公告，开放时间为每周五 10:00、18:00；周六 02:00、10:00、18:00；周日 02:00、10:00、18:00；周一 02:00（均为 UTC），每场持续 3 小时。"}},{"@type":"Question","name":"Massive Corruption Frenzy 每天最多能领几次奖励？","acceptedAnswer":{"@type":"Answer","text":"每天最多可领 3 次奖励，且可以在同一场 3 小时窗口内全部打完，造成伤害后开启箱子无需消耗额外货币。"}},{"@type":"Question","name":"个人腐化狂潮开一个 Reward Cube 需要多少把 Cube Keys？","acceptedAnswer":{"@type":"Answer","text":"每个个人 Reward Cube 消耗 30 把 Cube Keys。个人进度条离线每 8 小时也会自动充能，最多同时存 3 只不同类型的腐化野外 Boss，无单独每日领奖上限。"}},{"@type":"Question","name":"抽到重复角色能增加 Star Map 的 Hero Points 吗？","acceptedAnswer":{"@type":"Answer","text":"不能。官方 366 号公告明确说明 Hero Points 仅在首次获得新角色时增加，重复角色与 Potential 升级不提供额外 Hero Points。"}},{"@type":"Question","name":"解锁 World Level 5 和 62 级 Star Map 需要什么条件？","acceptedAnswer":{"@type":"Answer","text":"将 Book of Stars 提升至 Lv.50（上限现为 Lv.59）并通关指定解锁副本即可。支线任务 The Corruption Strikes Back 为可选任务，不是入场前提。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/zh/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>菜单</button>
+      <nav class="nav-links"><a href="/zh/">首页</a><a href="/zh/banners/current/">当前卡池</a><a href="/zh/tier-list/">养成优先级</a><a href="/zh/beginner-guide/">攻略</a><a href="/zh/events-schedule/">活动</a><a href="/zh/news/">公告</a><a href="/tools/world-level-5-frenzy-schedule/" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/zh/">首页</a> / <a href="/zh/systems/">系统总览</a> / World Level 5 排班与星图追踪</p>
+        <h1>World Level 5 腐化狂潮时区排班器与 62 级 Star Map 追踪</h1>
+        <p><strong>不用再自己心算周五到周一的 UTC 时差。</strong>本工具自动将官方公布的每周 9 场 3 小时 <strong>Massive Corruption Frenzy</strong> 窗口换算为你的本地时间并实时倒计时，同时在浏览器本地保存你的 <strong>62 级 Star Map</strong> 与 <strong>Cube Keys</strong> 规划。</p>
+        <p class="small">作者：Bingkun Zhao · 核对日期：<time datetime="2026-12-10">2026 年 12 月 10 日</time> · 依据 <a href="https://7origin.netmarble.com/en/news/2/366" target="_blank" rel="noopener">官方 World Level 5 指南与 FAQ（366 号公告）</a> · 检测时区：<strong data-user-tz>UTC</strong>。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <article class="card calc-box" data-wl5-scheduler>
+          <div class="tool-header">
+            <h2>Massive Corruption Frenzy 每周 9 场本地排班表</h2>
+            <span class="badge" data-wl5-status>正在校准 UTC 时间…</span>
+          </div>
+          <p class="small">官方规则：每周 9 场、每场 3 小时（10–15 人匹配，每日上限 3 次奖励，造成伤害后开箱无需额外消耗货币）。</p>
+          <div class="calc-output" style="margin:0.8rem 0 1rem;" aria-live="polite">
+            <span class="media-label" data-wl5-next-label>下一场大规模腐化狂潮窗口</span>
+            <h3 data-wl5-countdown>周五 10:00 UTC（持续 3 小时）</h3>
+            <p data-wl5-next-detail>启用 JavaScript 即可自动换算为你的本地时区并显示实时倒计时。</p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>场次</th>
+                  <th>官方 UTC 窗口（3 小时）</th>
+                  <th>你的本地时间</th>
+                  <th>当前状态</th>
+                </tr>
+              </thead>
+              <tbody data-wl5-rows>
+                <tr data-utc-day="5" data-utc-hour="10"><td>第 1 场</td><td>周五 10:00 – 13:00 UTC</td><td data-local-slot>周五 18:00 – 21:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="5" data-utc-hour="18"><td>第 2 场</td><td>周五 18:00 – 21:00 UTC</td><td data-local-slot>周六 02:00 – 05:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="6" data-utc-hour="2"><td>第 3 场</td><td>周六 02:00 – 05:00 UTC</td><td data-local-slot>周六 10:00 – 13:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="6" data-utc-hour="10"><td>第 4 场</td><td>周六 10:00 – 13:00 UTC</td><td data-local-slot>周六 18:00 – 21:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="6" data-utc-hour="18"><td>第 5 场</td><td>周六 18:00 – 21:00 UTC</td><td data-local-slot>周日 02:00 – 05:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="0" data-utc-hour="2"><td>第 6 场</td><td>周日 02:00 – 05:00 UTC</td><td data-local-slot>周日 10:00 – 13:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="0" data-utc-hour="10"><td>第 7 场</td><td>周日 10:00 – 13:00 UTC</td><td data-local-slot>周日 18:00 – 21:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="0" data-utc-hour="18"><td>第 8 场</td><td>周日 18:00 – 21:00 UTC</td><td data-local-slot>周一 02:00 – 05:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+                <tr data-utc-day="1" data-utc-hour="2"><td>第 9 场</td><td>周一 02:00 – 05:00 UTC</td><td data-local-slot>周一 10:00 – 13:00（UTC+8）</td><td data-slot-state>待开放</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="card calc-box" data-starmap-tracker>
+          <h2>62 级 Star Map 与个人腐化狂潮 Cube Keys 计算器</h2>
+          <p class="small">进度自动保存在你当前浏览器本地。严格依据 366 号公告结构：Star Map 共 62 级（每级含攻/防/血 3 条路径各 15 颗 Star Seeds）、8 个共享 Star Clusters（每组 5 个 Apastrons 共 40 槽）、个人箱子每次耗 30 把 Cube Keys。</p>
+          <div class="calc-grid">
+            <div class="calc-inputs">
+              <label class="calc-field"><span>已完成 Star Map 阶数（0–62）</span><input type="number" min="0" max="62" value="10" data-sm-tier></label>
+              <label class="calc-field"><span>已用 Lodestars 解锁的 Star Clusters（0–8）</span><input type="number" min="0" max="8" value="2" data-sm-clusters></label>
+              <label class="calc-field"><span>背包当前 Cube Keys 数量</span><input type="number" min="0" max="9999" value="90" data-sm-keys></label>
+              <label class="calc-field"><span>地图当前已刷新个人腐化 Boss 数（0–3）</span><input type="number" min="0" max="3" value="2" data-sm-bosses></label>
+            </div>
+            <div class="calc-output" aria-live="polite">
+              <span class="media-label">World Level 5 账号成长概览</span>
+              <h3 data-sm-headline>当前第 10 / 62 级（完成 16.1%）</h3>
+              <ul class="calc-metrics">
+                <li><span>剩余 Star Map 阶数：</span> <strong data-sm-rem-tiers>52 级</strong></li>
+                <li><span>已解锁 Apastron 槽位：</span> <strong data-sm-apastrons>10 / 40 槽</strong></li>
+                <li><span>当前可开个人箱子数：</span> <strong data-sm-cubes>3 个（余 0 把钥匙）</strong></li>
+                <li><span>距个人 3 Boss 上限空位：</span> <strong data-sm-cap>空余 1 个（约 8 小时离线充能）</strong></li>
+              </ul>
+              <p data-sm-advice>你手头的 Cube Keys 足以开启全部当前个人腐化 Boss 奖励箱（每个 30 把）。建议尽快清掉至少 1 只，避免 8 小时离线充能在 3/3 处停滞。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>个人腐化狂潮 vs 大规模腐化狂潮核心规则对比</h2>
+          <p>刚到 <strong>Book of Stars Lv.50</strong> 的玩家最容易把两种腐化狂潮混为一谈，记住以下五项差异可避免浪费 Cube Keys 或漏领周末奖励：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>规则维度</th>
+                  <th>个人腐化狂潮（Personal）</th>
+                  <th>大规模腐化狂潮（Massive）</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>开放机制</strong></td>
+                  <td>World Level 5 常驻；进度条离线每 <strong>8 小时</strong>自动充能</td>
+                  <td><strong>每周 9 场 3 小时窗口</strong>（周五 10:00 UTC 至周一 05:00 UTC）</td>
+                </tr>
+                <tr>
+                  <td><strong>Boss 与奖励上限</strong></td>
+                  <td>最多存 <strong>3 只不同类型腐化野外 Boss</strong>；无单独每日领奖上限</td>
+                  <td><strong>每日最多领 3 次</strong>（可在同一场 3 小时内打满 3 次）</td>
+                </tr>
+                <tr>
+                  <td><strong>开箱消耗</strong></td>
+                  <td>每个个人 Reward Cube 消耗 <strong>30 把 Cube Keys</strong></td>
+                  <td>造成伤害后<strong>无需额外货币</strong>即可开启奖励箱</td>
+                </tr>
+                <tr>
+                  <td><strong>组队与匹配</strong></td>
+                  <td>去他人世界协战领奖需自己地图也处于腐化狂潮状态</td>
+                  <td><strong>10–15 人匹配</strong>（可单排或最多 5 人组队，复活无标注上限）</td>
+                </tr>
+                <tr>
+                  <td><strong>对大世界的影响</strong></td>
+                  <td>未击败或未强制净化前，受影响区域无法采集、采矿与推进任务</td>
+                  <td>独立匹配战斗，不阻塞大世界正常探索</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>World Level 5 高效实操要点</h3>
+          <ul class="list-clean">
+            <li><strong>先净化 Abyss Flowers 再打个人 Boss：</strong>个人腐化野外 Boss 周围会刷新 3 个腐化据点，净化其 Abyss Flowers 每处可削去 Boss 一层强化效果，单刷轻松很多。</li>
+            <li><strong>想要奖励就别点 Force Purify：</strong>强制净化会立刻解除区域采集封锁，但不会给任何掉落奖励。</li>
+            <li><strong>周末每天挑最顺手的一场打满 3 次：</strong>对东八区（北京时间）玩家，周五 18:00、周六 10:00 / 18:00、周日 10:00 / 18:00、周一 10:00 都是非常舒适的黄金时段，不必熬夜打凌晨 2 点场。</li>
+            <li><strong>Star Map 节点升级别漏 Hero Points：</strong>每级点满攻/防/血各 15 颗 Star Seeds 后，需用 Hero Points 解锁下一级；Hero Points 仅靠首次获取新角色增加，不靠重复抽卡。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>常见问题（FAQ）</h2>
+          <details><summary>每周 9 场 Massive Corruption Frenzy 的官方 UTC 开放时间是什么？</summary><p>根据 Netmarble 官方 366 号公告，开放时间为每周五 10:00、18:00；周六 02:00、10:00、18:00；周日 02:00、10:00、18:00；周一 02:00（均为 UTC），每场持续 3 小时。</p></details>
+          <details><summary>Massive Corruption Frenzy 每天最多能领几次奖励？</summary><p>每天最多可领 3 次奖励，且可以在同一场 3 小时窗口内全部打完，造成伤害后开启箱子无需消耗额外货币。</p></details>
+          <details><summary>个人腐化狂潮开一个 Reward Cube 需要多少把 Cube Keys？</summary><p>每个个人 Reward Cube 消耗 30 把 Cube Keys。个人进度条离线每 8 小时也会自动充能，最多同时存 3 只不同类型的腐化野外 Boss，无单独每日领奖上限。</p></details>
+          <details><summary>抽到重复角色能增加 Star Map 的 Hero Points 吗？</summary><p>不能。官方 366 号公告明确说明 Hero Points 仅在首次获得新角色时增加，重复角色与 Potential 升级不提供额外 Hero Points。</p></details>
+          <details><summary>解锁 World Level 5 和 62 级 Star Map 需要什么条件？</summary><p>将 Book of Stars 提升至 Lv.50（上限现为 Lv.59）并通关指定解锁副本即可。支线任务 The Corruption Strikes Back 为可选任务，不是入场前提。</p></details>
+          <p class="small">更多工具与指南：<a href="/zh/tools/raid-weekly-key-planner/">Raid 周奖励与钥匙规划器</a> · <a href="/zh/tools/equipment-bonus-lock-calculator/">装备词条锁定计算器</a> · <a href="/zh/news/2026/11/world-level-5-content-guide/">WL5 官方 FAQ 摘要</a> · <a href="/zh/guides/14-day-roadmap-to-world-level-5/">14 天路线图</a>。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/zh/about/">关于</a> · <a href="/zh/editorial-policy/">编辑政策</a> · <a href="/zh/contact/">联系</a> · <a href="/zh/privacy/">隐私</a> · <a href="/zh/terms/">条款</a> · <button type="button" class="privacy-link-button" data-privacy-settings>隐私选择</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>独立粉丝攻略站，与 Netmarble Corp. 无隶属、赞助或授权关系，游戏名称与商标归各自权利人所有。</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261210"></script>
+</body>
+</html>

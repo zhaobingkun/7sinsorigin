@@ -1,5 +1,14 @@
 # Project Experience
 
+## December 10, 2026 — AdSense structural slimming & interactive player toolbox upgrade
+
+- Diagnosed persistent AdSense "low-value content" rejections beyond surface checks: 73.2% of 500 reachable pages were `noindex` (including 82 withdrawn 50-word draft shells returning HTTP 200), `/news/` displayed a 125-card wall reusing two worldview images 176x/147x, and 19 indexed news pairs remained under 400 words.
+- Migrated all 41 remaining `withdrawn` draft pairs plus the 347-word `what-to-buy-in-shop` single-notice page into `merged` (`withdrawn` now 0), updating `vercel.json` to 120 permanent HTTP 308 EN/ZH redirects to parent hubs (`/beginner-guide/`, `/systems/`, `/characters/`, `/bugs-errors/`, `/currency-guide/`, `/events-schedule/`, `/tier-list/`, `/steam-controller-not-working/`).
+- Rebuilt EN/ZH `/news/` pages (preserving existing TDH) to remove all duplicate thumbnail walls and group 105+ ended maintenance/hotfix/event records inside an expandable text archive. Added 25 thin/ended news pairs (<465 words) to `news_archives` (`noindex,follow` + version-agnostic archive banner).
+- Aligned both homepages to live Version 2.5 (removing stale Dec 9 Mighty Hawk/Fishing copy without changing homepage TDH) and added an archive banner to the ended Version 2.4 `melascula-vs-gowther-banner-guide` pair (TDH untouched).
+- Launched 3 new bilingual progressive-enhancement interactive tools (6 pages) in `assets/js/site.js` (`?v=20261210`): `/tools/world-level-5-frenzy-schedule/` (live local timezone scheduler for all 9 official Friday–Monday UTC windows + 62-tier Star Map & Cube Key tracker), `/tools/raid-weekly-key-planner/` (shared 2-claim Weekly Reward & Mystic/Chaos Key planner), and `/tools/equipment-bonus-lock-calculator/` (uniform-pool combinatorial reroll odds simulator for Article 344 zero-extra-cost locks).
+- Validated scale: 506 tracked HTML pages, **88 unique indexable sitemap URLs** (72.7% non-news core/guides/tools; shortest indexed EN news is 481 words, median 602 words; 0 TDH changes on existing indexable pages), 0 policy drift, 0 validation errors, `node --check assets/js/site.js` clean, and all `BannerStatusTests` passing. Rule going forward: do not add standalone <450-word maintenance/patch/single-product pages to `sitemap.xml`; update existing hubs instead. Wait 2–3 weeks for Google to digest the 308 redirects and pruned sitemap before requesting another AdSense review.
+
 ## December 10, 2026 — Version 2.5 post-maintenance status refresh
 
 - Official indexed Netmarble sources show the Version 2.5 details were materially updated December 9 at 05:33 UTC and article 383 server-merger details were updated at 09:51 UTC.

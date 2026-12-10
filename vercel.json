@@ -92,6 +92,216 @@
       "permanent": true
     },
     {
+      "source": "/all-achievements/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-guide/cooking/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-guide/fishing/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-guide/leveling-fast/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-guide/material-farming/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-guide/story-progression/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-guide/weapon-upgrade/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/beginner-mistakes/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/cross-save-and-cross-progression/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/f2p-beginner-guide/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/guest-account-vs-linked-account/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-stronger/",
+      "destination": "/tier-list/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-link-accounts/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/install-failed/",
+      "destination": "/bugs-errors/",
+      "permanent": true
+    },
+    {
+      "source": "/is-there-controller-support/",
+      "destination": "/steam-controller-not-working/",
+      "permanent": true
+    },
+    {
+      "source": "/launch-day-checklist/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/login-failed/",
+      "destination": "/bugs-errors/",
+      "permanent": true
+    },
+    {
+      "source": "/reroll-or-not/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/server-reset-times/",
+      "destination": "/events-schedule/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/co-op-and-party-play/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/combat/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/controller-support/",
+      "destination": "/steam-controller-not-working/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/day-night-and-weather/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/elements/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/mounts-and-fast-travel/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/open-world-exploration/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/systems/progression-and-upgrades/",
+      "destination": "/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/unlink-account/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/update-failed/",
+      "destination": "/bugs-errors/",
+      "permanent": true
+    },
+    {
+      "source": "/top-10-beginner-mistakes-after-launch/",
+      "destination": "/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/what-to-buy-in-shop/",
+      "destination": "/currency-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/clotho/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/daisy/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/diane/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/elaine/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/elizabeth/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/escanor/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/king/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/meliodas/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/merlin/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/tioreh/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/characters/tristan/",
+      "destination": "/characters/",
+      "permanent": true
+    },
+    {
       "source": "/zh/best-banner-to-pull/",
       "destination": "/zh/current-banner-worth-it/",
       "permanent": true
@@ -179,6 +389,216 @@
     {
       "source": "/zh/upcoming-characters/",
       "destination": "/zh/banners/upcoming/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/all-achievements/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-guide/cooking/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-guide/fishing/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-guide/leveling-fast/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-guide/material-farming/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-guide/story-progression/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-guide/weapon-upgrade/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/beginner-mistakes/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/cross-save-and-cross-progression/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/f2p-beginner-guide/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/guest-account-vs-linked-account/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/how-to-get-stronger/",
+      "destination": "/zh/tier-list/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/how-to-link-accounts/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/install-failed/",
+      "destination": "/zh/bugs-errors/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/is-there-controller-support/",
+      "destination": "/zh/steam-controller-not-working/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/launch-day-checklist/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/login-failed/",
+      "destination": "/zh/bugs-errors/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/reroll-or-not/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/server-reset-times/",
+      "destination": "/zh/events-schedule/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/co-op-and-party-play/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/combat/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/controller-support/",
+      "destination": "/zh/steam-controller-not-working/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/day-night-and-weather/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/elements/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/mounts-and-fast-travel/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/open-world-exploration/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/systems/progression-and-upgrades/",
+      "destination": "/zh/systems/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/unlink-account/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/update-failed/",
+      "destination": "/zh/bugs-errors/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/top-10-beginner-mistakes-after-launch/",
+      "destination": "/zh/beginner-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/what-to-buy-in-shop/",
+      "destination": "/zh/currency-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/clotho/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/daisy/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/diane/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/elaine/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/elizabeth/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/escanor/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/king/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/meliodas/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/merlin/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/tioreh/",
+      "destination": "/zh/characters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/characters/tristan/",
+      "destination": "/zh/characters/",
       "permanent": true
     }
   ],

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>七大罪 Origin Raid 周奖励与钥匙规划器（Mystic &amp; Chaos Key）</title>
+  <meta name="description" content="规划《七大罪：Origin》每周 Raid 挑战：追踪跨钥匙共享的每周 2 次 Weekly Reward 上限（合计最高 1,000 星碎）、Mystic Key 上限 3 与 Chaos Key 最优消耗顺序。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/zh/tools/raid-weekly-key-planner/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tools/raid-weekly-key-planner/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tools/raid-weekly-key-planner/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tools/raid-weekly-key-planner/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="七大罪 Origin Raid 周奖励与钥匙规划器">
+  <meta property="og:description" content="交互式规划 Mystic Key（上限 3）、Chaos Key 与每周共享 2 次 Raid 周奖励的最佳消耗顺序。">
+  <meta property="og:url" content="https://7sinsorigin.com/zh/tools/raid-weekly-key-planner/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="七大罪 Origin Raid 周奖励与钥匙规划器">
+  <meta name="twitter:description" content="避免浪费每周 2 次共享 Raid 周奖励与 Mystic Key 补充上限。">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/dragons-grave-home.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261210">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"七大罪 Origin Raid 周奖励与钥匙规划器","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://7sinsorigin.com/zh/tools/raid-weekly-key-planner/","description":"按官方每周共享 2 次周奖励上限与 Mystic Key 上限 3 规则规划 Raid 钥匙消耗。","inLanguage":"zh-CN","author":{"@type":"Person","name":"Bingkun Zhao"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mystic Key 和 Chaos Key 各自有独立的每周奖励次数吗？","acceptedAnswer":{"@type":"Answer","text":"没有。官方 332 号公告确认，Weekly Reward 每周上限为 2 次，由 Mystic Key 和 Chaos Key 共享，两次合计最高可得 1,000 Star Fragments。"}},{"@type":"Question","name":"标准 Mystic Key 的补充上限现在是多少？","acceptedAnswer":{"@type":"Answer","text":"2.4 版本将标准 Mystic Key 补充上限从 2 提升到了 3。多余钥匙可用于打额外的 Boss Clear 掉落，但不会增加每周 2 次的周奖励上限。"}},{"@type":"Question","name":"如何解锁 Cordin Underground Waterway Raid？","acceptedAnswer":{"@type":"Answer","text":"完成主线 Act 17 Episode 75 即可解锁 Hell、Abyss、Transcendence 三个难度，掉落 Doomshadow 与 Explosive Wings 装备套装。"}},{"@type":"Question","name":"Abyss 首领通关额外送 500 星碎的活动现在还生效吗？","acceptedAnswer":{"@type":"Answer","text":"已结束。该临时奖励仅持续到 2.3 版本，2.5 版本每周预算请勿再计入。"}},{"@type":"Question","name":"版本维护重置钥匙时，Raid 兑换商店的限购也会跟着重置吗？","acceptedAnswer":{"@type":"Answer","text":"不会。官方公告说明即便大版本维护重置了钥匙或周奖励次数，Raid 商店限购仍按自身独立周期刷新。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/zh/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>菜单</button>
+      <nav class="nav-links"><a href="/zh/">首页</a><a href="/zh/banners/current/">当前卡池</a><a href="/zh/tier-list/">养成优先级</a><a href="/zh/beginner-guide/">攻略</a><a href="/zh/events-schedule/">活动</a><a href="/zh/news/">公告</a><a href="/tools/raid-weekly-key-planner/" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/zh/">首页</a> / <a href="/zh/systems/">系统总览</a> / Raid 钥匙规划器</p>
+        <h1>七大罪 Origin Raid 周奖励与钥匙规划器</h1>
+        <p><strong>消耗 Mystic Key 或 Chaos Key 前，先把本周共享的 2 次周奖励留给最高收益难度。</strong>输入你当前的钥匙数和本周已领次数，工具会自动给出防溢出与最优开箱顺序建议。</p>
+        <p class="small">作者：Bingkun Zhao · 核对日期：<time datetime="2026-12-10">2026 年 12 月 10 日</time> · 依据官方 Raid 货币与 2.4/2.5 公告（<a href="https://7origin.netmarble.com/en/news/2/332" target="_blank" rel="noopener">332 号</a>、<a href="https://7origin.netmarble.com/en/news/8/372" target="_blank" rel="noopener">372 号</a>）。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <article class="card calc-box" data-raid-planner>
+          <h2>交互式 Raid 每周奖励与钥匙规划器</h2>
+          <p class="small">严格按官方每周共享 2 次 Weekly Reward（合计最高 1,000 Star Fragments）及 Mystic Key 标准补充上限 3 推导。</p>
+          <div class="calc-grid">
+            <div class="calc-inputs">
+              <label class="calc-field"><span>本周已领取 Weekly Reward 次数（0–2）</span><select data-rp-claimed><option value="0">已领 0 / 2 次</option><option value="1">已领 1 / 2 次</option><option value="2">已领 2 / 2 次（本周周奖励已满）</option></select></label>
+              <label class="calc-field"><span>当前持有 Mystic Keys（标准上限 3）</span><input type="number" min="0" max="99" value="3" data-rp-mystic></label>
+              <label class="calc-field"><span>当前持有 Chaos Keys（Nightmare / Hell / Abyss+）</span><input type="number" min="0" max="99" value="2" data-rp-chaos></label>
+              <label class="calc-field"><span>本周队伍能否稳定通关 Nightmare / Hell 及以上？</span><select data-rp-tier><option value="high">可以 — 已解锁 Nightmare / Hell / Cordin</option><option value="std">暂未解锁 — 仅打常规 Mystic 难度</option></select></label>
+            </div>
+            <div class="calc-output" aria-live="polite">
+              <span class="media-label">本周 Raid 执行方案</span>
+              <h3 data-rp-headline>本周还剩 2 次周奖励可领</h3>
+              <ul class="calc-metrics">
+                <li><span>剩余 Weekly Reward 次数：</span> <strong data-rp-rem-weekly>2 / 2 次（合计最高 1,000 星碎）</strong></li>
+                <li><span>当前可用总入场次数：</span> <strong data-rp-total-keys>5 把（3 Mystic + 2 Chaos）</strong></li>
+                <li><span>Mystic Key 补充状态：</span> <strong data-rp-mystic-status>已达上限（3/3），建议尽快用 1 把</strong></li>
+                <li><span>领满周奖励后剩余刷装备次数：</span> <strong data-rp-extra>3 把钥匙</strong></li>
+              </ul>
+              <p data-rp-advice>优先用 Chaos Key 打你本周能稳通的最高难度，把 2 次共享周奖励吃满，再消耗 Mystic Key 刷常规掉落并避免 3 把上限溢出。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>Weekly Reward 与 Boss Clear 奖励的核心区别</h2>
+          <p>打 Raid 最容易踩的坑，是以为手上有 5 把钥匙就能拿 5 次周奖励星碎。官方 332 号公告将 Raid 收益严格拆成三层：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>奖励类型</th>
+                  <th>每周上限</th>
+                  <th>消耗钥匙类型</th>
+                  <th>规划原则</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Weekly Reward（周奖励）</strong></td>
+                  <td><strong>每周 2 次</strong>（合计最高 1,000 Star Fragments）</td>
+                  <td>Mystic Key 与 Chaos Key <strong>共享这 2 次</strong></td>
+                  <td>务必留给队伍本周能稳通的最高难度</td>
+                </tr>
+                <tr>
+                  <td><strong>Boss Clear Reward（通关掉落）</strong></td>
+                  <td>仅受可用钥匙数限制</td>
+                  <td>Mystic Key（常规）或 Chaos Key（Nightmare/Hell+）</td>
+                  <td>拿满 2 次周奖励后，用余下钥匙专注刷 Cordin Doomshadow / Explosive Wings 装备</td>
+                </tr>
+                <tr>
+                  <td><strong>Raid 兑换商店</strong></td>
+                  <td>各自独立的周/期限购</td>
+                  <td>通关获取的 Raid 代币</td>
+                  <td>不随版本维护自动重置限购，换前核对商店倒计时</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>2.5 版本四条高效打本习惯</h3>
+          <ol class="list-clean">
+            <li><strong>开箱前先确认 0/2 计数：</strong>处于 0/2 状态时帮朋友打低难本，别顺手把宝贵的共享周奖励名额用在低阶难度上。</li>
+            <li><strong>留意 Mystic Key 新上限 3：</strong>2.4 已将标准补充上限升至 3，2/2 领满后把 Mystic Key 消耗到 2 把以下，避免自然补充浪费。</li>
+            <li><strong>尽早推过 Act 17 Episode 75：</strong>解锁 Cordin Underground Waterway（Hell/Abyss/Transcendence），2.5 补丁也进一步修复了 Cordin 与 Ferzen Mines 细节并在结算界面清晰展示 Raid Pledge 状态。</li>
+            <li><strong>别再把过期的 500 星碎算进预算：</strong>Abyss 通关额外 500 星碎属于 2.3 限时福利，现已结束。</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>常见问题（FAQ）</h2>
+          <details><summary>Mystic Key 和 Chaos Key 各自有独立的每周奖励次数吗？</summary><p>没有。官方 332 号公告确认，Weekly Reward 每周上限为 2 次，由 Mystic Key 和 Chaos Key 共享，两次合计最高可得 1,000 Star Fragments。</p></details>
+          <details><summary>标准 Mystic Key 的补充上限现在是多少？</summary><p>2.4 版本将标准 Mystic Key 补充上限从 2 提升到了 3。多余钥匙可用于打额外的 Boss Clear 掉落，但不会增加每周 2 次的周奖励上限。</p></details>
+          <details><summary>如何解锁 Cordin Underground Waterway Raid？</summary><p>完成主线 Act 17 Episode 75 即可解锁 Hell、Abyss、Transcendence 三个难度，掉落 Doomshadow 与 Explosive Wings 装备套装。</p></details>
+          <details><summary>Abyss 首领通关额外送 500 星碎的活动现在还生效吗？</summary><p>已结束。该临时奖励仅持续到 2.3 版本，2.5 版本每周预算请勿再计入。</p></details>
+          <details><summary>版本维护重置钥匙时，Raid 兑换商店的限购也会跟着重置吗？</summary><p>不会。官方公告说明即便大版本维护重置了钥匙或周奖励次数，Raid 商店限购仍按自身独立周期刷新。</p></details>
+          <p class="small">延伸工具与指南：<a href="/zh/systems/raid-rewards-and-weekly-prep/">Raid 完整准备指南</a> · <a href="/zh/tools/world-level-5-frenzy-schedule/">WL5 腐化狂潮排班器</a> · <a href="/zh/tools/equipment-bonus-lock-calculator/">词条锁定计算器</a> · <a href="/zh/currency-guide/">货币账本</a>。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/zh/about/">关于</a> · <a href="/zh/editorial-policy/">编辑政策</a> · <a href="/zh/contact/">联系</a> · <a href="/zh/privacy/">隐私</a> · <a href="/zh/terms/">条款</a> · <button type="button" class="privacy-link-button" data-privacy-settings>隐私选择</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>独立粉丝攻略站，与 Netmarble Corp. 无隶属、赞助或授权关系，游戏名称与商标归各自权利人所有。</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261210"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>7DS Origin Equipment Bonus Lock Odds Calculator (Enchantment &amp; Engraved)</title>
+  <meta name="description" content="Calculate how locking 1 or 2 bonuses improves Enchantment and Engraved Equipment reroll odds in Seven Deadly Sins Origin, with official Bonus Lock rules (no extra lock cost).">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tools/equipment-bonus-lock-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="7DS Origin Equipment Bonus Lock Odds Calculator">
+  <meta property="og:description" content="Compare 0, 1, and 2 locked bonuses for Enchantment and Engraved Equipment rerolls with combinatorial math and official no-extra-cost rules.">
+  <meta property="og:url" content="https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/desert-ruins-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="7DS Origin Equipment Bonus Lock Odds Calculator">
+  <meta name="twitter:description" content="Exact combinatorial reroll odds for locking Enchantment and Engraved Equipment lines.">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/desert-ruins-home.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261210">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"7DS Origin Equipment Bonus Lock Odds Calculator","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/","description":"Combinatorial odds calculator showing how Enchantment and Engraved Equipment Bonus Locks reduce reroll waste in Seven Deadly Sins: Origin.","inLanguage":"en","author":{"@type":"Person","name":"Bingkun Zhao"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many bonuses can I lock on Engraved Equipment vs. Enchantment?","acceptedAnswer":{"@type":"Answer","text":"Official Netmarble notice 344 confirms that Engraved Equipment allows locking up to 2 bonuses, while Enchantment allows locking any number of bonuses as long as at least 1 bonus remains unlocked."}},{"@type":"Question","name":"Does locking a bonus increase reroll cost or consume extra lock materials?","acceptedAnswer":{"@type":"Answer","text":"No. Official notice 344 states explicitly that Bonus Locks require no additional lock resource and leave the reroll cost unchanged."}},{"@type":"Question","name":"Does this calculator know Netmarble's internal stat weights?","acceptedAnswer":{"@type":"Answer","text":"No. Official notices do not publish per-stat probability weights. The calculator uses a transparent uniform-pool combinatorial model so you can compare the relative math of locking 0, 1, or 2 desired lines."}},{"@type":"Question","name":"When should I lock a stat line instead of doing a full unlocked reroll?","acceptedAnswer":{"@type":"Answer","text":"Because locking adds zero extra cost, lock any desired line you already intend to keep on your final build—especially once you have at least 1 strong target stat—while keeping all lines unlocked only when none of the current lines fit your hero."}},{"@type":"Question","name":"Which equipment sets benefit most from Bonus Locks in Version 2.4–2.5?","acceptedAnswer":{"@type":"Answer","text":"Any endgame Engraved or Enchanted piece you plan to keep long-term, including Doomshadow and Explosive Wings drops from Cordin Underground Waterway Raid."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>Menu</button>
+      <nav class="nav-links"><a href="/">Home</a><a href="/banners/current/">Banners</a><a href="/tier-list/">Investment priorities</a><a href="/beginner-guide/">Guides</a><a href="/events-schedule/">Events</a><a href="/news/">News</a><a href="/zh/tools/equipment-bonus-lock-calculator/" lang="zh">中文</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/">Home</a> / <a href="/systems/">Systems</a> / Equipment Bonus Lock Calculator</p>
+        <h1>7DS Origin Equipment Bonus Lock Odds Calculator</h1>
+        <p><strong>Locking desired Enchantment and Engraved Equipment bonuses costs zero extra resources—and dramatically cuts wasted rerolls.</strong> Model your slot count, locked keepers, and target stat pool below to see the exact combinatorial math behind locking 1 or 2 lines.</p>
+        <p class="small">By Bingkun Zhao · Verified <time datetime="2026-12-10">December 10, 2026</time> against <a href="https://7origin.netmarble.com/en/news/2/344" target="_blank" rel="noopener">Official Bonus Lock Notice (Article 344)</a>.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <article class="card calc-box" data-lock-calc>
+          <h2>Interactive Bonus Lock Reroll Odds Simulator</h2>
+          <p class="small">Official rule (Article 344): Engraved Equipment can lock up to 2 bonuses; Enchantment can lock any number while leaving at least 1 unlocked; no extra lock fee. Odds below assume an equal-weight distinct pool (check in-game stat list for exact pool size and any non-uniform weights).</p>
+          <div class="calc-grid">
+            <div class="calc-inputs">
+              <label class="calc-field"><span>Equipment reroll type</span><select data-lc-mode><option value="engraved">Engraved Equipment (max 2 locked)</option><option value="enchantment">Enchantment (at least 1 unlocked)</option></select></label>
+              <label class="calc-field"><span>Total bonus slots on the piece (2–5)</span><input type="number" min="2" max="5" value="3" data-lc-slots></label>
+              <label class="calc-field"><span>Desired lines currently locked</span><input type="number" min="0" max="4" value="1" data-lc-locked></label>
+              <label class="calc-field"><span>Estimated total possible stats in pool (4–30)</span><input type="number" min="4" max="30" value="12" data-lc-pool></label>
+              <label class="calc-field"><span>Remaining acceptable target stats in pool (1–15)</span><input type="number" min="1" max="15" value="3" data-lc-targets></label>
+            </div>
+            <div class="calc-output" aria-live="polite">
+              <span class="media-label">Uniform-pool combinatorial model</span>
+              <h3 data-lc-hit>47.3% chance per reroll</h3>
+              <ul class="calc-metrics">
+                <li><span>Open slots rerolled each attempt:</span> <strong data-lc-open>2 open slots</strong></li>
+                <li><span>Expected rerolls for +1 desired stat:</span> <strong data-lc-expected>~2.1 rerolls</strong></li>
+                <li><span>Chance to finish ALL remaining open slots desired:</span> <strong data-lc-perfect>5.5% (~18.3 rerolls)</strong></li>
+                <li><span>vs. starting unlocked (all slots desirable):</span> <strong data-lc-compare>~12.1x fewer rerolls than rolling all 3 from scratch</strong></li>
+              </ul>
+              <p data-lc-advice>Because locking adds zero extra cost in Seven Deadly Sins: Origin, keeping your 1 locked keeper protects progress while you fish for the next target stat across 2 open slots.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>Official Bonus Lock rules &amp; why zero extra cost changes strategy</h2>
+          <p>In many RPGs, locking a substat line doubles or triples reroll currency costs, creating a painful trade-off. Netmarble’s official <a href="https://7origin.netmarble.com/en/news/2/344" target="_blank" rel="noopener">Article 344</a> established a much more player-friendly system for Seven Deadly Sins: Origin:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th>Maximum locked bonuses</th>
+                  <th>Extra lock resource</th>
+                  <th>Reroll cost change</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Engraved Equipment</strong></td>
+                  <td>Up to <strong>2 bonuses</strong> locked</td>
+                  <td><strong>None</strong></td>
+                  <td>Unchanged</td>
+                </tr>
+                <tr>
+                  <td><strong>Enchantment</strong></td>
+                  <td>Any number locked (must leave <strong>at least 1 unlocked</strong>)</td>
+                  <td><strong>None</strong></td>
+                  <td>Unchanged</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Sample uniform-pool reroll comparison (3-slot piece, 12-stat pool, 4 desirable stats)</h3>
+          <p>Notice how locking even one keeper transforms the expected number of rerolls to complete a 3-of-3 usable piece under a uniform distinct-stat pool:</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Current state</th>
+                  <th>Locked keepers</th>
+                  <th>Open slots rolled</th>
+                  <th>Hit at least 1 more target stat</th>
+                  <th>Hit ALL remaining slots as targets</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Starting fresh (0 keepers)</td>
+                  <td>0</td>
+                  <td>3 slots</td>
+                  <td>74.5% (~1.3 rerolls)</td>
+                  <td>1.8% (~55.0 rerolls)</td>
+                </tr>
+                <tr>
+                  <td>Locking 1 keeper (3 targets left in 11)</td>
+                  <td>1</td>
+                  <td>2 slots</td>
+                  <td>49.1% (~2.0 rerolls)</td>
+                  <td>5.5% (~18.3 rerolls)</td>
+                </tr>
+                <tr>
+                  <td>Locking 2 keepers (2 targets left in 10)</td>
+                  <td>2</td>
+                  <td>1 slot</td>
+                  <td>20.0% (~5.0 rerolls)</td>
+                  <td>20.0% (~5.0 rerolls)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Step-by-step locking (0 → 1 → 2 → 3 keepers) takes roughly <code>1.3 + 2.0 + 5.0 = 8.3</code> expected rerolls in this model versus <code>55.0</code> expected rerolls trying to land all three lines at once unlocked—more than a <strong>6.6× reduction in expected reroll materials</strong>. Always check the live in-game Enchantment/Engraved stat list to confirm whether duplicate lines or weighted tiers apply to your specific gear piece.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>Frequently asked questions</h2>
+          <details><summary>How many bonuses can I lock on Engraved Equipment vs. Enchantment?</summary><p>Official Netmarble notice 344 confirms that Engraved Equipment allows locking up to 2 bonuses, while Enchantment allows locking any number of bonuses as long as at least 1 bonus remains unlocked.</p></details>
+          <details><summary>Does locking a bonus increase reroll cost or consume extra lock materials?</summary><p>No. Official notice 344 states explicitly that Bonus Locks require no additional lock resource and leave the reroll cost unchanged.</p></details>
+          <details><summary>Does this calculator know Netmarble's internal stat weights?</summary><p>No. Official notices do not publish per-stat probability weights. The calculator uses a transparent uniform-pool combinatorial model so you can compare the relative math of locking 0, 1, or 2 desired lines.</p></details>
+          <details><summary>When should I lock a stat line instead of doing a full unlocked reroll?</summary><p>Because locking adds zero extra cost, lock any desired line you already intend to keep on your final build—especially once you have at least 1 strong target stat—while keeping all lines unlocked only when none of the current lines fit your hero.</p></details>
+          <details><summary>Which equipment sets benefit most from Bonus Locks in Version 2.4–2.5?</summary><p>Any endgame Engraved or Enchanted piece you plan to keep long-term, including Doomshadow and Explosive Wings drops from Cordin Underground Waterway Raid.</p></details>
+          <p class="small">Explore more tools: <a href="/tools/raid-weekly-key-planner/">Raid Weekly Key Planner</a> · <a href="/tools/world-level-5-frenzy-schedule/">WL5 Frenzy Scheduler</a> · <a href="/current-banner-worth-it/#budget-calculator">Pull Budget Calculator</a> · <a href="/systems/">Systems Hub</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <button type="button" class="privacy-link-button" data-privacy-settings>Privacy choices</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>Independent fan guide not affiliated with, endorsed by, or authorized by Netmarble Corp. All game titles and trademarks belong to their respective owners.</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261210"></script>
+</body>
+</html>

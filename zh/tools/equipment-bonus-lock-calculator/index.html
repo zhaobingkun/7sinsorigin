@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3f2b">
+  <title>七大罪 Origin 装备词条锁定（Bonus Lock）重洗概率计算器</title>
+  <meta name="description" content="直观计算《七大罪：Origin》附魔与铭刻装备锁定 1 条或 2 条词条后的重洗概率提升与期望次数节省，结合官方 344 号零额外锁定成本规则。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://7sinsorigin.com/zh/tools/equipment-bonus-lock-calculator/">
+  <link rel="alternate" hreflang="en" href="https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/">
+  <link rel="alternate" hreflang="zh" href="https://7sinsorigin.com/zh/tools/equipment-bonus-lock-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://7sinsorigin.com/tools/equipment-bonus-lock-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="7sinsorigin.com">
+  <meta property="og:title" content="七大罪 Origin 装备词条锁定重洗概率计算器">
+  <meta property="og:description" content="对比锁 0 / 1 / 2 条词条的组合数学概率提升与期望洗练次数，附官方零额外消耗规则说明。">
+  <meta property="og:url" content="https://7sinsorigin.com/zh/tools/equipment-bonus-lock-calculator/">
+  <meta property="og:image" content="https://7sinsorigin.com/assets/img/worldview/desert-ruins-home.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="七大罪 Origin 装备词条锁定概率计算器">
+  <meta name="twitter:description" content="附魔与铭刻装备分步锁词条的精确组合数学对比工具。">
+  <meta name="twitter:image" content="https://7sinsorigin.com/assets/img/worldview/desert-ruins-home.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css?v=20261210">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/brand/favicon-32.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"七大罪 Origin 装备词条锁定重洗概率计算器","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://7sinsorigin.com/zh/tools/equipment-bonus-lock-calculator/","description":"利用组合数学对比附魔与铭刻装备锁定词条后单次重洗命中率与期望次数。","inLanguage":"zh-CN","author":{"@type":"Person","name":"Bingkun Zhao"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"铭刻装备和附魔分别最多能锁定几条词条？","acceptedAnswer":{"@type":"Answer","text":"官方 344 号公告确认：铭刻装备最多可锁定 2 条词条；附魔可锁定任意条数，只要至少保留 1 条词条未锁定即可。"}},{"@type":"Question","name":"勾选词条锁定会增加洗练费用或消耗额外锁定道具吗？","acceptedAnswer":{"@type":"Answer","text":"不会。官方 344 号公告明确说明词条锁定无需额外锁定资源，且单次重洗成本保持不变。"}},{"@type":"Question","name":"这个计算器使用了游戏内部隐藏词条权重吗？","acceptedAnswer":{"@type":"Answer","text":"没有。官方未公布单条词条权重，本工具采用透明的等权重组合数学模型，用于直观比较锁 0、1、2 条词条的相对效率提升。"}},{"@type":"Question","name":"什么时候应该立刻锁词条，什么时候应该全不锁重洗？","acceptedAnswer":{"@type":"Answer","text":"由于锁定不增加任何成本，只要洗出至少 1 条确定想保留的目标词条就应立即锁定；仅当当前所有词条都不适合角色时才全不锁重洗。"}},{"@type":"Question","name":"2.4–2.5 版本哪些装备最适合利用词条锁定精洗？","acceptedAnswer":{"@type":"Answer","text":"任何你打算长期穿戴的后期铭刻/附魔底子，特别是 Cordin Underground Waterway Raid 掉落的 Doomshadow 与 Explosive Wings 套装。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/zh/"><img class="brand-logo" src="/assets/img/brand/logo-nav.jpg" alt="7sinsorigin.com logo"><span>7sinsorigin.com</span></a>
+      <button class="menu-btn" type="button" data-menu-btn>菜单</button>
+      <nav class="nav-links"><a href="/zh/">首页</a><a href="/zh/banners/current/">当前卡池</a><a href="/zh/tier-list/">养成优先级</a><a href="/zh/beginner-guide/">攻略</a><a href="/zh/events-schedule/">活动</a><a href="/zh/news/">公告</a><a href="/tools/equipment-bonus-lock-calculator/" lang="en">English</a></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="breadcrumb"><a href="/zh/">首页</a> / <a href="/zh/systems/">系统总览</a> / 词条锁定概率计算器</p>
+        <h1>七大罪 Origin 装备词条锁定重洗概率计算器</h1>
+        <p><strong>附魔与铭刻装备锁定心仪词条不消耗额外材料，却能成倍减少洗练浪费。</strong>在下方输入槽位数、已锁条数与目标词条池大小，实时查看组合数学下的命中概率与期望洗练次数。</p>
+        <p class="small">作者：Bingkun Zhao · 核对日期：<time datetime="2026-12-10">2026 年 12 月 10 日</time> · 依据 <a href="https://7origin.netmarble.com/en/news/2/344" target="_blank" rel="noopener">官方词条锁定公告（344 号）</a>。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <article class="card calc-box" data-lock-calc>
+          <h2>交互式词条锁定重洗概率模拟器</h2>
+          <p class="small">官方规则（344 号公告）：铭刻装备最多锁 2 条；附魔可锁任意条（至少留 1 条未锁）；锁定零额外费用。下方概率基于等权重不重复词条池模型（具体词条清单与权重请以游戏内为准）。</p>
+          <div class="calc-grid">
+            <div class="calc-inputs">
+              <label class="calc-field"><span>装备重洗类型</span><select data-lc-mode><option value="engraved">铭刻装备（最多锁 2 条）</option><option value="enchantment">附魔（至少保留 1 条未锁）</option></select></label>
+              <label class="calc-field"><span>该装备总词条槽数（2–5）</span><input type="number" min="2" max="5" value="3" data-lc-slots></label>
+              <label class="calc-field"><span>当前已锁定的心仪词条数</span><input type="number" min="0" max="4" value="1" data-lc-locked></label>
+              <label class="calc-field"><span>估算该部位可选词条池总数（4–30）</span><input type="number" min="4" max="30" value="12" data-lc-pool></label>
+              <label class="calc-field"><span>池中剩余可接受的目标词条数（1–15）</span><input type="number" min="1" max="15" value="3" data-lc-targets></label>
+            </div>
+            <div class="calc-output" aria-live="polite">
+              <span class="media-label">等权重组合数学模拟结果</span>
+              <h3 data-lc-hit>单次重洗命中率 47.3%</h3>
+              <ul class="calc-metrics">
+                <li><span>每次参与重洗的未锁槽位：</span> <strong data-lc-open>2 个槽位</strong></li>
+                <li><span>再出 1 条目标词条的期望次数：</span> <strong data-lc-expected>约 2.1 次</strong></li>
+                <li><span>剩余槽位一次全中的概率：</span> <strong data-lc-perfect>5.5%（约 18.3 次）</strong></li>
+                <li><span>对比从零全不锁洗毕业：</span> <strong data-lc-compare>比全不锁省下约 12.1 倍次数</strong></li>
+              </ul>
+              <p data-lc-advice>由于本作锁定词条不增加额外成本，锁定已有 1 条优质词条能零代价保护进度，并在剩余 2 个未锁槽位中继续追下一条目标词条。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>官方词条锁定规则与“零额外成本”为何改变洗练策略</h2>
+          <p>在许多 RPG 中锁词条会让单次洗练费翻倍，但 Netmarble 在 <a href="https://7origin.netmarble.com/en/news/2/344" target="_blank" rel="noopener">344 号公告</a> 中给出了极度友好的无额外消耗规则：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>洗练系统</th>
+                  <th>最高锁定条数</th>
+                  <th>额外锁定道具</th>
+                  <th>单次洗练费用变化</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>铭刻装备（Engraved）</strong></td>
+                  <td>最多锁定 <strong>2 条</strong></td>
+                  <td><strong>无</strong></td>
+                  <td>原价不变</td>
+                </tr>
+                <tr>
+                  <td><strong>附魔（Enchantment）</strong></td>
+                  <td>任意条数（至少留 <strong>1 条未锁</strong>）</td>
+                  <td><strong>无</strong></td>
+                  <td>原价不变</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>典型示例对比（3 槽装备、12 条词条池、其中 4 条为有效目标）</h3>
+          <p>下表展示在等权重不重复词条池模型下，“分步锁定（0 → 1 → 2 → 3）”与“全不锁硬洗 3 条全中”的巨大效率差：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>当前状态</th>
+                  <th>已锁条数</th>
+                  <th>重洗槽数</th>
+                  <th>单次至少再中 1 条目标</th>
+                  <th>剩余槽位一次全中目标</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>从零开始（0 条有效）</td>
+                  <td>0</td>
+                  <td>3 槽</td>
+                  <td>74.5%（约 1.3 次）</td>
+                  <td>1.8%（约 55.0 次）</td>
+                </tr>
+                <tr>
+                  <td>锁定第 1 条（余 11 选 3）</td>
+                  <td>1</td>
+                  <td>2 槽</td>
+                  <td>49.1%（约 2.0 次）</td>
+                  <td>5.5%（约 18.3 次）</td>
+                </tr>
+                <tr>
+                  <td>锁定前 2 条（余 10 选 2）</td>
+                  <td>2</td>
+                  <td>1 槽</td>
+                  <td>20.0%（约 5.0 次）</td>
+                  <td>20.0%（约 5.0 次）</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>采用分步锁定（0 → 1 → 2 → 3）总期望仅约 <code>1.3 + 2.0 + 5.0 = 8.3</code> 次，而全不锁想一次洗出 3 条全中需要约 <code>55.0</code> 次——**节省超过 6.6 倍的洗练材料**。实际操作时请对照游戏内具体部位的词条池确认是否存在重复词条或稀有度权重差异。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:920px;">
+        <article class="card">
+          <h2>常见问题（FAQ）</h2>
+          <details><summary>铭刻装备和附魔分别最多能锁定几条词条？</summary><p>官方 344 号公告确认：铭刻装备最多可锁定 2 条词条；附魔可锁定任意条数，只要至少保留 1 条词条未锁定即可。</p></details>
+          <details><summary>勾选词条锁定会增加洗练费用或消耗额外锁定道具吗？</summary><p>不会。官方 344 号公告明确说明词条锁定无需额外锁定资源，且单次重洗成本保持不变。</p></details>
+          <details><summary>这个计算器使用了游戏内部隐藏词条权重吗？</summary><p>没有。官方未公布单条词条权重，本工具采用透明的等权重组合数学模型，用于直观比较锁 0、1、2 条词条的相对效率提升。</p></details>
+          <details><summary>什么时候应该立刻锁词条，什么时候应该全不锁重洗？</summary><p>由于锁定不增加任何成本，只要洗出至少 1 条确定想保留的目标词条就应立即锁定；仅当当前所有词条都不适合角色时才全不锁重洗。</p></details>
+          <details><summary>2.4–2.5 版本哪些装备最适合利用词条锁定精洗？</summary><p>任何你打算长期穿戴的后期铭刻/附魔底子，特别是 Cordin Underground Waterway Raid 掉落的 Doomshadow 与 Explosive Wings 套装。</p></details>
+          <p class="small">探索更多工具：<a href="/zh/tools/raid-weekly-key-planner/">Raid 钥匙规划器</a> · <a href="/zh/tools/world-level-5-frenzy-schedule/">WL5 腐化狂潮排班器</a> · <a href="/zh/current-banner-worth-it/#budget-calculator">抽卡预算计算器</a> · <a href="/zh/systems/">系统总览</a>。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="small"><a href="/zh/about/">关于</a> · <a href="/zh/editorial-policy/">编辑政策</a> · <a href="/zh/contact/">联系</a> · <a href="/zh/privacy/">隐私</a> · <a href="/zh/terms/">条款</a> · <button type="button" class="privacy-link-button" data-privacy-settings>隐私选择</button></p>
+      <p class="small">Copyright <span data-year></span> 7sinsorigin.com</p>
+    </div>
+    <p class="container small" data-trademark-disclaimer>独立粉丝攻略站，与 Netmarble Corp. 无隶属、赞助或授权关系，游戏名称与商标归各自权利人所有。</p>
+  </footer>
+  <script src="/assets/js/site.js?v=20261210"></script>
+</body>
+</html>

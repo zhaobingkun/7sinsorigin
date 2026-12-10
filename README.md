@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 10, 2026 — Structural slimming, 308 redirect consolidation & 3 interactive tools
+
+- Migrated all remaining withdrawn draft shells and the short shop-change notice into permanent 308 redirects (`vercel.json`: 120 EN/ZH redirects; `withdrawn`: 0), rebuilt EN/ZH `/news/` without duplicate thumbnail walls, archived 25 thin/ended news pairs out of `sitemap.xml`, and aligned homepage copy to live Version 2.5 without altering any existing indexable page TDH.
+- Published 3 bilingual interactive tool pages (`?v=20261210`): `/tools/world-level-5-frenzy-schedule/`, `/tools/raid-weekly-key-planner/`, and `/tools/equipment-bonus-lock-calculator/` (plus `/zh/` mirrors).
+- Validated scale: 506 tracked HTML pages and 88 unique indexable sitemap URLs (72.7% non-news core/guides/tools; 0 errors, 0 policy drift).
+
 ## December 10, 2026 — Version 2.5 post-maintenance status refresh
 
 - Official indexed Netmarble sources show the Version 2.5 details were materially updated December 9 at 05:33 UTC: Pet Fusion failure guarantees and mission progression, To Grow mailbox rewards, Escanor/Merlin changes, additional fixes and the delayed Knighthood leaderboard reset are now covered in the existing bilingual update pages.

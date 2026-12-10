@@ -112,12 +112,12 @@ def transform(path, text):
         text = meta(text, 'robots', 'noindex,follow,max-image-preview:large')
         if 'data-news-archive' not in text:
             note = (
-                '<strong>已结束的历史公告归档。</strong>本页保留官方历史通知以供查证，相关维护、活动或卡池窗口已结束。如需查看当前版本内容，请前往'
+                '<strong>已结束的历史公告归档。</strong>本页保留官方历史通知以供查证，相关维护、活动或卡池窗口已结束。如需查看当前版本最新内容，请前往'
                 f'<a href="{prefix}events-schedule/">当前活动日程</a>、'
                 f'<a href="{prefix}banners/current/">当前卡池追踪</a>或'
                 f'<a href="{prefix}bugs-errors/">最新版本已知问题</a>。'
                 if zh else
-                '<strong>Archived notice.</strong> This page is preserved for historical reference after its maintenance, event, or banner window closed. For live Version 2.4 details, see the '
+                '<strong>Archived notice.</strong> This page is preserved for historical reference after its maintenance, event, or banner window closed. For the latest live details, see the '
                 f'<a href="{prefix}events-schedule/">current events schedule</a>, '
                 f'<a href="{prefix}banners/current/">active banner tracker</a>, or '
                 f'<a href="{prefix}bugs-errors/">current known issues</a>.'
@@ -141,7 +141,21 @@ def transform(path, text):
             'Independent fan guide not affiliated with, endorsed by, or authorized by Netmarble Corp. All game titles and trademarks belong to their respective owners.'
         )
         text = text.replace('</footer>', f'<p class="container small" data-trademark-disclaimer>{disclaimer}</p></footer>', 1)
-    labels = {'tier-list': ('养成优先级', 'Investment priorities'), 'beginner-guide/best-team-comps': ('配队规划', 'Team planning'), 'currency-guide': ('资源预算', 'Currency budget'), 'daily-checklist': ('日常与周常检查清单', 'Daily and weekly checklist'), 'current-banner-worth-it': ('抽卡预算与选择', 'Pull budget and decisions'), 'systems/raid-rewards-and-weekly-prep': ('Raid 奖励与准备', 'Raid rewards and preparation'), 'characters': ('官方角色资料入口', 'Official hero announcements'), '': ('首页', 'Home')}
+    labels = {
+        'tier-list': ('养成优先级', 'Investment priorities'),
+        'beginner-guide/best-team-comps': ('配队规划', 'Team planning'),
+        'currency-guide': ('资源预算', 'Currency budget'),
+        'daily-checklist': ('日常与周常检查清单', 'Daily and weekly checklist'),
+        'current-banner-worth-it': ('抽卡预算与选择', 'Pull budget and decisions'),
+        'systems/raid-rewards-and-weekly-prep': ('Raid 奖励与准备', 'Raid rewards and preparation'),
+        'characters': ('官方角色资料入口', 'Official hero announcements'),
+        'beginner-guide': ('新手与回坑路线图', 'Beginner roadmap'),
+        'systems': ('核心系统总览', 'Systems hub'),
+        'bugs-errors': ('已知问题与排错', 'Known issues and troubleshooting'),
+        'steam-controller-not-working': ('手柄与 Steam 排错', 'Steam and controller troubleshooting'),
+        'events-schedule': ('活动日程与重置时间', 'Events schedule and reset times'),
+        '': ('首页', 'Home'),
+    }
     def links(match):
         href = html.unescape(match['href'])
         local = href[len(ORIGIN):] if href.startswith(ORIGIN + '/') else href

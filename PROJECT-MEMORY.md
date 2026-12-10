@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 10, 2026 — Structural slimming & interactive player toolbox upgrade
+
+- Consolidated all 41 withdrawn draft pairs plus `what-to-buy-in-shop` into `merged` permanent 308 redirects (120 EN/ZH redirects in `vercel.json`), rebuilt EN/ZH `/news/` without duplicate image walls, archived 25 thin/ended news pairs (<465 words) to `news_archives`, and updated homepages to Version 2.5 with zero existing indexable TDH changes.
+- Added 3 bilingual interactive tools (`?v=20261210`): World Level 5 Frenzy Timezone Scheduler & 62-tier Star Map Tracker, Raid Weekly Key Planner, and Equipment Bonus Lock Odds Calculator.
+- Current validated scale: 506 tracked HTML pages, 88 unique indexable sitemap URLs (72.7% core/guides/tools), 0 errors, and 0 policy drift.
+
 ## December 10, 2026 — Version 2.5 post-maintenance status refresh
 
 - Official indexed Netmarble evidence confirms a material December 9 05:33 UTC revision to the Version 2.5 details: Pet Fusion gains an unpublished consecutive-failure guarantee and cumulative mission progress; past `To Grow` rewards can be mailed for seven days; Escanor/Merlin, combat and platform changes were added; and the delayed Knighthood Boss Battle reset scope is explicit.
