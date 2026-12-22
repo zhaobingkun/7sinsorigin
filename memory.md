@@ -1,5 +1,13 @@
 # Project Experience
 
+## December 22, 2026 — Version 3.0 Livestream & Dev Notes #23 Feature, V2.5 Known Issues & Database Refresh
+
+- Verified all official Netmarble API notices through `id=416` (`2026-12-22 07:00 UTC`): Version 3.0 Special Livestream (`id=416`, Dec 23 11:00 UTC revealing 「Assault Mode」Meliodas), Developer Notes #23 (`id=410`, Dec 14: Dec 30 Version 3.0 launch, single-weapon new heroes from v3.0 onward while v1.0–v2.5 keep 3 weapons, Higher-Tier Special Weapon Crafting, Burst Life & Burst Daze, Illusion Rift / Crimson Raven, Crimson Demon Howlex, Timespace Season III, new 200-draw Pick Up guaranteed milestone alongside 120 draws, 160 free Dec 23 New Year Eve draws, 10,000 Star Fragment V3.0 Check-In, and Dev Notes #23 mailbox gift expiring Dec 29 14:59 UTC), Version 2.5 Known Issues (`id=406`, updated Dec 17 09:58 UTC) + iOS Render Scale note (`id=408`), Seranox full weapon kit (`id=395`), V2.5 Pick Up notices (`id=396/398/399` through Dec 30 maintenance), and mid-December events (`id=412` Update Eve Check-In, `id=413` Swiftest Showdown).
+- Restored accidentally deleted local `bugs-errors/index.html` and cleaned up unfinished Dec 11 working-tree edits (restoring original TDH on `banners/upcoming/`, `zh/banners/upcoming/`, and `zh/index.html` plus `BannerStatusTests` structure).
+- Refreshed EN/ZH `/bugs-errors/`, `/`, `/news/`, `/events-schedule/`, `/banners/current/`, `/banners/upcoming/`, `/current-banner-worth-it/`, `/tools/hero-weapon-database/` (full Seranox kit + V3.0 single-weapon policy), and `/tools/banner-history-database/` (exact Dec 9–Dec 30 windows + V3.0 200-draw milestone note).
+- Published 1 high-depth bilingual feature pair (`/news/2026/12/version-3-0-developer-notes-23-livestream/` & `/zh/` mirror) without creating thin standalone pages for short patches/check-in events.
+- Validated scale: **516 tracked HTML pages**, **98 unique indexable sitemap URLs** (`73.5%` non-news; `294` `xhtml:link` alternates; `0` TDH changes on existing indexable pages; `0` policy drift; `0` errors; all `BannerStatusTests` passing). Next reminder: check for new livestream coupon codes and Assault Mode Meliodas details right after the Dec 23 11:00 UTC livestream.
+
 ## December 10, 2026 — Deep Tools Hub & Searchable Official Databases Expansion
 
 - Expanded the site further toward an interactive utility + structured database destination to strengthen unique reader value without touching any existing indexable page's Title / Description / H1 (`0` TDH changes verified against `HEAD`).

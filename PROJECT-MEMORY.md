@@ -1,5 +1,11 @@
 # Project Memory
 
+## December 22, 2026 — Version 3.0 Livestream & Dev Notes #23 Sync
+
+- Synced site through official Netmarble API `id=416` (Dec 22): published bilingual `/news/2026/12/version-3-0-developer-notes-23-livestream/` covering the Dec 23 11:00 UTC Livestream (`「Assault Mode」Meliodas`) and Dec 30 Version 3.0 roadmap (single-weapon new heroes, Burst Life/Daze, Illusion Rift, 200-draw Pick Up milestone, 160 free Dec 23 draws, 10,000 Star Fragment Check-In, and Dec 29 mailbox gift).
+- Upgraded EN/ZH `/bugs-errors/` (V2.5 Known Issues `id=406` + iOS Render Scale `id=408`), `/events-schedule/`, `/banners/current/`, `/banners/upcoming/`, `/current-banner-worth-it/`, `/tools/hero-weapon-database/` (Seranox full Article 395 kit), and `/tools/banner-history-database/` with 0 TDH changes on existing indexable pages.
+- Validated scale: 516 tracked HTML pages, 98 unique indexable sitemap URLs (73.5% non-news), 0 errors, and 0 policy drift.
+
 ## December 10, 2026 — Deep Tools Hub & Searchable Official Databases
 
 - Launched 4 new bilingual tool & database pairs (8 pages): `/tools/` hub, `/tools/banner-history-database/` (17 confirmed v1.1–v2.5 Pick Ups + observed rerun intervals), `/tools/hero-weapon-database/` (filterable weapon/Adventure Skill index + shared weapon overlap matrix), and `/tools/pet-fusion-planner/` (Article 405 +2 base-grade fusion cap & 7-Pet Potion of Bewitchment planner).

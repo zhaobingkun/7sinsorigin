@@ -1,5 +1,11 @@
 # 7sinsorigin.com
 
+## December 22, 2026 — Version 3.0 Livestream & Dev Notes #23, V2.5 Known Issues & Database Sync
+
+- Verified official Netmarble API notices through `id=416` (`2026-12-22 07:00 UTC`): published the bilingual Version 3.0 Livestream (Dec 23 11:00 UTC, Assault Mode Meliodas) & Developer Notes #23 (Dec 30 launch) feature pair (`/news/2026/12/version-3-0-developer-notes-23-livestream/`).
+- Restored and upgraded EN/ZH `/bugs-errors/` to Dec 17 Version 2.5 Known Issues (`id=406`) + iOS Render Scale recovery (`id=408`), updated `/events-schedule/` for Dec 23–30 deadlines & 160 free draws, enriched `/tools/hero-weapon-database/` with Seranox's full Article 395 weapon kits, and synced `/tools/banner-history-database/` & banner hubs through the Dec 30 maintenance boundary with zero TDH changes on existing indexable pages.
+- Validated scale: 516 tracked HTML pages and 98 unique indexable sitemap URLs (73.5% non-news core/guides/tools/databases; 0 errors, 0 policy drift).
+
 ## December 10, 2026 — Deep Tools Hub & Searchable Official Databases
 
 - Added 4 bilingual tool & structured database pairs (8 pages) with live client-side filtering/planning and complete static HTML fallback: `/tools/`, `/tools/banner-history-database/`, `/tools/hero-weapon-database/`, and `/tools/pet-fusion-planner/` (plus `/zh/` mirrors).
