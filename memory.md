@@ -1,5 +1,11 @@
 # Project Experience
 
+## December 26, 2026 — Pre-AdSense Freshness Refresh & Google Index Check
+
+- Verified public Google Search indexing (`site:7sinsorigin.com/tools/` and `site:7sinsorigin.com`): all 7 new tool/database pages (`/tools/`, `banner-history-database`, `hero-weapon-database`, `pet-fusion-planner`, `world-level-5-frenzy-schedule`, `raid-weekly-key-planner`, `equipment-bonus-lock-calculator`) plus the Dec 22 Version 3.0 feature page are already indexed by Google.
+- Checked official Netmarble API notices through Dec 26 (`id=414`, `415`, `417`): New Year's Eve Check-In Bonus & New Year's Eve Special run Dec 23 07:00 UTC → before Jan 20, 2027 maintenance (160 Eve Hero Draw Tickets with Day-7 catch-up, 80-draw SSR guarantee across 9 SSRs including Meliodas & Daisy, no Hero Pick Up carryover / no 120th Draw Bonus); Dec 23 Livestream replay is live; no official written coupon codes were published in notices 414/415/417.
+- Refreshed stale "tomorrow Dec 23" / "claim 300 SF by Dec 23" copy on EN/ZH `/`, `/events-schedule/`, and `/news/2026/12/version-3-0-developer-notes-23-livestream/` to live Dec 26 status with zero TDH changes on any existing indexable page.
+
 ## December 22, 2026 — Version 3.0 Livestream & Dev Notes #23 Feature, V2.5 Known Issues & Database Refresh
 
 - Verified all official Netmarble API notices through `id=416` (`2026-12-22 07:00 UTC`): Version 3.0 Special Livestream (`id=416`, Dec 23 11:00 UTC revealing 「Assault Mode」Meliodas), Developer Notes #23 (`id=410`, Dec 14: Dec 30 Version 3.0 launch, single-weapon new heroes from v3.0 onward while v1.0–v2.5 keep 3 weapons, Higher-Tier Special Weapon Crafting, Burst Life & Burst Daze, Illusion Rift / Crimson Raven, Crimson Demon Howlex, Timespace Season III, new 200-draw Pick Up guaranteed milestone alongside 120 draws, 160 free Dec 23 New Year Eve draws, 10,000 Star Fragment V3.0 Check-In, and Dev Notes #23 mailbox gift expiring Dec 29 14:59 UTC), Version 2.5 Known Issues (`id=406`, updated Dec 17 09:58 UTC) + iOS Render Scale note (`id=408`), Seranox full weapon kit (`id=395`), V2.5 Pick Up notices (`id=396/398/399` through Dec 30 maintenance), and mid-December events (`id=412` Update Eve Check-In, `id=413` Swiftest Showdown).
